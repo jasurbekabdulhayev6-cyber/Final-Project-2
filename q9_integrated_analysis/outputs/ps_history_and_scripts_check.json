@@ -1,0 +1,209 @@
+{
+  "ps_history_path": "C:\\Users\\ABDURASUL_PC\\AppData\\Roaming\\Microsoft\\Windows\\PowerShell\\PSReadLine\\ConsoleHost_history.txt",
+  "ps_history_exists": true,
+  "total_ps_history_lines": 11516,
+  "matched_ps_history_lines": [
+    "        \"status\": \"multi_format_scan_and_recalculation_completed\",`",
+    "            \"debt_vs_volatility_or_return\": rel_debt_vol,`",
+    "            \"est_error_or_reaction_vs_volatility_or_return\": rel_err_vol,`",
+    "            \"debt_vs_est_error_or_reaction\": rel_debt_err,`",
+    "    print(\"Scanned files:\", discovery[\"total_scanned_files\"])`",
+    "        \"debt\": discovery[\"keyword_file_matches\"][\"debt_count\"],`",
+    "        \"vol_or_return\": discovery[\"keyword_file_matches\"][\"vol_or_return_count\"],`",
+    "    print(\"Debt vs Vol/Ret:\", rel_debt_vol)`",
+    "    print(\"EstErr/Reaction vs Vol/Ret:\", rel_err_vol)`",
+    "    print(\"Debt vs EstErr/Reaction:\", rel_debt_err)`",
+    "    push_to_github(\"Multi-format discovery and numeric recalculation for Q9\")`",
+    "'@ | Out-File -FilePath .\\scan_q9_multiformat.py -Encoding utf8",
+    "python .\\scan_q9_multiformat.py",
+    "    q9_dir = os.path.join(_ROOT, \"q9_integrated_analysis\")`",
+    "    outdir = os.path.join(q9_dir, \"outputs\")`",
+    "            if any(k in low for k in (\"q9\", \"q_9\", \"question9\", \"question_9\", \"debt\", \"leverage\", \"volatility\", \"surprise\", \"reaction\")):`",
+    "    print(f\"Found Q9/related files inside Final-Project: {len(found_files)}\")`",
+    "    out_fp = os.path.join(outdir, \"final_project_q9_discovery.json\")`",
+    "    push_to_github(\"Discover Q9 calculation files and numeric tables in Final-Project\")`",
+    "'@ | Out-File -FilePath .\\find_fp_q9.py -Encoding utf8",
+    "python .\\find_fp_q9.py",
+    "    q9_dir = os.path.join(_ROOT, \"q9_integrated_analysis\")`",
+    "    outdir = os.path.join(q9_dir, \"outputs\")`",
+    "    q9_or_9_files = []`",
+    "            if \"q9\" in low or \"q_9\" in low or \"\\\\9\" in low or \"/9\" in low or \"9_\" in os.path.basename(low):`",
+    "                q9_or_9_files.append({`",
+    "    out_path = os.path.join(outdir, \"all_roots_q9_check.json\")`",
+    "        json.dump({\"roots\": by_root, \"matched_files\": q9_or_9_files}, f, indent=2, ensure_ascii=False)`",
+    "    print(f\"Matched q9/9-related files across all roots: {len(q9_or_9_files)}\")`",
+    "    for item in q9_or_9_files[:40]:`",
+    "    push_to_github(\"Check all roots for Q9 and 9-related files\")`",
+    "'@ | Out-File -FilePath .\\check_all_roots_q9.py -Encoding utf8",
+    "python .\\check_all_roots_q9.py",
+    "        \"q5_9_empirical_results.json\",`",
+    "        \"q5_9_results.json\",`",
+    "        \"savol5_9_results.json\",`",
+    "        \"q5_9_numeric_summary.csv\",`",
+    "'@ | Out-File -FilePath .\\read_tr_q5_9.py -Encoding utf8",
+    "python .\\read_tr_q5_9.py",
+    "    \"pbr\", \"pb_ratio\", \"price_to_book\",`",
+    "    \"debt\", \"leverage\", \"lev\", \"부채\", \"레버리지\", \"차입\",`",
+    "    \"estimate_error\", \"est_error\", \"surprise\", \"earnings_surprise\", \"reaction\", \"car\", \"bhar\", \"abret\", \"오차\", \"서프라이즈\", \"반응\"`",
+    "    q9_dir = os.path.join(_ROOT, \"q9_integrated_analysis\")`",
+    "    outdir = os.path.join(q9_dir, \"outputs\")`",
+    "    # Fallback calculation on available summary metrics (e.g., q5_9_numeric_summary.csv)`",
+    "    summary_csv = r\"C:\\Users\\ABDURASUL_PC\\Final-Project-GitHub\\TOTAL RESULT\\q5_9_numeric_summary.csv\"`",
+    "    metric_names = [m for m in (\"close\", \"daily_return\", \"market_cap_b\", \"volume\", \"roe_pct\", \"pe_ratio\") if m in available_metrics]`",
+    "    out_path = os.path.join(outdir, \"q9_search_and_fallback_results.json\")`",
+    "    print(f\"Target matches (pbr/debt/estimate_error/reaction): {len(target_matches)}\")`",
+    "    push_to_github(\"Search missing Q9 metrics and compute fallback correlations/OLS\")`",
+    "'@ | Out-File -FilePath .\\search_and_calc_q9.py -Encoding utf8",
+    "python .\\search_and_calc_q9.py",
+    "    q9_dir = os.path.join(_ROOT, \"q9_integrated_analysis\")`",
+    "    outdir = os.path.join(q9_dir, \"outputs\")`",
+    "        if any(k in l.lower() for k in (\"q9\", \"q5\", \"solve\", \"finalize\", \"recalc\", \"audit\", \"scan\", \"complete\", \"167\", \"debt\", \"pbr\", \"surprise\", \"vol\"))`",
+    "    # 2. Check existing .py files in Final-Project-2 and Final-Project-GitHub for Q9 logic`",
+    "            if any(k in low for k in (\"q9\", \"q5_q9\", \"q1_q9\", \"solve_\", \"finalize_\", \"recalc_\", \"complete_\")):`",
+    "                        \"has_167\": \"167\" in txt,`",
+    "        print(f\"  PY> {sc['file']} (lines={sc['lines']}, pearson={sc['has_pearson']}, ols={sc['has_ols']}, has_167={sc['has_167']})\")`",
+    "    push_to_github(\"Inspect PowerShell history and existing Q9 calculation scripts\")`"
+  ],
+  "matched_calculation_scripts": [
+    {
+      "file": "Final-Project-2\\audit_q9_columns.py",
+      "lines": 113,
+      "has_pearson": false,
+      "has_ols": true,
+      "has_167": true
+    },
+    {
+      "file": "Final-Project-2\\check_all_roots_q9.py",
+      "lines": 53,
+      "has_pearson": false,
+      "has_ols": false,
+      "has_167": false
+    },
+    {
+      "file": "Final-Project-2\\complete_q9_final.py",
+      "lines": 263,
+      "has_pearson": false,
+      "has_ols": false,
+      "has_167": true
+    },
+    {
+      "file": "Final-Project-2\\find_fp_q9.py",
+      "lines": 144,
+      "has_pearson": true,
+      "has_ols": true,
+      "has_167": false
+    },
+    {
+      "file": "Final-Project-2\\read_q9_conclusion.py",
+      "lines": 72,
+      "has_pearson": false,
+      "has_ols": false,
+      "has_167": true
+    },
+    {
+      "file": "Final-Project-2\\read_q9_numeric.py",
+      "lines": 57,
+      "has_pearson": false,
+      "has_ols": false,
+      "has_167": true
+    },
+    {
+      "file": "Final-Project-2\\recalc_q9_numeric.py",
+      "lines": 505,
+      "has_pearson": true,
+      "has_ols": true,
+      "has_167": true
+    },
+    {
+      "file": "Final-Project-2\\scan_q9_multiformat.py",
+      "lines": 390,
+      "has_pearson": true,
+      "has_ols": true,
+      "has_167": true
+    },
+    {
+      "file": "Final-Project-2\\search_and_calc_q9.py",
+      "lines": 168,
+      "has_pearson": true,
+      "has_ols": true,
+      "has_167": false
+    },
+    {
+      "file": "Final-Project-2\\q6_earnings_reaction\\complete_q6_final.py",
+      "lines": 279,
+      "has_pearson": false,
+      "has_ols": false,
+      "has_167": true
+    },
+    {
+      "file": "Final-Project-2\\q6_earnings_reaction\\finalize_q6_complete.py",
+      "lines": 215,
+      "has_pearson": false,
+      "has_ols": false,
+      "has_167": true
+    },
+    {
+      "file": "Final-Project-2\\q7_estimate_errors\\complete_q7_final.py",
+      "lines": 276,
+      "has_pearson": false,
+      "has_ols": false,
+      "has_167": true
+    },
+    {
+      "file": "Final-Project-2\\q7_estimate_errors\\finalize_q7_audited.py",
+      "lines": 187,
+      "has_pearson": false,
+      "has_ols": false,
+      "has_167": true
+    },
+    {
+      "file": "Final-Project-2\\q8_debt_volatility\\complete_q8_final.py",
+      "lines": 253,
+      "has_pearson": false,
+      "has_ols": false,
+      "has_167": true
+    },
+    {
+      "file": "Final-Project-2\\q9_integrated_analysis\\scan_q9_history_and_repo.py",
+      "lines": 225,
+      "has_pearson": false,
+      "has_ols": false,
+      "has_167": true
+    },
+    {
+      "file": "Final-Project-GitHub\\JASURBEK\\01_q1_ranking\\q1_complete_analysis.py",
+      "lines": 443,
+      "has_pearson": false,
+      "has_ols": true,
+      "has_167": false
+    },
+    {
+      "file": "Final-Project-GitHub\\JASURBEK\\03_q5_q9_financial\\solve_q5_q9_complete.py",
+      "lines": 450,
+      "has_pearson": true,
+      "has_ols": true,
+      "has_167": false
+    },
+    {
+      "file": "Final-Project-GitHub\\JASURBEK\\04_pipeline_and_data\\build_all_q1_q9_presentation.py",
+      "lines": 415,
+      "has_pearson": true,
+      "has_ols": true,
+      "has_167": false
+    },
+    {
+      "file": "Final-Project-GitHub\\JASURBEK\\04_pipeline_and_data\\finalize_all_q1_q9.py",
+      "lines": 616,
+      "has_pearson": true,
+      "has_ols": true,
+      "has_167": false
+    },
+    {
+      "file": "Final-Project-GitHub\\JASURBEK\\04_pipeline_and_data\\fix_q5_q9_charts.py",
+      "lines": 382,
+      "has_pearson": true,
+      "has_ols": true,
+      "has_167": false
+    }
+  ]
+}
