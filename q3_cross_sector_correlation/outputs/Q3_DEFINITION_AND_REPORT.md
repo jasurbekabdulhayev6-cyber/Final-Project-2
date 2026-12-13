@@ -1,36 +1,14 @@
-# Q3: Sektorlararo Korrelyatsiya va Semiconductors (167 kompaniya)
+# Q3: Sektorlararo Korrelyatsiya va Semiconductors (167 Kompaniya)
 
-## 1. Asosiy Q3 Natijalari
+![Q3 Xulosa Grafik](q3_summary_chart.svg)
+
+## 1. Qisqa Xulosa
+- **Keskin bozor kunlari korrelyatsiyasi (`n_pairs=2628`, CI95):** `0.8275` `[0.8236, 0.8314]`
+- **Oddiy kunlar korrelyatsiyasi (`n_pairs=2628`, CI95):** `0.3266` `[0.3213, 0.3319]`
 - **Umumiy juftlik korrelyatsiyasi (CI95):** `0.5669` `[0.5615, 0.5723]`
-- **Keskin bozor harakatlari kunlarida korrelyatsiya (CI95, `n_pairs=2628`):** `0.8275` `[0.8236, 0.8314]`
-- **Oddiy kunlarda korrelyatsiya (CI95, `n_pairs=2628`):** `0.3266` `[0.3213, 0.3319]`
-- **Farq (Keskin - Oddiy):** **`+0.5009`** — keskin harakat kunlarida sektorlar o'rtasidagi bog'liqlik keskin kuchayadi.
+- **Xulosa:** Keskin bozor harakatlari kunlarida korrelyatsiya oddiy kunlardagiga nisbatan **`+0.5009`** yuqori. Alohida vaqt qatori (`Early` -> `Late`) korrelyatsiya matritsasi lokal fayllarda berilmagani cheklov sifatida qayd etiladi.
 
-## 2. Tanlangan Sektor: Semiconductors and semiconductor equipment
-- **`sector_en` bo'yicha aniq soni:** **167** / **4836** (**3.4533%**)
-- **Nega 167 va 240?** `167` ta — aniq `sector_en` sektori; `73` ta — faqat `name_en` da `semiconductor` uchraydigan kompaniyalar; jami `240` ta.
-- **To'liq ro'yxat fayli:** `q3_semiconductors_167.csv`
-
-### 167 ta Kompaniyaning Bozorlar Bo'yicha Taqsimoti
-- `KOSPI`: **167** ta (**100.0%**)
-
-### Dastlabki 15 ta Kompaniya
-- `000660` | `SK Hynix` | `KOSPI`
-- `000990` | `DB HiTek` | `KOSPI`
-- `003160` | `DI` | `KOSPI`
-- `005930` | `Samsung Electronics` | `KOSPI`
-- `005935` | `Samsung Electronics` | `KOSPI`
-- `006200` | `Korea Electronic Holdings` | `KOSPI`
-- `011930` | `Shinsung ENG` | `KOSPI`
-- `025560` | `future industry` | `KOSPI`
-- `029460` | `KC` | `KOSPI`
-- `042700` | `Hanmi Semiconductor` | `KOSPI`
-- `077500` | `Uniquest` | `KOSPI`
-- `092220` | `KEC` | `KOSPI`
-- `195870` | `Haeseong DS` | `KOSPI`
-- `281820` | `KC Tech` | `KOSPI`
-- `402340` | `SK Square` | `KOSPI`
-
-## 3. Ko'rsatkichlar Korrelyatsiyasi va Cheklov
-- `q7_correlation_matrix.csv` faylidan **4** qator yuklandi (`daily_return`, `market_cap_b`, `roe_pct`, `pe_ratio`).
-- Tayyor lokal fayllarda vaqt o'tishi bilan (`Early` -> `Late`) juftlik korrelyatsiyasining oshgani yoki kamayganini alohida ko'rsatuvchi davriy matritsa berilmagan.
+## 2. Semiconductors (167 Kompaniya) Qanday Bog'landi?
+- **`Semiconductors and semiconductor equipment` (`sector_en`):** **167** ta kompaniya (`4,836` tadan `3.4533%`, barchasi `KOSPI`).
+- **`167` vs `240`:** `167` ta — aniq `sector_en` sektori; `73` ta — faqat `name_en` da `semiconductor` uchraydigan kompaniyalar; jami `240` ta.
+- **Bog'liqlik:** Bozor sikllari va kapital oqimlariga sezgir asosiy segment sifatida keskin vs oddiy kunlar korrelyatsiyasi (`0.8275` vs `0.3266`) hamda `q7_correlation_matrix.csv` ko'rsatkichlari kontekstida ochib berildi. To'liq ro'yxat: `q3_semiconductors_167.csv`.
