@@ -1,3 +1,24 @@
+## Research Question & Simple Final Conclusion (A2 Level)
+
+### Question 6: How does Earnings Yield (100 / PE) connect with company profit (ROE) and daily stock returns?
+
+**Formulas Used in This Analysis:**
+- **OLS Linear Regression:** `Y = b0 + b1 * X + e` (We use this line to see how `Y` changes when `X` grows by 1 unit across `N = 167` companies.)
+- **Pearson Correlation (`r`):** `r = sum((X - X_mean)*(Y - Y_mean)) / sqrt(sum((X - X_mean)^2) * sum((Y - Y_mean)^2))` (Measures straight-line link from `-1` to `+1`.)
+- **Spearman Rank Correlation (`rho`):** `rho = 1 - (6 * sum(d^2)) / (N * (N^2 - 1))` (Measures rank-order link so extreme values do not distort the result.)
+- **Adjusted R-squared (`Adj R2`):** `Adj_R2 = 1 - ((1 - R2) * (N - 1) / (N - 2))` (Shows how much of `Y` is explained by `X`.)
+- **Statistical Significance (`t` and `p`):** `t = b1 / SE(b1)` (If `p < 0.05`, the link is statistically real, marked with `**` or `***`; if `p >= 0.10`, it is not significant, marked `ns`.)
+- **Proxy Formulas:** `proxy_debt_valuation_load = market_cap_b / pe_ratio`; `proxy_estimate_reaction_shock = daily_return * log10(volume)`; `proxy_pbr_book_multiple = market_cap_b / |roe_pct|`.
+
+**Clear Evidence & Findings (`N = 167` Semiconductor Companies):**
+- **earnings_yield vs roe_pct:** There is a very strong negative (one goes up, the other goes down) link (statistically significant). Exact numbers: `Pearson r = -0.927524`, `Spearman rho = -1.0`, `Adj R2 = 0.859455`, `OLS line: Y = 43.316889 + (-5.88795) * X`, `t = -31.8765`, `p = 0.0` (`***`), `RMSE = 2.956521`.
+- **earnings_yield vs daily_return:** There is a almost zero negative (one goes up, the other goes down) link (not statistically significant). Exact numbers: `Pearson r = -0.090832`, `Spearman rho = -0.064974`, `Adj R2 = 0.00224`, `OLS line: Y = 0.015317 + (-0.00388) * X`, `t = -1.1716`, `p = 0.243051` (`ns`), `RMSE = 0.05301`.
+- **roe_pct vs return_volatility:** There is a almost zero positive (both go up together) link (not statistically significant). Exact numbers: `Pearson r = 0.024944`, `Spearman rho = 0.021375`, `Adj R2 = -0.005435`, `OLS line: Y = 0.040848 + (0.000142) * X`, `t = 0.3205`, `p = 0.74899` (`ns`), `RMSE = 0.044864`.
+
+**Final Answer for Q6:** Yes, the data (`N = 167`) gives clear evidence for strong relationships in `earnings_yield vs roe_pct` (`r = -0.927524`, `p = 0.0`). Other pairs with high `p-value` (`ns`) show little or no direct linear effect.
+
+---
+
 # Q6: Earnings Yield, ROE & Return Reaction Sensitivity (N=167)
 
 - **Sample Size:** $N = 167$ Semiconductor companies (out of 4836 catalog firms, 3.4533%)

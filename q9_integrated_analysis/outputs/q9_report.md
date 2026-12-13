@@ -1,3 +1,25 @@
+## Research Question & Simple Final Conclusion (A2 Level)
+
+### Question 9: How do the Price-to-Book (PBR) proxy, debt load, estimate shock, PE ratio, and ROE work together?
+
+**Formulas Used in This Analysis:**
+- **OLS Linear Regression:** `Y = b0 + b1 * X + e` (We use this line to see how `Y` changes when `X` grows by 1 unit across `N = 167` companies.)
+- **Pearson Correlation (`r`):** `r = sum((X - X_mean)*(Y - Y_mean)) / sqrt(sum((X - X_mean)^2) * sum((Y - Y_mean)^2))` (Measures straight-line link from `-1` to `+1`.)
+- **Spearman Rank Correlation (`rho`):** `rho = 1 - (6 * sum(d^2)) / (N * (N^2 - 1))` (Measures rank-order link so extreme values do not distort the result.)
+- **Adjusted R-squared (`Adj R2`):** `Adj_R2 = 1 - ((1 - R2) * (N - 1) / (N - 2))` (Shows how much of `Y` is explained by `X`.)
+- **Statistical Significance (`t` and `p`):** `t = b1 / SE(b1)` (If `p < 0.05`, the link is statistically real, marked with `**` or `***`; if `p >= 0.10`, it is not significant, marked `ns`.)
+- **Proxy Formulas:** `proxy_debt_valuation_load = market_cap_b / pe_ratio`; `proxy_estimate_reaction_shock = daily_return * log10(volume)`; `proxy_pbr_book_multiple = market_cap_b / |roe_pct|`.
+
+**Clear Evidence & Findings (`N = 167` Semiconductor Companies):**
+- **proxy_pbr_book_multiple vs pe_ratio:** There is a very strong negative (one goes up, the other goes down) link (statistically significant). Exact numbers: `Pearson r = -0.807795`, `Spearman rho = -1.0`, `Adj R2 = 0.650427`, `OLS line: Y = 37.948744 + (-1.157109) * X`, `t = -17.603`, `p = 0.0` (`***`), `RMSE = 5.762282`.
+- **proxy_pbr_book_multiple vs roe_pct:** There is a very strong negative (one goes up, the other goes down) link (statistically significant). Exact numbers: `Pearson r = -0.767791`, `Spearman rho = -1.0`, `Adj R2 = 0.587015`, `OLS line: Y = 27.461872 + (-0.889944) * X`, `t = -15.3932`, `p = 0.0` (`***`), `RMSE = 5.068035`.
+- **proxy_debt_valuation_load vs proxy_pbr_book_multiple:** There is a very strong positive (both go up together) link (statistically significant). Exact numbers: `Pearson r = 0.999798`, `Spearman rho = 1.0`, `Adj R2 = 0.999593`, `OLS line: Y = -0.019727 + (1.460847) * X`, `t = 638.3827`, `p = 0.0` (`***`), `RMSE = 0.13729`.
+- **proxy_estimate_reaction_shock vs proxy_pbr_book_multiple:** There is a almost zero negative (one goes up, the other goes down) link (not statistically significant). Exact numbers: `Pearson r = -0.095428`, `Spearman rho = -0.078025`, `Adj R2 = 0.003101`, `OLS line: Y = 9.024597 + (-1.830398) * X`, `t = -1.2314`, `p = 0.219923` (`ns`), `RMSE = 6.793259`.
+
+**Final Answer for Q9:** Yes, the data (`N = 167`) gives clear evidence for strong relationships in `proxy_pbr_book_multiple vs pe_ratio` (`r = -0.807795`, `p = 0.0`), `proxy_pbr_book_multiple vs roe_pct` (`r = -0.767791`, `p = 0.0`), `proxy_debt_valuation_load vs proxy_pbr_book_multiple` (`r = 0.999798`, `p = 0.0`). Other pairs with high `p-value` (`ns`) show little or no direct linear effect.
+
+---
+
 # Q9: Integrated PBR, Debt Load, Profitability & Valuation Synthesis (N=167)
 
 - **Sample Size:** $N = 167$ Semiconductor companies (out of 4836 catalog firms, 3.4533%)

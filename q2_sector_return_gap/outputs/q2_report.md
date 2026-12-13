@@ -1,3 +1,24 @@
+## Research Question & Simple Final Conclusion (A2 Level)
+
+### Question 2: Does higher trading volume connect with bigger market size and daily stock returns?
+
+**Formulas Used in This Analysis:**
+- **OLS Linear Regression:** `Y = b0 + b1 * X + e` (We use this line to see how `Y` changes when `X` grows by 1 unit across `N = 167` companies.)
+- **Pearson Correlation (`r`):** `r = sum((X - X_mean)*(Y - Y_mean)) / sqrt(sum((X - X_mean)^2) * sum((Y - Y_mean)^2))` (Measures straight-line link from `-1` to `+1`.)
+- **Spearman Rank Correlation (`rho`):** `rho = 1 - (6 * sum(d^2)) / (N * (N^2 - 1))` (Measures rank-order link so extreme values do not distort the result.)
+- **Adjusted R-squared (`Adj R2`):** `Adj_R2 = 1 - ((1 - R2) * (N - 1) / (N - 2))` (Shows how much of `Y` is explained by `X`.)
+- **Statistical Significance (`t` and `p`):** `t = b1 / SE(b1)` (If `p < 0.05`, the link is statistically real, marked with `**` or `***`; if `p >= 0.10`, it is not significant, marked `ns`.)
+- **Proxy Formulas:** `proxy_debt_valuation_load = market_cap_b / pe_ratio`; `proxy_estimate_reaction_shock = daily_return * log10(volume)`; `proxy_pbr_book_multiple = market_cap_b / |roe_pct|`.
+
+**Clear Evidence & Findings (`N = 167` Semiconductor Companies):**
+- **log_volume vs market_cap_b:** There is a very strong positive (both go up together) link (statistically significant). Exact numbers: `Pearson r = 0.986678`, `Spearman rho = 1.0`, `Adj R2 = 0.973373`, `OLS line: Y = -640.170471 + (115.861031) * X`, `t = 77.9057`, `p = 0.0` (`***`), `RMSE = 10.396956`.
+- **log_volume vs daily_return:** There is a almost zero negative (one goes up, the other goes down) link (not statistically significant). Exact numbers: `Pearson r = -0.089946`, `Spearman rho = -0.064974`, `Adj R2 = 0.002079`, `OLS line: Y = 0.058354 + (-0.008797) * X`, `t = -1.1601`, `p = 0.247694` (`ns`), `RMSE = 0.053015`.
+- **rank_momentum vs log_volume:** There is a very strong negative (one goes up, the other goes down) link (statistically significant). Exact numbers: `Pearson r = -0.925103`, `Spearman rho = -1.0`, `Adj R2 = 0.854941`, `OLS line: Y = 7.548911 + (-1.733709) * X`, `t = -31.2948`, `p = 0.0` (`***`), `RMSE = 0.20666`.
+
+**Final Answer for Q2:** Yes, the data (`N = 167`) gives clear evidence for strong relationships in `log_volume vs market_cap_b` (`r = 0.986678`, `p = 0.0`), `rank_momentum vs log_volume` (`r = -0.925103`, `p = 0.0`). Other pairs with high `p-value` (`ns`) show little or no direct linear effect.
+
+---
+
 # Q2: Trading Volume, Capital Flow & Return Momentum (N=167)
 
 - **Sample Size:** $N = 167$ Semiconductor companies (out of 4836 catalog firms, 3.4533%)

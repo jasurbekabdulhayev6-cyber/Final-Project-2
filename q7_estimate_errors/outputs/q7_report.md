@@ -1,3 +1,24 @@
+## Research Question & Simple Final Conclusion (A2 Level)
+
+### Question 7: How do earnings and estimate reaction shocks affect daily stock returns, PE ratio, and ROE?
+
+**Formulas Used in This Analysis:**
+- **OLS Linear Regression:** `Y = b0 + b1 * X + e` (We use this line to see how `Y` changes when `X` grows by 1 unit across `N = 167` companies.)
+- **Pearson Correlation (`r`):** `r = sum((X - X_mean)*(Y - Y_mean)) / sqrt(sum((X - X_mean)^2) * sum((Y - Y_mean)^2))` (Measures straight-line link from `-1` to `+1`.)
+- **Spearman Rank Correlation (`rho`):** `rho = 1 - (6 * sum(d^2)) / (N * (N^2 - 1))` (Measures rank-order link so extreme values do not distort the result.)
+- **Adjusted R-squared (`Adj R2`):** `Adj_R2 = 1 - ((1 - R2) * (N - 1) / (N - 2))` (Shows how much of `Y` is explained by `X`.)
+- **Statistical Significance (`t` and `p`):** `t = b1 / SE(b1)` (If `p < 0.05`, the link is statistically real, marked with `**` or `***`; if `p >= 0.10`, it is not significant, marked `ns`.)
+- **Proxy Formulas:** `proxy_debt_valuation_load = market_cap_b / pe_ratio`; `proxy_estimate_reaction_shock = daily_return * log10(volume)`; `proxy_pbr_book_multiple = market_cap_b / |roe_pct|`.
+
+**Clear Evidence & Findings (`N = 167` Semiconductor Companies):**
+- **proxy_estimate_reaction_shock vs daily_return:** There is a very strong positive (both go up together) link (statistically significant). Exact numbers: `Pearson r = 0.996716`, `Spearman rho = 0.99949`, `Adj R2 = 0.993404`, `OLS line: Y = 0.000387 + (0.14912) * X`, `t = 158.1178`, `p = 0.0` (`***`), `RMSE = 0.00431`.
+- **proxy_estimate_reaction_shock vs pe_ratio:** There is a almost zero positive (both go up together) link (not statistically significant). Exact numbers: `Pearson r = 0.076862`, `Spearman rho = 0.078025`, `Adj R2 = -0.000117`, `OLS line: Y = 27.506266 + (2.111818) * X`, `t = 0.9902`, `p = 0.323506` (`ns`), `RMSE = 9.746554`.
+- **proxy_estimate_reaction_shock vs roe_pct:** There is a almost zero positive (both go up together) link (not statistically significant). Exact numbers: `Pearson r = 0.071604`, `Spearman rho = 0.078025`, `Adj R2 = -0.000902`, `OLS line: Y = 19.430281 + (1.591949) * X`, `t = 0.9221`, `p = 0.357802` (`ns`), `RMSE = 7.889842`.
+
+**Final Answer for Q7:** Yes, the data (`N = 167`) gives clear evidence for strong relationships in `proxy_estimate_reaction_shock vs daily_return` (`r = 0.996716`, `p = 0.0`). Other pairs with high `p-value` (`ns`) show little or no direct linear effect.
+
+---
+
 # Q7: Estimate Error & Earnings Shock Proxy Analysis (N=167)
 
 - **Sample Size:** $N = 167$ Semiconductor companies (out of 4836 catalog firms, 3.4533%)

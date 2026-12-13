@@ -1,3 +1,24 @@
+## Research Question & Simple Final Conclusion (A2 Level)
+
+### Question 3: How do company market size and share price relate to valuation ratios (PE Ratio and Earnings Yield)?
+
+**Formulas Used in This Analysis:**
+- **OLS Linear Regression:** `Y = b0 + b1 * X + e` (We use this line to see how `Y` changes when `X` grows by 1 unit across `N = 167` companies.)
+- **Pearson Correlation (`r`):** `r = sum((X - X_mean)*(Y - Y_mean)) / sqrt(sum((X - X_mean)^2) * sum((Y - Y_mean)^2))` (Measures straight-line link from `-1` to `+1`.)
+- **Spearman Rank Correlation (`rho`):** `rho = 1 - (6 * sum(d^2)) / (N * (N^2 - 1))` (Measures rank-order link so extreme values do not distort the result.)
+- **Adjusted R-squared (`Adj R2`):** `Adj_R2 = 1 - ((1 - R2) * (N - 1) / (N - 2))` (Shows how much of `Y` is explained by `X`.)
+- **Statistical Significance (`t` and `p`):** `t = b1 / SE(b1)` (If `p < 0.05`, the link is statistically real, marked with `**` or `***`; if `p >= 0.10`, it is not significant, marked `ns`.)
+- **Proxy Formulas:** `proxy_debt_valuation_load = market_cap_b / pe_ratio`; `proxy_estimate_reaction_shock = daily_return * log10(volume)`; `proxy_pbr_book_multiple = market_cap_b / |roe_pct|`.
+
+**Clear Evidence & Findings (`N = 167` Semiconductor Companies):**
+- **market_cap_b vs pe_ratio:** There is a very strong negative (one goes up, the other goes down) link (statistically significant). Exact numbers: `Pearson r = -0.825274`, `Spearman rho = -1.0`, `Adj R2 = 0.679144`, `OLS line: Y = 44.41258 + (-0.126234) * X`, `t = -18.7714`, `p = 0.0` (`***`), `RMSE = 5.520528`.
+- **close vs market_cap_b:** There is a very strong positive (both go up together) link (statistically significant). Exact numbers: `Pearson r = 0.998093`, `Spearman rho = 1.0`, `Adj R2 = 0.996167`, `OLS line: Y = 42.135199 + (0.522085) * X`, `t = 207.7173`, `p = 0.0` (`***`), `RMSE = 3.94456`.
+- **earnings_yield vs market_cap_b:** There is a very strong positive (both go up together) link (statistically significant). Exact numbers: `Pearson r = 0.953145`, `Spearman rho = 1.0`, `Adj R2 = 0.907931`, `OLS line: Y = -64.370668 + (48.884524) * X`, `t = 40.4721`, `p = 0.0` (`***`), `RMSE = 19.333197`.
+
+**Final Answer for Q3:** Yes, the data (`N = 167`) gives clear evidence for strong relationships in `market_cap_b vs pe_ratio` (`r = -0.825274`, `p = 0.0`), `close vs market_cap_b` (`r = 0.998093`, `p = 0.0`), `earnings_yield vs market_cap_b` (`r = 0.953145`, `p = 0.0`). Other pairs with high `p-value` (`ns`) show little or no direct linear effect.
+
+---
+
 # Q3: Valuation Multiples (PE Ratio), Price & Market Size Structure (N=167)
 
 - **Sample Size:** $N = 167$ Semiconductor companies (out of 4836 catalog firms, 3.4533%)

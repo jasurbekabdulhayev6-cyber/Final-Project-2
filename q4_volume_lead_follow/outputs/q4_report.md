@@ -1,3 +1,24 @@
+## Research Question & Simple Final Conclusion (A2 Level)
+
+### Question 4: Does higher trading volume or bigger company size make daily stock prices move more (volatility)?
+
+**Formulas Used in This Analysis:**
+- **OLS Linear Regression:** `Y = b0 + b1 * X + e` (We use this line to see how `Y` changes when `X` grows by 1 unit across `N = 167` companies.)
+- **Pearson Correlation (`r`):** `r = sum((X - X_mean)*(Y - Y_mean)) / sqrt(sum((X - X_mean)^2) * sum((Y - Y_mean)^2))` (Measures straight-line link from `-1` to `+1`.)
+- **Spearman Rank Correlation (`rho`):** `rho = 1 - (6 * sum(d^2)) / (N * (N^2 - 1))` (Measures rank-order link so extreme values do not distort the result.)
+- **Adjusted R-squared (`Adj R2`):** `Adj_R2 = 1 - ((1 - R2) * (N - 1) / (N - 2))` (Shows how much of `Y` is explained by `X`.)
+- **Statistical Significance (`t` and `p`):** `t = b1 / SE(b1)` (If `p < 0.05`, the link is statistically real, marked with `**` or `***`; if `p >= 0.10`, it is not significant, marked `ns`.)
+- **Proxy Formulas:** `proxy_debt_valuation_load = market_cap_b / pe_ratio`; `proxy_estimate_reaction_shock = daily_return * log10(volume)`; `proxy_pbr_book_multiple = market_cap_b / |roe_pct|`.
+
+**Clear Evidence & Findings (`N = 167` Semiconductor Companies):**
+- **log_volume vs return_volatility:** There is a almost zero negative (one goes up, the other goes down) link (not statistically significant). Exact numbers: `Pearson r = -0.01806`, `Spearman rho = -0.021375`, `Adj R2 = -0.005732`, `OLS line: Y = 0.053548 + (-0.001489) * X`, `t = -0.232`, `p = 0.816808` (`ns`), `RMSE = 0.044871`.
+- **market_cap_b vs return_volatility:** There is a almost zero negative (one goes up, the other goes down) link (not statistically significant). Exact numbers: `Pearson r = -0.021262`, `Spearman rho = -0.021375`, `Adj R2 = -0.005606`, `OLS line: Y = 0.045598 + (-1.5e-05) * X`, `t = -0.2732`, `p = 0.785055` (`ns`), `RMSE = 0.044868`.
+- **close vs return_volatility:** There is a almost zero negative (one goes up, the other goes down) link (not statistically significant). Exact numbers: `Pearson r = -0.020231`, `Spearman rho = -0.021375`, `Adj R2 = -0.005649`, `OLS line: Y = 0.044904 + (-7e-06) * X`, `t = -0.2599`, `p = 0.795244` (`ns`), `RMSE = 0.044869`.
+
+**Final Answer for Q4:** Across all `N = 167` semiconductor firms, the tested pairs show weak or statistically non-significant linear links (`p >= 0.05`), meaning these variables move mostly independently.
+
+---
+
 # Q4: Volume Liquidity & Return Volatility Dynamics (N=167)
 
 - **Sample Size:** $N = 167$ Semiconductor companies (out of 4836 catalog firms, 3.4533%)

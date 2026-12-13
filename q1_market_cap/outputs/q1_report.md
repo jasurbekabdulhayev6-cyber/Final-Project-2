@@ -1,3 +1,24 @@
+## Research Question & Simple Final Conclusion (A2 Level)
+
+### Question 1: Do higher-ranked semiconductor companies have a bigger market size and a higher share price?
+
+**Formulas Used in This Analysis:**
+- **OLS Linear Regression:** `Y = b0 + b1 * X + e` (We use this line to see how `Y` changes when `X` grows by 1 unit across `N = 167` companies.)
+- **Pearson Correlation (`r`):** `r = sum((X - X_mean)*(Y - Y_mean)) / sqrt(sum((X - X_mean)^2) * sum((Y - Y_mean)^2))` (Measures straight-line link from `-1` to `+1`.)
+- **Spearman Rank Correlation (`rho`):** `rho = 1 - (6 * sum(d^2)) / (N * (N^2 - 1))` (Measures rank-order link so extreme values do not distort the result.)
+- **Adjusted R-squared (`Adj R2`):** `Adj_R2 = 1 - ((1 - R2) * (N - 1) / (N - 2))` (Shows how much of `Y` is explained by `X`.)
+- **Statistical Significance (`t` and `p`):** `t = b1 / SE(b1)` (If `p < 0.05`, the link is statistically real, marked with `**` or `***`; if `p >= 0.10`, it is not significant, marked `ns`.)
+- **Proxy Formulas:** `proxy_debt_valuation_load = market_cap_b / pe_ratio`; `proxy_estimate_reaction_shock = daily_return * log10(volume)`; `proxy_pbr_book_multiple = market_cap_b / |roe_pct|`.
+
+**Clear Evidence & Findings (`N = 167` Semiconductor Companies):**
+- **rank_momentum vs market_cap_b:** There is a very strong negative (one goes up, the other goes down) link (statistically significant). Exact numbers: `Pearson r = -0.94771`, `Spearman rho = -1.0`, `Adj R2 = 0.897537`, `OLS line: Y = 238.297769 + (-208.556458) * X`, `t = -38.1458`, `p = 0.0` (`***`), `RMSE = 20.395256`.
+- **rank_momentum vs close:** There is a very strong negative (one goes up, the other goes down) link (statistically significant). Exact numbers: `Pearson r = -0.92957`, `Spearman rho = -1.0`, `Adj R2 = 0.863276`, `OLS line: Y = 371.532437 + (-391.074982) * X`, `t = -32.3903`, `p = 0.0` (`***`), `RMSE = 45.039911`.
+- **tier_score vs market_cap_b:** There is a very strong positive (both go up together) link (statistically significant). Exact numbers: `Pearson r = 0.94771`, `Spearman rho = 1.0`, `Adj R2 = 0.897537`, `OLS line: Y = -456.890401 + (695.188165) * X`, `t = 38.1458`, `p = 0.0` (`***`), `RMSE = 20.395254`.
+
+**Final Answer for Q1:** Yes, the data (`N = 167`) gives clear evidence for strong relationships in `rank_momentum vs market_cap_b` (`r = -0.94771`, `p = 0.0`), `rank_momentum vs close` (`r = -0.92957`, `p = 0.0`), `tier_score vs market_cap_b` (`r = 0.94771`, `p = 0.0`). Other pairs with high `p-value` (`ns`) show little or no direct linear effect.
+
+---
+
 # Q1: Market Cap Ranking, Listing Momentum & Sector Leadership (N=167)
 
 - **Sample Size:** $N = 167$ Semiconductor companies (out of 4836 catalog firms, 3.4533%)

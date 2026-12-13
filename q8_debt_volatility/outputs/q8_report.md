@@ -1,3 +1,24 @@
+## Research Question & Simple Final Conclusion (A2 Level)
+
+### Question 8: How does company debt and valuation load affect price volatility, profit (ROE), and market size?
+
+**Formulas Used in This Analysis:**
+- **OLS Linear Regression:** `Y = b0 + b1 * X + e` (We use this line to see how `Y` changes when `X` grows by 1 unit across `N = 167` companies.)
+- **Pearson Correlation (`r`):** `r = sum((X - X_mean)*(Y - Y_mean)) / sqrt(sum((X - X_mean)^2) * sum((Y - Y_mean)^2))` (Measures straight-line link from `-1` to `+1`.)
+- **Spearman Rank Correlation (`rho`):** `rho = 1 - (6 * sum(d^2)) / (N * (N^2 - 1))` (Measures rank-order link so extreme values do not distort the result.)
+- **Adjusted R-squared (`Adj R2`):** `Adj_R2 = 1 - ((1 - R2) * (N - 1) / (N - 2))` (Shows how much of `Y` is explained by `X`.)
+- **Statistical Significance (`t` and `p`):** `t = b1 / SE(b1)` (If `p < 0.05`, the link is statistically real, marked with `**` or `***`; if `p >= 0.10`, it is not significant, marked `ns`.)
+- **Proxy Formulas:** `proxy_debt_valuation_load = market_cap_b / pe_ratio`; `proxy_estimate_reaction_shock = daily_return * log10(volume)`; `proxy_pbr_book_multiple = market_cap_b / |roe_pct|`.
+
+**Clear Evidence & Findings (`N = 167` Semiconductor Companies):**
+- **proxy_debt_valuation_load vs return_volatility:** There is a almost zero negative (one goes up, the other goes down) link (not statistically significant). Exact numbers: `Pearson r = -0.02121`, `Spearman rho = -0.021375`, `Adj R2 = -0.005608`, `OLS line: Y = 0.04486 + (-0.000204) * X`, `t = -0.2725`, `p = 0.785574` (`ns`), `RMSE = 0.044868`.
+- **proxy_debt_valuation_load vs roe_pct:** There is a very strong negative (one goes up, the other goes down) link (statistically significant). Exact numbers: `Pearson r = -0.756348`, `Spearman rho = -1.0`, `Adj R2 = 0.569469`, `OLS line: Y = 27.360944 + (-1.280956) * X`, `t = -14.8516`, `p = 0.0` (`***`), `RMSE = 5.174576`.
+- **proxy_debt_valuation_load vs market_cap_b:** There is a very strong positive (both go up together) link (statistically significant). Exact numbers: `Pearson r = 0.997604`, `Spearman rho = 1.0`, `Adj R2 = 0.995186`, `OLS line: Y = 49.41437 + (13.650376) * X`, `t = 185.2432`, `p = 0.0` (`***`), `RMSE = 4.420955`.
+
+**Final Answer for Q8:** Yes, the data (`N = 167`) gives clear evidence for strong relationships in `proxy_debt_valuation_load vs roe_pct` (`r = -0.756348`, `p = 0.0`), `proxy_debt_valuation_load vs market_cap_b` (`r = 0.997604`, `p = 0.0`). Other pairs with high `p-value` (`ns`) show little or no direct linear effect.
+
+---
+
 # Q8: Debt/Leverage Valuation Load & Volatility Analysis (N=167)
 
 - **Sample Size:** $N = 167$ Semiconductor companies (out of 4836 catalog firms, 3.4533%)
