@@ -25,3 +25,8 @@
 - **Weak/Moderate Negative (-0.70 < r < 0)** (`#d97706`)
 - **Strong Negative (r <= -0.70)** (`#dc2626`)
 - **Adjusted R2 / Spearman Rho** (`#6d28d9`)
+
+## Derived Proxy Variables (N=167)
+- **proxy_debt_valuation_load** (`market_cap_b / max(1.0, pe_ratio)`): N=167, mean=6.19801, std=4.684639, min=0.956854, max=18.795842
+- **proxy_estimate_reaction_shock** (`daily_return * log10(max(10.0, abs(volume)))`): N=167, mean=-0.005476, std=0.356861, min=-0.922933, max=0.733165
+- **proxy_pbr_book_multiple** (`market_cap_b / max(1.0, abs(roe_pct))`): N=167, mean=9.03462, std=6.844927, min=1.2408, max=27.117692

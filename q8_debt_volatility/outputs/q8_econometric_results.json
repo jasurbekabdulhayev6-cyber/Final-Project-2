@@ -71,5 +71,45 @@
       "significance": "***",
       "rmse": 4.420955
     }
-  ]
+  ],
+  "derived_proxy_variables": {
+    "proxy_debt_valuation_load": {
+      "n": 167,
+      "mean": 6.19801,
+      "std": 4.684639,
+      "min": 0.956854,
+      "max": 18.795842,
+      "formula": "market_cap_b / max(1.0, pe_ratio)",
+      "target_questions": [
+        "Q8",
+        "Q9"
+      ],
+      "role": "Proxy leverage and valuation capital load across N=167 semiconductor firms"
+    },
+    "proxy_estimate_reaction_shock": {
+      "n": 167,
+      "mean": -0.005476,
+      "std": 0.356861,
+      "min": -0.922933,
+      "max": 0.733165,
+      "formula": "daily_return * log10(max(10.0, abs(volume)))",
+      "target_questions": [
+        "Q7",
+        "Q9"
+      ],
+      "role": "Proxy earnings/estimate reaction shock scaled by trading liquidity across N=167 firms"
+    },
+    "proxy_pbr_book_multiple": {
+      "n": 167,
+      "mean": 9.03462,
+      "std": 6.844927,
+      "min": 1.2408,
+      "max": 27.117692,
+      "formula": "market_cap_b / max(1.0, abs(roe_pct))",
+      "target_questions": [
+        "Q9"
+      ],
+      "role": "Proxy Price-to-Book / valuation-to-profitability multiple across N=167 firms"
+    }
+  }
 }

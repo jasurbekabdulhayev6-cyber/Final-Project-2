@@ -43,3 +43,8 @@
 | Q9 | proxy_pbr_book_multiple vs roe_pct | 167 | -0.767791 | -1.0 | 0.587015 | -0.889944 | -15.3932 | 0.0 | *** |
 | Q9 | proxy_debt_valuation_load vs proxy_pbr_book_multiple | 167 | 0.999798 | 1.0 | 0.999593 | 1.460847 | 638.3827 | 0.0 | *** |
 | Q9 | proxy_estimate_reaction_shock vs proxy_pbr_book_multiple | 167 | -0.095428 | -0.078025 | 0.003101 | -1.830398 | -1.2314 | 0.219923 | ns |
+
+## Derived Proxy Variables (N=167)
+- **proxy_debt_valuation_load** (`market_cap_b / max(1.0, pe_ratio)`): N=167, mean=6.19801, std=4.684639 — Proxy leverage and valuation capital load across N=167 semiconductor firms
+- **proxy_estimate_reaction_shock** (`daily_return * log10(max(10.0, abs(volume)))`): N=167, mean=-0.005476, std=0.356861 — Proxy earnings/estimate reaction shock scaled by trading liquidity across N=167 firms
+- **proxy_pbr_book_multiple** (`market_cap_b / max(1.0, abs(roe_pct))`): N=167, mean=9.03462, std=6.844927 — Proxy Price-to-Book / valuation-to-profitability multiple across N=167 firms
