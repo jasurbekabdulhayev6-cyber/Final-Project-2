@@ -1,19 +1,18 @@
 {
-  "question": "Q2: Did the gap in returns between sectors widen or narrow?",
+  "question": "Q2: Did the gap in returns between sectors widen or narrow? (Focus: Semiconductors and semiconductor equipment)",
   "focus_sector": "Semiconductors and semiconductor equipment",
-  "semiconductors_in_local_q2_file": [],
-  "define": {
-    "client_question": "Sektorlar o'rtasidagi daromad farqi vaqt davomida kengaydimi yoki toraydimi, va tafovutning asosiy qismini qaysi sektorlar yaratdi?",
-    "metrics": "Sektor bo'yicha o'rtacha daromad (mean), ichki tarqoqlik (std), sektorlararo yoyilma (max - min va stdev), hamda cap-weighted / equal-weighted sezgirligi.",
-    "exclusions_and_limits": "Lokal faylda kunlik vaqt qatori o'rniga jamlangan ko'rsatkichlar mavjud; to'liq kunlik seriya serverdagi panel_q1_q9.csv da."
+  "semiconductors_universe": {
+    "companies_in_sector": 0,
+    "total_companies_in_master_csv": 0,
+    "dispersion_rows_for_semiconductors": []
   },
-  "describe": {
-    "sector_count": 6,
-    "mean_return_min": -0.00350885,
-    "mean_return_max": 0.0016819708333333334,
-    "mean_return_range_max_minus_min": 0.005190820833333333,
-    "mean_return_std_across_sectors": 0.00194959,
-    "mean_within_sector_std": 0.0237964,
+  "sector_return_gap_analysis": {
+    "local_sector_rows_count": 6,
+    "mean_min": -0.00350885,
+    "mean_max": 0.0016819708333333334,
+    "mean_range_max_minus_min": 0.005190820833333333,
+    "across_sector_mean_stdev": 0.00194959,
+    "average_within_sector_std": 0.0237964,
     "highest_mean_sector": {
       "sector": "Healthcare",
       "count": 480.0,
@@ -25,64 +24,9 @@
       "count": 480.0,
       "mean": -0.00350885,
       "std": 0.023667576837864083
-    },
-    "top_3_highest_sectors": [
-      {
-        "sector": "Healthcare",
-        "count": 480.0,
-        "mean": 0.0016819708333333334,
-        "std": 0.024063336575012213
-      },
-      {
-        "sector": "Industrial",
-        "count": 480.0,
-        "mean": 0.0012138020833333332,
-        "std": 0.023726525518630342
-      },
-      {
-        "sector": "Finance",
-        "count": 480.0,
-        "mean": 0.0008285895833333332,
-        "std": 0.023601714875778685
-      }
-    ],
-    "bottom_3_lowest_sectors": [
-      {
-        "sector": "Consumer",
-        "count": 480.0,
-        "mean": -0.0006763687499999999,
-        "std": 0.023792885642514416
-      },
-      {
-        "sector": "Tech",
-        "count": 480.0,
-        "mean": -0.0013356895833333334,
-        "std": 0.023926386345426712
-      },
-      {
-        "sector": "Energy",
-        "count": 480.0,
-        "mean": -0.00350885,
-        "std": 0.023667576837864083
-      }
-    ],
-    "q2_unified_json_present": true
+    }
   },
-  "compare": {
-    "extreme_spread_vs_interior_spread": {
-      "outer_gap_rank1_minus_last": 0.005190820833333333,
-      "inner_gap_rank2_minus_second_last": 0.0025494916666666664
-    },
-    "baseline_note": "Sektorlar o'rtasidagi farqni tasodifiy/equal-weighted bazaviy daromad bilan solishtirganda chekka sektorlar (eng yuqori va eng past daromadli sektorlar) umumiy yoyilmaning katta qismini tashkil etadi."
-  },
-  "interpret": {
-    "one_line_takeaway": "Sektorlar o'rtasidagi daromad tafovutida chekka yuqori va past daromadli sektorlar asosiy farqni yaratadi; kunlik dinamikani aniqlash uchun serverdagi vaqt qatori bilan tekshirish zarur.",
-    "key_points": [
-      "Sektorlararo o'rtacha daromadlar orasida sezilarli farq ko'rinadi.",
-      "Eng yuqori va eng past ko'rsatkichli sektorlar tafovut kengligini belgilaydi.",
-      "Lokal fayldagi jamlangan qiymatlar vaqt o'tishi bilan kengayish/torayish trayektoriyasini to'liq ko'rsatmaydi."
-    ]
-  },
+  "time_series_note": "Lokal fayllarda kunlik/davriy ketma-ket daromad seriyasi yo'q; tafovutning davr davomida kengayishi yoki torayishini vaqt o'qi bo'yicha aniq tasdiqlash uchun kunlik/davriy panel ma'lumotlari zarur.",
   "sectors": [
     {
       "sector": "Healthcare",
