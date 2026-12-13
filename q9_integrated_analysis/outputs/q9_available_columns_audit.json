@@ -1,0 +1,83 @@
+[
+  {
+    "file": "Final-Project-GitHub\\TOTAL RESULT\\q5_9_numeric_summary.csv",
+    "sampled_rows": 6,
+    "all_columns": [
+      "count",
+      "mean",
+      "std",
+      "min",
+      "25%",
+      "50%",
+      "75%",
+      "max"
+    ],
+    "candidate_numeric_columns": [
+      {
+        "column": "std",
+        "numeric_in_first_200": 6
+      }
+    ]
+  },
+  {
+    "file": "Final-Project-GitHub\\TOTAL RESULT\\q6_sector_dispersion.csv",
+    "sampled_rows": 6,
+    "all_columns": [
+      "sector",
+      "count",
+      "mean",
+      "std"
+    ],
+    "candidate_numeric_columns": [
+      {
+        "column": "std",
+        "numeric_in_first_200": 6
+      }
+    ]
+  },
+  {
+    "file": "Final-Project-GitHub\\TOTAL RESULT\\q7_correlation_matrix.csv",
+    "sampled_rows": 4,
+    "all_columns": [
+      "daily_return",
+      "market_cap_b",
+      "roe_pct",
+      "pe_ratio"
+    ],
+    "candidate_numeric_columns": [
+      {
+        "column": "daily_return",
+        "numeric_in_first_200": 4
+      }
+    ]
+  },
+  {
+    "file": "Final-Project-GitHub\\TOTAL RESULT\\q8_volume_spikes_top95.csv",
+    "sampled_rows": 100,
+    "all_columns": [
+      "date",
+      "ticker",
+      "sector",
+      "close",
+      "daily_return",
+      "market_cap_b",
+      "volume",
+      "roe_pct",
+      "pe_ratio"
+    ],
+    "candidate_numeric_columns": [
+      {
+        "column": "close",
+        "numeric_in_first_200": 100
+      },
+      {
+        "column": "daily_return",
+        "numeric_in_first_200": 100
+      },
+      {
+        "column": "volume",
+        "numeric_in_first_200": 100
+      }
+    ]
+  }
+]
