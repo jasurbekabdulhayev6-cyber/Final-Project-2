@@ -6,6 +6,13 @@
   "all_columns_any_match_count": 240,
   "total_catalog_companies": 4836,
   "focus_sector_share_pct": 3.4533,
+  "market_breakdown_within_167": [
+    {
+      "market": "KOSPI",
+      "count": 167,
+      "share_within_167_pct": 100.0
+    }
+  ],
   "q3_report_metrics": {
     "overall_pairwise_corr": 0.5669,
     "overall_ci95": [
@@ -22,6 +29,7 @@
       0.3213,
       0.3319
     ],
+    "diff_sharp_minus_ordinary": 0.5009,
     "n_pairs": 2628,
     "raw_q3_lines": [
       "--- Q3: CROSS-SECTOR CORRELATION (SHARP MOVES VS ORDINARY DAYS) ---",
@@ -210,7 +218,7 @@
   ],
   "methodological_notes": [
     "167 ta kompaniya 'sector_en' ustuni bo'yicha 'Semiconductors and semiconductor equipment' ga aniq kiruvchi ro'yxatdir.",
-    "240 ta soni esa barcha ustunlar bo'yicha 'semiconductor' so'zi qidirilganda (167 ta sector_en + 80 ta faqat name_en) chiqqan kengroq natijadir.",
-    "Keskin bozor harakatlari kunlarida (0.8275) korrelyatsiya oddiy kunlardagiga (0.3266) nisbatan ancha yuqori; vaqt bo'yicha alohida davriy korrelyatsiya jadvali tayyor fayllarda berilmagan."
+    "240 ta natija barcha ustunlar bo'yicha 'semiconductor' qidirilganda chiqadi: 167 ta 'sector_en' + 73 ta faqat 'name_en'.",
+    "Keskin bozor harakatlari kunlarida (0.8275) korrelyatsiya oddiy kunlardagiga (0.3266) nisbatan +0.5009 ga yuqori; alohida vaqt bo'yicha korrelyatsiya dinamikasi jadvali lokal fayllarda berilmagan."
   ]
 }
