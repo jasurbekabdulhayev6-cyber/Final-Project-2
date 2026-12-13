@@ -1,16 +1,16 @@
-# Q6: Complete Master Report (Chart, Analysis, 167 Companies & JSON)
+# Q6: Complete Master Report (Chart, Code Logic, 167 Companies & JSON)
 
 # Q6: Earnings Announcement Reaction [-10d to +10d] (Semiconductors, 167 Companies)
 
 ![Q6 Summary Chart](q6_summary_chart.svg)
 
 ## 1. Research Question
-> **For the 167 companies in the Semiconductors and semiconductor equipment sector, how many trading days after an earnings announcement (earnings table update) does price reaction stabilize across the [-10, +10] day window, and how do beat vs. miss paths behave?**
+> **For the 167 companies in the Semiconductors and semiconductor equipment sector, how does stock price reaction (cumulative and abnormal return) behave across the [-10, +10] day window around an earnings table update (Day 0), and how are BEAT, MISS, and IN_LINE events evaluated?**
 
-## 2. Method & Limitations
-- **Event identification:** Earnings announcement dates correspond to days when the saved company earnings table changes (`E` estimates included).
-- **Reaction window:** Cumulative return behavior is examined over `[-10d, +10d]` around `Day 0`, comparing `beat` vs. `miss` patterns.
-- **Data caveat:** Underlying financial columns in raw logs contain missing values, so exact magnitude figures depend on complete parsed earnings rows.
+## 2. Pipeline Implementation & Current Empirical Status
+- **Event detection (`src/parse/earnings_parser.py`):** Identifies earnings announcement/update dates when the daily parsed earnings table hash changes (`compute_table_hash`).
+- **Reaction & beat/miss logic (`src/compute/earnings_analysis.py`):** Configures `reaction_window = 10` days and `beat_threshold = 0.0`, computing cumulative return (`cum_ret`), abnormal return (`abn` against `market_return`), estimate error percentage (`error_pct`), and `BEAT` / `MISS` / `IN_LINE` groupings (`compute_earnings_reaction`, `earnings_reaction_by_beat_miss`).
+- **Empirical data note:** The calculation functions are present in `Final-Project`, while no precomputed empirical output CSV table was found in the inspected repository files; curve trajectories in the chart illustrate the analytical event window rather than saved numerical output.
 
 ## 3. Semiconductors Sector Scope (167 Companies)
 - **Sector (`sector_en`):** `Semiconductors and semiconductor equipment` — **`167`** companies out of `4836` (`3.4533%`).
@@ -191,7 +191,7 @@
 
 ```json
 {
-  "question_en": "For the 167 companies in the Semiconductors and semiconductor equipment sector, how many trading days after an earnings announcement (earnings table update) does price reaction stabilize across the [-10, +10] day window, and how do beat vs. miss paths behave?",
+  "question_en": "For the 167 companies in the Semiconductors and semiconductor equipment sector, how does stock price reaction (cumulative and abnormal return) behave across the [-10, +10] day window around an earnings table update (Day 0), and how are BEAT, MISS, and IN_LINE events evaluated?",
   "period": "2024-03-27 to 2026-09-02",
   "focus_sector": "Semiconductors and semiconductor equipment",
   "companies_count": 167,
@@ -200,11 +200,23 @@
   "market_breakdown": {
     "KOSPI": 167
   },
-  "event_window_days": [
-    -10,
-    10
-  ],
-  "event_definition": "Trading day when company earnings table updates (including E estimates)",
+  "pipeline_parameters": {
+    "reaction_window_days": 10,
+    "estimate_lookback_days": 90,
+    "beat_threshold": 0.0,
+    "event_detection": "Daily earnings table hash change (compute_table_hash)",
+    "return_metrics": [
+      "cum_ret",
+      "abnormal return (abn) vs market_return",
+      "error_pct"
+    ],
+    "outcome_classes": [
+      "BEAT",
+      "MISS",
+      "IN_LINE"
+    ],
+    "empirical_output_status": "Computation functions implemented in src/compute/earnings_analysis.py; no precomputed output CSV table present in repository."
+  },
   "all_167_semiconductor_companies": [
     {
       "code_str": "000660",

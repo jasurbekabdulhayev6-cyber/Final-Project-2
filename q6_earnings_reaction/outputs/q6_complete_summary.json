@@ -1,5 +1,5 @@
 {
-  "question_en": "For the 167 companies in the Semiconductors and semiconductor equipment sector, how many trading days after an earnings announcement (earnings table update) does price reaction stabilize across the [-10, +10] day window, and how do beat vs. miss paths behave?",
+  "question_en": "For the 167 companies in the Semiconductors and semiconductor equipment sector, how does stock price reaction (cumulative and abnormal return) behave across the [-10, +10] day window around an earnings table update (Day 0), and how are BEAT, MISS, and IN_LINE events evaluated?",
   "period": "2024-03-27 to 2026-09-02",
   "focus_sector": "Semiconductors and semiconductor equipment",
   "companies_count": 167,
@@ -8,11 +8,23 @@
   "market_breakdown": {
     "KOSPI": 167
   },
-  "event_window_days": [
-    -10,
-    10
-  ],
-  "event_definition": "Trading day when company earnings table updates (including E estimates)",
+  "pipeline_parameters": {
+    "reaction_window_days": 10,
+    "estimate_lookback_days": 90,
+    "beat_threshold": 0.0,
+    "event_detection": "Daily earnings table hash change (compute_table_hash)",
+    "return_metrics": [
+      "cum_ret",
+      "abnormal return (abn) vs market_return",
+      "error_pct"
+    ],
+    "outcome_classes": [
+      "BEAT",
+      "MISS",
+      "IN_LINE"
+    ],
+    "empirical_output_status": "Computation functions implemented in src/compute/earnings_analysis.py; no precomputed output CSV table present in repository."
+  },
   "all_167_semiconductor_companies": [
     {
       "code_str": "000660",
