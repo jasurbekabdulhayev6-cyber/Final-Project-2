@@ -1,0 +1,75 @@
+{
+  "question_id": "Q3",
+  "title": "Q3: Valuation Multiples (PE Ratio), Price & Market Size Structure (N=167)",
+  "sample_size_n": 167,
+  "scope": {
+    "focus_sector": "Semiconductors and semiconductor equipment",
+    "semiconductor_firms": 167,
+    "total_catalog_companies": 4836,
+    "share_pct": 3.4533
+  },
+  "econometric_formulas": [
+    "1. OLS Linear Model: Y_i = beta_0 + beta_1 * X_i + epsilon_i  (estimated across N=167 Semiconductor firms)",
+    "2. Pearson Linear Correlation: r = sum((X_i - X_bar)*(Y_i - Y_bar)) / sqrt(sum((X_i - X_bar)^2) * sum((Y_i - Y_bar)^2))",
+    "3. Spearman Rank Correlation: rho = 1 - (6 * sum(d_i^2)) / (N * (N^2 - 1))",
+    "4. Adjusted R-squared: Adj_R2 = 1 - ((1 - R2) * (N - 1) / (N - 2))",
+    "5. Hypothesis Test: t = beta_1 / SE(beta_1), two-tailed p-value (*** p<0.01, ** p<0.05, * p<0.10), RMSE = sqrt(mean(epsilon_i^2))",
+    "6. Proxy Definitions: proxy_debt_valuation_load = market_cap_b / pe_ratio; proxy_estimate_reaction_shock = daily_return * log10(volume); proxy_pbr_book_multiple = market_cap_b / |roe_pct|"
+  ],
+  "regression_and_correlation_results": [
+    {
+      "pair": "market_cap_b vs pe_ratio",
+      "x_var": "market_cap_b",
+      "y_var": "pe_ratio",
+      "hypothesis": "Valuation multiple compression/expansion across firm size",
+      "n": 167,
+      "pearson_r": -0.825274,
+      "spearman_rho": -1.0,
+      "r2": 0.681077,
+      "adj_r2": 0.679144,
+      "beta1_slope": -0.126234,
+      "beta0_intercept": 44.41258,
+      "se_beta1": 0.006725,
+      "t_stat": -18.7714,
+      "p_value": 0.0,
+      "significance": "***",
+      "rmse": 5.520528
+    },
+    {
+      "pair": "close vs market_cap_b",
+      "x_var": "close",
+      "y_var": "market_cap_b",
+      "hypothesis": "Share price alignment with total market capitalization",
+      "n": 167,
+      "pearson_r": 0.998093,
+      "spearman_rho": 1.0,
+      "r2": 0.99619,
+      "adj_r2": 0.996167,
+      "beta1_slope": 0.522085,
+      "beta0_intercept": 42.135199,
+      "se_beta1": 0.002513,
+      "t_stat": 207.7173,
+      "p_value": 0.0,
+      "significance": "***",
+      "rmse": 3.94456
+    },
+    {
+      "pair": "earnings_yield vs market_cap_b",
+      "x_var": "earnings_yield",
+      "y_var": "market_cap_b",
+      "hypothesis": "Earnings yield (E/P) scaling across semiconductor firms",
+      "n": 167,
+      "pearson_r": 0.953145,
+      "spearman_rho": 1.0,
+      "r2": 0.908485,
+      "adj_r2": 0.907931,
+      "beta1_slope": 48.884524,
+      "beta0_intercept": -64.370668,
+      "se_beta1": 1.207858,
+      "t_stat": 40.4721,
+      "p_value": 0.0,
+      "significance": "***",
+      "rmse": 19.333197
+    }
+  ]
+}

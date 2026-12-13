@@ -1,12 +1,26 @@
-# Q3: Price, Market Cap, Valuation (PE Ratio) & Profitability (ROE) Structure
+# Q3: Valuation Multiples (PE Ratio), Price & Market Size Structure (N=167)
 
-- **Scope:** 167 Semiconductor firms out of 4836 total companies (3.4533%)
-- **Note:** Unrelated `top30` sector-move columns were removed from Q3.
+- **Sample Size:** $N = 167$ Semiconductor companies (out of 4836 catalog firms, 3.4533%)
 
-## Numeric Relationships (Pearson r & OLS)
-- **close vs market_cap_b**: n=7, r=0.984189, R²=0.968628, slope=0.559386, intercept=25.856225
-- **close vs pe_ratio**: n=7, r=0.96076, R²=0.923059, slope=0.094819, intercept=6.54133
-- **market_cap_b vs pe_ratio**: n=7, r=0.992935, R²=0.98592, slope=0.172413, intercept=1.827432
-- **close vs market_cap_b**: n=100, r=0.038418, R²=0.001476, slope=0.017033, intercept=118.012297
-- **close vs pe_ratio**: n=100, r=-0.126014, R²=0.015879, slope=-0.011116, intercept=23.657091
-- **close vs roe_pct**: n=100, r=0.167601, R²=0.02809, slope=0.010675, intercept=13.032257
+## Econometric Methodology & Formulas
+- 1. OLS Linear Model: Y_i = beta_0 + beta_1 * X_i + epsilon_i  (estimated across N=167 Semiconductor firms)
+- 2. Pearson Linear Correlation: r = sum((X_i - X_bar)*(Y_i - Y_bar)) / sqrt(sum((X_i - X_bar)^2) * sum((Y_i - Y_bar)^2))
+- 3. Spearman Rank Correlation: rho = 1 - (6 * sum(d_i^2)) / (N * (N^2 - 1))
+- 4. Adjusted R-squared: Adj_R2 = 1 - ((1 - R2) * (N - 1) / (N - 2))
+- 5. Hypothesis Test: t = beta_1 / SE(beta_1), two-tailed p-value (*** p<0.01, ** p<0.05, * p<0.10), RMSE = sqrt(mean(epsilon_i^2))
+- 6. Proxy Definitions: proxy_debt_valuation_load = market_cap_b / pe_ratio; proxy_estimate_reaction_shock = daily_return * log10(volume); proxy_pbr_book_multiple = market_cap_b / |roe_pct|
+
+## OLS Regression & Correlation Results ($N=167$)
+
+| Variable Pair | N | Pearson r | Spearman rho | R² | Adj R² | Slope (beta_1) | Intercept (beta_0) | t-stat | p-value | Sig | RMSE |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|:---:|---:|
+| market_cap_b vs pe_ratio | 167 | -0.825274 | -1.0 | 0.681077 | 0.679144 | -0.126234 | 44.41258 | -18.7714 | 0.0 | *** | 5.520528 |
+| close vs market_cap_b | 167 | 0.998093 | 1.0 | 0.99619 | 0.996167 | 0.522085 | 42.135199 | 207.7173 | 0.0 | *** | 3.94456 |
+| earnings_yield vs market_cap_b | 167 | 0.953145 | 1.0 | 0.908485 | 0.907931 | 48.884524 | -64.370668 | 40.4721 | 0.0 | *** | 19.333197 |
+
+## Chart Color Legend
+- **Strong Positive (r >= 0.70)** (`#1d4ed8`)
+- **Moderate/Weak Positive (0 < r < 0.70)** (`#0d9488`)
+- **Weak/Moderate Negative (-0.70 < r < 0)** (`#d97706`)
+- **Strong Negative (r <= -0.70)** (`#dc2626`)
+- **Adjusted R2 / Spearman Rho** (`#6d28d9`)

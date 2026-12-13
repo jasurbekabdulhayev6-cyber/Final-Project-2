@@ -1,0 +1,5 @@
+﻿pair,n,pearson_r,spearman_rho,r2,adj_r2,beta1_slope,beta0_intercept,se_beta1,t_stat,p_value,significance,rmse
+proxy_pbr_book_multiple vs pe_ratio,167,-0.807795,-1.0,0.652533,0.650427,-1.157109,37.948744,0.065734,-17.603,0.0,***,5.762282
+proxy_pbr_book_multiple vs roe_pct,167,-0.767791,-1.0,0.589503,0.587015,-0.889944,27.461872,0.057814,-15.3932,0.0,***,5.068035
+proxy_debt_valuation_load vs proxy_pbr_book_multiple,167,0.999798,1.0,0.999595,0.999593,1.460847,-0.019727,0.002288,638.3827,0.0,***,0.13729
+proxy_estimate_reaction_shock vs proxy_pbr_book_multiple,167,-0.095428,-0.078025,0.009107,0.003101,-1.830398,9.024597,1.486419,-1.2314,0.219923,ns,6.793259

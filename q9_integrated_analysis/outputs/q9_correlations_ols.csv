@@ -1,6 +1,0 @@
-﻿pair,n,pearson_r,r2,slope,intercept
-proxy_pbr_book_multiple vs pe_ratio,167,-0.807795,0.652533,-1.157109,37.948744
-proxy_pbr_book_multiple vs roe_pct,167,-0.767791,0.589503,-0.889944,27.461872
-proxy_debt_valuation_load vs proxy_pbr_book_multiple,167,0.999798,0.999595,1.460847,-0.019727
-proxy_estimate_reaction_shock vs proxy_pbr_book_multiple,167,-0.095428,0.009107,-1.830398,9.024597
-market_cap_b vs pe_ratio,167,-0.825274,0.681077,-0.126234,44.41258

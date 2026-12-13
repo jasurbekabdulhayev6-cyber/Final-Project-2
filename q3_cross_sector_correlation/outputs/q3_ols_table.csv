@@ -1,0 +1,4 @@
+﻿pair,n,pearson_r,spearman_rho,r2,adj_r2,beta1_slope,beta0_intercept,se_beta1,t_stat,p_value,significance,rmse
+market_cap_b vs pe_ratio,167,-0.825274,-1.0,0.681077,0.679144,-0.126234,44.41258,0.006725,-18.7714,0.0,***,5.520528
+close vs market_cap_b,167,0.998093,1.0,0.99619,0.996167,0.522085,42.135199,0.002513,207.7173,0.0,***,3.94456
+earnings_yield vs market_cap_b,167,0.953145,1.0,0.908485,0.907931,48.884524,-64.370668,1.207858,40.4721,0.0,***,19.333197

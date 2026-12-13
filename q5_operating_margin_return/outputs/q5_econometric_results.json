@@ -1,0 +1,75 @@
+{
+  "question_id": "Q5",
+  "title": "Q5: Profitability (ROE) vs Valuation (PE Ratio) & Market Size (N=167)",
+  "sample_size_n": 167,
+  "scope": {
+    "focus_sector": "Semiconductors and semiconductor equipment",
+    "semiconductor_firms": 167,
+    "total_catalog_companies": 4836,
+    "share_pct": 3.4533
+  },
+  "econometric_formulas": [
+    "1. OLS Linear Model: Y_i = beta_0 + beta_1 * X_i + epsilon_i  (estimated across N=167 Semiconductor firms)",
+    "2. Pearson Linear Correlation: r = sum((X_i - X_bar)*(Y_i - Y_bar)) / sqrt(sum((X_i - X_bar)^2) * sum((Y_i - Y_bar)^2))",
+    "3. Spearman Rank Correlation: rho = 1 - (6 * sum(d_i^2)) / (N * (N^2 - 1))",
+    "4. Adjusted R-squared: Adj_R2 = 1 - ((1 - R2) * (N - 1) / (N - 2))",
+    "5. Hypothesis Test: t = beta_1 / SE(beta_1), two-tailed p-value (*** p<0.01, ** p<0.05, * p<0.10), RMSE = sqrt(mean(epsilon_i^2))",
+    "6. Proxy Definitions: proxy_debt_valuation_load = market_cap_b / pe_ratio; proxy_estimate_reaction_shock = daily_return * log10(volume); proxy_pbr_book_multiple = market_cap_b / |roe_pct|"
+  ],
+  "regression_and_correlation_results": [
+    {
+      "pair": "roe_pct vs pe_ratio",
+      "x_var": "roe_pct",
+      "y_var": "pe_ratio",
+      "hypothesis": "Profitability (ROE) alignment with valuation multiples (PE Ratio)",
+      "n": 167,
+      "pearson_r": 0.997542,
+      "spearman_rho": 1.0,
+      "r2": 0.995089,
+      "adj_r2": 0.995059,
+      "beta1_slope": 1.232776,
+      "beta0_intercept": 3.552262,
+      "se_beta1": 0.006742,
+      "t_stat": 182.8501,
+      "p_value": 0.0,
+      "significance": "***",
+      "rmse": 0.685039
+    },
+    {
+      "pair": "roe_pct vs market_cap_b",
+      "x_var": "roe_pct",
+      "y_var": "market_cap_b",
+      "hypothesis": "Profitability scaling across firm size",
+      "n": 167,
+      "pearson_r": -0.786491,
+      "spearman_rho": -1.0,
+      "r2": 0.618569,
+      "adj_r2": 0.616257,
+      "beta1_slope": -6.354298,
+      "beta0_intercept": 257.429949,
+      "se_beta1": 0.388454,
+      "t_stat": -16.3579,
+      "p_value": 0.0,
+      "significance": "***",
+      "rmse": 39.469916
+    },
+    {
+      "pair": "roe_pct vs daily_return",
+      "x_var": "roe_pct",
+      "y_var": "daily_return",
+      "hypothesis": "Profitability impact on daily return performance",
+      "n": 167,
+      "pearson_r": 0.067988,
+      "spearman_rho": 0.064974,
+      "r2": 0.004622,
+      "adj_r2": -0.00141,
+      "beta1_slope": 0.000458,
+      "beta0_intercept": -0.009315,
+      "se_beta1": 0.000523,
+      "t_stat": 0.8753,
+      "p_value": 0.382658,
+      "significance": "ns",
+      "rmse": 0.053107
+    }
+  ]
+}

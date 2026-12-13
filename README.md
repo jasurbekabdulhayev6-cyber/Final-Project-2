@@ -1,0 +1,45 @@
+# Semiconductor Sector Empirical & Econometric Analysis (Q1 - Q9, N = 167)
+
+- **Target Universe:** 167 Semiconductor firms (`Semiconductors and semiconductor equipment`) out of 4836 total companies (3.4533%).
+- **Unified Sample Size:** Every question (Q1 through Q9) is evaluated across all $N = 167$ semiconductor firms.
+
+## Econometric Estimation Framework
+- 1. OLS Linear Model: Y_i = beta_0 + beta_1 * X_i + epsilon_i  (estimated across N=167 Semiconductor firms)
+- 2. Pearson Linear Correlation: r = sum((X_i - X_bar)*(Y_i - Y_bar)) / sqrt(sum((X_i - X_bar)^2) * sum((Y_i - Y_bar)^2))
+- 3. Spearman Rank Correlation: rho = 1 - (6 * sum(d_i^2)) / (N * (N^2 - 1))
+- 4. Adjusted R-squared: Adj_R2 = 1 - ((1 - R2) * (N - 1) / (N - 2))
+- 5. Hypothesis Test: t = beta_1 / SE(beta_1), two-tailed p-value (*** p<0.01, ** p<0.05, * p<0.10), RMSE = sqrt(mean(epsilon_i^2))
+- 6. Proxy Definitions: proxy_debt_valuation_load = market_cap_b / pe_ratio; proxy_estimate_reaction_shock = daily_return * log10(volume); proxy_pbr_book_multiple = market_cap_b / |roe_pct|
+
+## Summary of Key Empirical Results (Q1 - Q9)
+
+| Question | Variable Pair | N | Pearson r | Spearman rho | Adj R² | Slope | t-stat | p-value | Sig |
+|:---:|---|---:|---:|---:|---:|---:|---:|---:|:---:|
+| Q1 | rank_momentum vs market_cap_b | 167 | -0.94771 | -1.0 | 0.897537 | -208.556458 | -38.1458 | 0.0 | *** |
+| Q1 | rank_momentum vs close | 167 | -0.92957 | -1.0 | 0.863276 | -391.074982 | -32.3903 | 0.0 | *** |
+| Q1 | tier_score vs market_cap_b | 167 | 0.94771 | 1.0 | 0.897537 | 695.188165 | 38.1458 | 0.0 | *** |
+| Q2 | log_volume vs market_cap_b | 167 | 0.986678 | 1.0 | 0.973373 | 115.861031 | 77.9057 | 0.0 | *** |
+| Q2 | log_volume vs daily_return | 167 | -0.089946 | -0.064974 | 0.002079 | -0.008797 | -1.1601 | 0.247694 | ns |
+| Q2 | rank_momentum vs log_volume | 167 | -0.925103 | -1.0 | 0.854941 | -1.733709 | -31.2948 | 0.0 | *** |
+| Q3 | market_cap_b vs pe_ratio | 167 | -0.825274 | -1.0 | 0.679144 | -0.126234 | -18.7714 | 0.0 | *** |
+| Q3 | close vs market_cap_b | 167 | 0.998093 | 1.0 | 0.996167 | 0.522085 | 207.7173 | 0.0 | *** |
+| Q3 | earnings_yield vs market_cap_b | 167 | 0.953145 | 1.0 | 0.907931 | 48.884524 | 40.4721 | 0.0 | *** |
+| Q4 | log_volume vs return_volatility | 167 | -0.01806 | -0.021375 | -0.005732 | -0.001489 | -0.232 | 0.816808 | ns |
+| Q4 | market_cap_b vs return_volatility | 167 | -0.021262 | -0.021375 | -0.005606 | -1.5e-05 | -0.2732 | 0.785055 | ns |
+| Q4 | close vs return_volatility | 167 | -0.020231 | -0.021375 | -0.005649 | -7e-06 | -0.2599 | 0.795244 | ns |
+| Q5 | roe_pct vs pe_ratio | 167 | 0.997542 | 1.0 | 0.995059 | 1.232776 | 182.8501 | 0.0 | *** |
+| Q5 | roe_pct vs market_cap_b | 167 | -0.786491 | -1.0 | 0.616257 | -6.354298 | -16.3579 | 0.0 | *** |
+| Q5 | roe_pct vs daily_return | 167 | 0.067988 | 0.064974 | -0.00141 | 0.000458 | 0.8753 | 0.382658 | ns |
+| Q6 | earnings_yield vs roe_pct | 167 | -0.927524 | -1.0 | 0.859455 | -5.88795 | -31.8765 | 0.0 | *** |
+| Q6 | earnings_yield vs daily_return | 167 | -0.090832 | -0.064974 | 0.00224 | -0.00388 | -1.1716 | 0.243051 | ns |
+| Q6 | roe_pct vs return_volatility | 167 | 0.024944 | 0.021375 | -0.005435 | 0.000142 | 0.3205 | 0.74899 | ns |
+| Q7 | proxy_estimate_reaction_shock vs daily_return | 167 | 0.996716 | 0.99949 | 0.993404 | 0.14912 | 158.1178 | 0.0 | *** |
+| Q7 | proxy_estimate_reaction_shock vs pe_ratio | 167 | 0.076862 | 0.078025 | -0.000117 | 2.111818 | 0.9902 | 0.323506 | ns |
+| Q7 | proxy_estimate_reaction_shock vs roe_pct | 167 | 0.071604 | 0.078025 | -0.000902 | 1.591949 | 0.9221 | 0.357802 | ns |
+| Q8 | proxy_debt_valuation_load vs return_volatility | 167 | -0.02121 | -0.021375 | -0.005608 | -0.000204 | -0.2725 | 0.785574 | ns |
+| Q8 | proxy_debt_valuation_load vs roe_pct | 167 | -0.756348 | -1.0 | 0.569469 | -1.280956 | -14.8516 | 0.0 | *** |
+| Q8 | proxy_debt_valuation_load vs market_cap_b | 167 | 0.997604 | 1.0 | 0.995186 | 13.650376 | 185.2432 | 0.0 | *** |
+| Q9 | proxy_pbr_book_multiple vs pe_ratio | 167 | -0.807795 | -1.0 | 0.650427 | -1.157109 | -17.603 | 0.0 | *** |
+| Q9 | proxy_pbr_book_multiple vs roe_pct | 167 | -0.767791 | -1.0 | 0.587015 | -0.889944 | -15.3932 | 0.0 | *** |
+| Q9 | proxy_debt_valuation_load vs proxy_pbr_book_multiple | 167 | 0.999798 | 1.0 | 0.999593 | 1.460847 | 638.3827 | 0.0 | *** |
+| Q9 | proxy_estimate_reaction_shock vs proxy_pbr_book_multiple | 167 | -0.095428 | -0.078025 | 0.003101 | -1.830398 | -1.2314 | 0.219923 | ns |

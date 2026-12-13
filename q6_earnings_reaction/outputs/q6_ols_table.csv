@@ -1,0 +1,4 @@
+﻿pair,n,pearson_r,spearman_rho,r2,adj_r2,beta1_slope,beta0_intercept,se_beta1,t_stat,p_value,significance,rmse
+earnings_yield vs roe_pct,167,-0.927524,-1.0,0.860301,0.859455,-5.88795,43.316889,0.184711,-31.8765,0.0,***,2.956521
+earnings_yield vs daily_return,167,-0.090832,-0.064974,0.00825,0.00224,-0.00388,0.015317,0.003312,-1.1716,0.243051,ns,0.05301
+roe_pct vs return_volatility,167,0.024944,0.021375,0.000622,-0.005435,0.000142,0.040848,0.000442,0.3205,0.74899,ns,0.044864

@@ -1,0 +1,4 @@
+﻿pair,n,pearson_r,spearman_rho,r2,adj_r2,beta1_slope,beta0_intercept,se_beta1,t_stat,p_value,significance,rmse
+log_volume vs market_cap_b,167,0.986678,1.0,0.973534,0.973373,115.861031,-640.170471,1.487196,77.9057,0.0,***,10.396956
+log_volume vs daily_return,167,-0.089946,-0.064974,0.00809,0.002079,-0.008797,0.058354,0.007583,-1.1601,0.247694,ns,0.053015
+rank_momentum vs log_volume,167,-0.925103,-1.0,0.855815,0.854941,-1.733709,7.548911,0.055399,-31.2948,0.0,***,0.20666

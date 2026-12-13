@@ -1,0 +1,75 @@
+{
+  "question_id": "Q1",
+  "title": "Q1: Market Cap Ranking, Listing Momentum & Sector Leadership (N=167)",
+  "sample_size_n": 167,
+  "scope": {
+    "focus_sector": "Semiconductors and semiconductor equipment",
+    "semiconductor_firms": 167,
+    "total_catalog_companies": 4836,
+    "share_pct": 3.4533
+  },
+  "econometric_formulas": [
+    "1. OLS Linear Model: Y_i = beta_0 + beta_1 * X_i + epsilon_i  (estimated across N=167 Semiconductor firms)",
+    "2. Pearson Linear Correlation: r = sum((X_i - X_bar)*(Y_i - Y_bar)) / sqrt(sum((X_i - X_bar)^2) * sum((Y_i - Y_bar)^2))",
+    "3. Spearman Rank Correlation: rho = 1 - (6 * sum(d_i^2)) / (N * (N^2 - 1))",
+    "4. Adjusted R-squared: Adj_R2 = 1 - ((1 - R2) * (N - 1) / (N - 2))",
+    "5. Hypothesis Test: t = beta_1 / SE(beta_1), two-tailed p-value (*** p<0.01, ** p<0.05, * p<0.10), RMSE = sqrt(mean(epsilon_i^2))",
+    "6. Proxy Definitions: proxy_debt_valuation_load = market_cap_b / pe_ratio; proxy_estimate_reaction_shock = daily_return * log10(volume); proxy_pbr_book_multiple = market_cap_b / |roe_pct|"
+  ],
+  "regression_and_correlation_results": [
+    {
+      "pair": "rank_momentum vs market_cap_b",
+      "x_var": "rank_momentum",
+      "y_var": "market_cap_b",
+      "hypothesis": "Higher rank momentum corresponds to larger semiconductor market cap",
+      "n": 167,
+      "pearson_r": -0.94771,
+      "spearman_rho": -1.0,
+      "r2": 0.898154,
+      "adj_r2": 0.897537,
+      "beta1_slope": -208.556458,
+      "beta0_intercept": 238.297769,
+      "se_beta1": 5.467354,
+      "t_stat": -38.1458,
+      "p_value": 0.0,
+      "significance": "***",
+      "rmse": 20.395256
+    },
+    {
+      "pair": "rank_momentum vs close",
+      "x_var": "rank_momentum",
+      "y_var": "close",
+      "hypothesis": "Higher rank momentum corresponds to higher share price",
+      "n": 167,
+      "pearson_r": -0.92957,
+      "spearman_rho": -1.0,
+      "r2": 0.8641,
+      "adj_r2": 0.863276,
+      "beta1_slope": -391.074982,
+      "beta0_intercept": 371.532437,
+      "se_beta1": 12.073844,
+      "t_stat": -32.3903,
+      "p_value": 0.0,
+      "significance": "***",
+      "rmse": 45.039911
+    },
+    {
+      "pair": "tier_score vs market_cap_b",
+      "x_var": "tier_score",
+      "y_var": "market_cap_b",
+      "hypothesis": "Market tier & listing score alignment with market capitalization",
+      "n": 167,
+      "pearson_r": 0.94771,
+      "spearman_rho": 1.0,
+      "r2": 0.898154,
+      "adj_r2": 0.897537,
+      "beta1_slope": 695.188165,
+      "beta0_intercept": -456.890401,
+      "se_beta1": 18.224511,
+      "t_stat": 38.1458,
+      "p_value": 0.0,
+      "significance": "***",
+      "rmse": 20.395254
+    }
+  ]
+}

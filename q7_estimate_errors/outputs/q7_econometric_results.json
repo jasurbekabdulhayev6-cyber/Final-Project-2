@@ -1,0 +1,75 @@
+{
+  "question_id": "Q7",
+  "title": "Q7: Estimate Error & Earnings Shock Proxy Analysis (N=167)",
+  "sample_size_n": 167,
+  "scope": {
+    "focus_sector": "Semiconductors and semiconductor equipment",
+    "semiconductor_firms": 167,
+    "total_catalog_companies": 4836,
+    "share_pct": 3.4533
+  },
+  "econometric_formulas": [
+    "1. OLS Linear Model: Y_i = beta_0 + beta_1 * X_i + epsilon_i  (estimated across N=167 Semiconductor firms)",
+    "2. Pearson Linear Correlation: r = sum((X_i - X_bar)*(Y_i - Y_bar)) / sqrt(sum((X_i - X_bar)^2) * sum((Y_i - Y_bar)^2))",
+    "3. Spearman Rank Correlation: rho = 1 - (6 * sum(d_i^2)) / (N * (N^2 - 1))",
+    "4. Adjusted R-squared: Adj_R2 = 1 - ((1 - R2) * (N - 1) / (N - 2))",
+    "5. Hypothesis Test: t = beta_1 / SE(beta_1), two-tailed p-value (*** p<0.01, ** p<0.05, * p<0.10), RMSE = sqrt(mean(epsilon_i^2))",
+    "6. Proxy Definitions: proxy_debt_valuation_load = market_cap_b / pe_ratio; proxy_estimate_reaction_shock = daily_return * log10(volume); proxy_pbr_book_multiple = market_cap_b / |roe_pct|"
+  ],
+  "regression_and_correlation_results": [
+    {
+      "pair": "proxy_estimate_reaction_shock vs daily_return",
+      "x_var": "proxy_estimate_reaction_shock",
+      "y_var": "daily_return",
+      "hypothesis": "Earnings/estimate shock proxy impact on daily returns",
+      "n": 167,
+      "pearson_r": 0.996716,
+      "spearman_rho": 0.99949,
+      "r2": 0.993444,
+      "adj_r2": 0.993404,
+      "beta1_slope": 0.14912,
+      "beta0_intercept": 0.000387,
+      "se_beta1": 0.000943,
+      "t_stat": 158.1178,
+      "p_value": 0.0,
+      "significance": "***",
+      "rmse": 0.00431
+    },
+    {
+      "pair": "proxy_estimate_reaction_shock vs pe_ratio",
+      "x_var": "proxy_estimate_reaction_shock",
+      "y_var": "pe_ratio",
+      "hypothesis": "Valuation multiple sensitivity to estimate reaction shocks",
+      "n": 167,
+      "pearson_r": 0.076862,
+      "spearman_rho": 0.078025,
+      "r2": 0.005908,
+      "adj_r2": -0.000117,
+      "beta1_slope": 2.111818,
+      "beta0_intercept": 27.506266,
+      "se_beta1": 2.132624,
+      "t_stat": 0.9902,
+      "p_value": 0.323506,
+      "significance": "ns",
+      "rmse": 9.746554
+    },
+    {
+      "pair": "proxy_estimate_reaction_shock vs roe_pct",
+      "x_var": "proxy_estimate_reaction_shock",
+      "y_var": "roe_pct",
+      "hypothesis": "Profitability link with estimate reaction shocks",
+      "n": 167,
+      "pearson_r": 0.071604,
+      "spearman_rho": 0.078025,
+      "r2": 0.005127,
+      "adj_r2": -0.000902,
+      "beta1_slope": 1.591949,
+      "beta0_intercept": 19.430281,
+      "se_beta1": 1.72636,
+      "t_stat": 0.9221,
+      "p_value": 0.357802,
+      "significance": "ns",
+      "rmse": 7.889842
+    }
+  ]
+}

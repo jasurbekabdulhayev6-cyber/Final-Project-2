@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="550" viewBox="0 0 1020 550">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="85" y="32" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#111827">Q6 - Adjusted R-Squared Explained Variance (N=167)</text>
+<text x="85" y="54" font-family="Arial, sans-serif" font-size="12" fill="#4b5563">Q6: Earnings Yield, ROE &amp; Return Reaction Sensitivity (N=167) | Goodness-of-Fit | Metric: Adjusted R2 (N=167)</text>
+<line x1="85" y1="84.0" x2="970" y2="84.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="75" y="88.0" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#374151">0.859</text>
+<line x1="85" y1="158.0" x2="970" y2="158.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="75" y="162.0" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#374151">0.643</text>
+<line x1="85" y1="232.0" x2="970" y2="232.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="75" y="236.0" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#374151">0.427</text>
+<line x1="85" y1="306.0" x2="970" y2="306.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="75" y="310.0" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#374151">0.211</text>
+<line x1="85" y1="380.0" x2="970" y2="380.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="75" y="384.0" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#374151">-0.005</text>
+<line x1="85" y1="378.1" x2="970" y2="378.1" stroke="#374151" stroke-width="1.5"/>
+<rect x="192.5" y="84.0" width="80.0" height="294.1" rx="4" fill="#6d28d9"/>
+<text x="232.5" y="77.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#111827">0.8595</text>
+<text x="232.5" y="400" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#111827">earnings_yield vs</text>
+<text x="232.5" y="415" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#1f2937">roe_pct</text>
+<rect x="487.5" y="377.4" width="80.0" height="3.0" rx="4" fill="#6d28d9"/>
+<text x="527.5" y="370.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#111827">0.0022</text>
+<text x="527.5" y="400" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#111827">earnings_yield vs</text>
+<text x="527.5" y="415" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#1f2937">daily_return</text>
+<rect x="782.5" y="378.1" width="80.0" height="3.0" rx="4" fill="#6d28d9"/>
+<text x="822.5" y="396.1" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#111827">-0.0054</text>
+<text x="822.5" y="400" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#111827">roe_pct vs</text>
+<text x="822.5" y="415" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#1f2937">return_volatility</text>
+<rect x="85" y="502" width="13" height="13" rx="2" fill="#1d4ed8"/>
+<text x="103" y="513" font-family="Arial, sans-serif" font-size="11" fill="#111827">Strong Positive (r &gt;= 0.70)</text>
+<rect x="291.8" y="502" width="13" height="13" rx="2" fill="#0d9488"/>
+<text x="309.8" y="513" font-family="Arial, sans-serif" font-size="11" fill="#111827">Moderate/Weak Positive (0 &lt; r &lt; 0.70)</text>
+<rect x="562.6" y="502" width="13" height="13" rx="2" fill="#d97706"/>
+<text x="580.6" y="513" font-family="Arial, sans-serif" font-size="11" fill="#111827">Weak/Moderate Negative (-0.70 &lt; r &lt; 0)</text>
+<rect x="839.8000000000001" y="502" width="13" height="13" rx="2" fill="#dc2626"/>
+<text x="857.8000000000001" y="513" font-family="Arial, sans-serif" font-size="11" fill="#111827">Strong Negative (r &lt;= -0.70)</text>
+<rect x="1053.0" y="502" width="13" height="13" rx="2" fill="#6d28d9"/>
+<text x="1071.0" y="513" font-family="Arial, sans-serif" font-size="11" fill="#111827">Adjusted R2 / Spearman Rho</text>
+</svg>

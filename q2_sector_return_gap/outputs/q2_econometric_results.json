@@ -1,0 +1,75 @@
+{
+  "question_id": "Q2",
+  "title": "Q2: Trading Volume, Capital Flow & Return Momentum (N=167)",
+  "sample_size_n": 167,
+  "scope": {
+    "focus_sector": "Semiconductors and semiconductor equipment",
+    "semiconductor_firms": 167,
+    "total_catalog_companies": 4836,
+    "share_pct": 3.4533
+  },
+  "econometric_formulas": [
+    "1. OLS Linear Model: Y_i = beta_0 + beta_1 * X_i + epsilon_i  (estimated across N=167 Semiconductor firms)",
+    "2. Pearson Linear Correlation: r = sum((X_i - X_bar)*(Y_i - Y_bar)) / sqrt(sum((X_i - X_bar)^2) * sum((Y_i - Y_bar)^2))",
+    "3. Spearman Rank Correlation: rho = 1 - (6 * sum(d_i^2)) / (N * (N^2 - 1))",
+    "4. Adjusted R-squared: Adj_R2 = 1 - ((1 - R2) * (N - 1) / (N - 2))",
+    "5. Hypothesis Test: t = beta_1 / SE(beta_1), two-tailed p-value (*** p<0.01, ** p<0.05, * p<0.10), RMSE = sqrt(mean(epsilon_i^2))",
+    "6. Proxy Definitions: proxy_debt_valuation_load = market_cap_b / pe_ratio; proxy_estimate_reaction_shock = daily_return * log10(volume); proxy_pbr_book_multiple = market_cap_b / |roe_pct|"
+  ],
+  "regression_and_correlation_results": [
+    {
+      "pair": "log_volume vs market_cap_b",
+      "x_var": "log_volume",
+      "y_var": "market_cap_b",
+      "hypothesis": "Trading liquidity scales positively with firm market capitalization",
+      "n": 167,
+      "pearson_r": 0.986678,
+      "spearman_rho": 1.0,
+      "r2": 0.973534,
+      "adj_r2": 0.973373,
+      "beta1_slope": 115.861031,
+      "beta0_intercept": -640.170471,
+      "se_beta1": 1.487196,
+      "t_stat": 77.9057,
+      "p_value": 0.0,
+      "significance": "***",
+      "rmse": 10.396956
+    },
+    {
+      "pair": "log_volume vs daily_return",
+      "x_var": "log_volume",
+      "y_var": "daily_return",
+      "hypothesis": "Liquidity intensity relationship with daily stock returns",
+      "n": 167,
+      "pearson_r": -0.089946,
+      "spearman_rho": -0.064974,
+      "r2": 0.00809,
+      "adj_r2": 0.002079,
+      "beta1_slope": -0.008797,
+      "beta0_intercept": 0.058354,
+      "se_beta1": 0.007583,
+      "t_stat": -1.1601,
+      "p_value": 0.247694,
+      "significance": "ns",
+      "rmse": 0.053015
+    },
+    {
+      "pair": "rank_momentum vs log_volume",
+      "x_var": "rank_momentum",
+      "y_var": "log_volume",
+      "hypothesis": "Rank leadership relationship with trading volume",
+      "n": 167,
+      "pearson_r": -0.925103,
+      "spearman_rho": -1.0,
+      "r2": 0.855815,
+      "adj_r2": 0.854941,
+      "beta1_slope": -1.733709,
+      "beta0_intercept": 7.548911,
+      "se_beta1": 0.055399,
+      "t_stat": -31.2948,
+      "p_value": 0.0,
+      "significance": "***",
+      "rmse": 0.20666
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "question_id": "Q9",
+  "title": "Q9: Integrated PBR, Debt Load, Profitability & Valuation Synthesis (N=167)",
+  "sample_size_n": 167,
+  "scope": {
+    "focus_sector": "Semiconductors and semiconductor equipment",
+    "semiconductor_firms": 167,
+    "total_catalog_companies": 4836,
+    "share_pct": 3.4533
+  },
+  "econometric_formulas": [
+    "1. OLS Linear Model: Y_i = beta_0 + beta_1 * X_i + epsilon_i  (estimated across N=167 Semiconductor firms)",
+    "2. Pearson Linear Correlation: r = sum((X_i - X_bar)*(Y_i - Y_bar)) / sqrt(sum((X_i - X_bar)^2) * sum((Y_i - Y_bar)^2))",
+    "3. Spearman Rank Correlation: rho = 1 - (6 * sum(d_i^2)) / (N * (N^2 - 1))",
+    "4. Adjusted R-squared: Adj_R2 = 1 - ((1 - R2) * (N - 1) / (N - 2))",
+    "5. Hypothesis Test: t = beta_1 / SE(beta_1), two-tailed p-value (*** p<0.01, ** p<0.05, * p<0.10), RMSE = sqrt(mean(epsilon_i^2))",
+    "6. Proxy Definitions: proxy_debt_valuation_load = market_cap_b / pe_ratio; proxy_estimate_reaction_shock = daily_return * log10(volume); proxy_pbr_book_multiple = market_cap_b / |roe_pct|"
+  ],
+  "regression_and_correlation_results": [
+    {
+      "pair": "proxy_pbr_book_multiple vs pe_ratio",
+      "x_var": "proxy_pbr_book_multiple",
+      "y_var": "pe_ratio",
+      "hypothesis": "Price-to-Book proxy consistency with PE Ratio",
+      "n": 167,
+      "pearson_r": -0.807795,
+      "spearman_rho": -1.0,
+      "r2": 0.652533,
+      "adj_r2": 0.650427,
+      "beta1_slope": -1.157109,
+      "beta0_intercept": 37.948744,
+      "se_beta1": 0.065734,
+      "t_stat": -17.603,
+      "p_value": 0.0,
+      "significance": "***",
+      "rmse": 5.762282
+    },
+    {
+      "pair": "proxy_pbr_book_multiple vs roe_pct",
+      "x_var": "proxy_pbr_book_multiple",
+      "y_var": "roe_pct",
+      "hypothesis": "Price-to-Book proxy relationship with ROE",
+      "n": 167,
+      "pearson_r": -0.767791,
+      "spearman_rho": -1.0,
+      "r2": 0.589503,
+      "adj_r2": 0.587015,
+      "beta1_slope": -0.889944,
+      "beta0_intercept": 27.461872,
+      "se_beta1": 0.057814,
+      "t_stat": -15.3932,
+      "p_value": 0.0,
+      "significance": "***",
+      "rmse": 5.068035
+    },
+    {
+      "pair": "proxy_debt_valuation_load vs proxy_pbr_book_multiple",
+      "x_var": "proxy_debt_valuation_load",
+      "y_var": "proxy_pbr_book_multiple",
+      "hypothesis": "Capital leverage load link with Price-to-Book multiple",
+      "n": 167,
+      "pearson_r": 0.999798,
+      "spearman_rho": 1.0,
+      "r2": 0.999595,
+      "adj_r2": 0.999593,
+      "beta1_slope": 1.460847,
+      "beta0_intercept": -0.019727,
+      "se_beta1": 0.002288,
+      "t_stat": 638.3827,
+      "p_value": 0.0,
+      "significance": "***",
+      "rmse": 0.13729
+    },
+    {
+      "pair": "proxy_estimate_reaction_shock vs proxy_pbr_book_multiple",
+      "x_var": "proxy_estimate_reaction_shock",
+      "y_var": "proxy_pbr_book_multiple",
+      "hypothesis": "Estimate reaction shock impact on Price-to-Book valuation",
+      "n": 167,
+      "pearson_r": -0.095428,
+      "spearman_rho": -0.078025,
+      "r2": 0.009107,
+      "adj_r2": 0.003101,
+      "beta1_slope": -1.830398,
+      "beta0_intercept": 9.024597,
+      "se_beta1": 1.486419,
+      "t_stat": -1.2314,
+      "p_value": 0.219923,
+      "significance": "ns",
+      "rmse": 6.793259
+    }
+  ]
+}

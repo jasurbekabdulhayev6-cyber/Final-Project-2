@@ -1,0 +1,75 @@
+{
+  "question_id": "Q4",
+  "title": "Q4: Volume Liquidity & Return Volatility Dynamics (N=167)",
+  "sample_size_n": 167,
+  "scope": {
+    "focus_sector": "Semiconductors and semiconductor equipment",
+    "semiconductor_firms": 167,
+    "total_catalog_companies": 4836,
+    "share_pct": 3.4533
+  },
+  "econometric_formulas": [
+    "1. OLS Linear Model: Y_i = beta_0 + beta_1 * X_i + epsilon_i  (estimated across N=167 Semiconductor firms)",
+    "2. Pearson Linear Correlation: r = sum((X_i - X_bar)*(Y_i - Y_bar)) / sqrt(sum((X_i - X_bar)^2) * sum((Y_i - Y_bar)^2))",
+    "3. Spearman Rank Correlation: rho = 1 - (6 * sum(d_i^2)) / (N * (N^2 - 1))",
+    "4. Adjusted R-squared: Adj_R2 = 1 - ((1 - R2) * (N - 1) / (N - 2))",
+    "5. Hypothesis Test: t = beta_1 / SE(beta_1), two-tailed p-value (*** p<0.01, ** p<0.05, * p<0.10), RMSE = sqrt(mean(epsilon_i^2))",
+    "6. Proxy Definitions: proxy_debt_valuation_load = market_cap_b / pe_ratio; proxy_estimate_reaction_shock = daily_return * log10(volume); proxy_pbr_book_multiple = market_cap_b / |roe_pct|"
+  ],
+  "regression_and_correlation_results": [
+    {
+      "pair": "log_volume vs return_volatility",
+      "x_var": "log_volume",
+      "y_var": "return_volatility",
+      "hypothesis": "Trading volume intensity impact on return volatility",
+      "n": 167,
+      "pearson_r": -0.01806,
+      "spearman_rho": -0.021375,
+      "r2": 0.000326,
+      "adj_r2": -0.005732,
+      "beta1_slope": -0.001489,
+      "beta0_intercept": 0.053548,
+      "se_beta1": 0.006418,
+      "t_stat": -0.232,
+      "p_value": 0.816808,
+      "significance": "ns",
+      "rmse": 0.044871
+    },
+    {
+      "pair": "market_cap_b vs return_volatility",
+      "x_var": "market_cap_b",
+      "y_var": "return_volatility",
+      "hypothesis": "Firm size effect on daily return volatility",
+      "n": 167,
+      "pearson_r": -0.021262,
+      "spearman_rho": -0.021375,
+      "r2": 0.000452,
+      "adj_r2": -0.005606,
+      "beta1_slope": -1.5e-05,
+      "beta0_intercept": 0.045598,
+      "se_beta1": 5.5e-05,
+      "t_stat": -0.2732,
+      "p_value": 0.785055,
+      "significance": "ns",
+      "rmse": 0.044868
+    },
+    {
+      "pair": "close vs return_volatility",
+      "x_var": "close",
+      "y_var": "return_volatility",
+      "hypothesis": "Price level relationship with return dispersion",
+      "n": 167,
+      "pearson_r": -0.020231,
+      "spearman_rho": -0.021375,
+      "r2": 0.000409,
+      "adj_r2": -0.005649,
+      "beta1_slope": -7e-06,
+      "beta0_intercept": 0.044904,
+      "se_beta1": 2.9e-05,
+      "t_stat": -0.2599,
+      "p_value": 0.795244,
+      "significance": "ns",
+      "rmse": 0.044869
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "question_id": "Q6",
+  "title": "Q6: Earnings Yield, ROE & Return Reaction Sensitivity (N=167)",
+  "sample_size_n": 167,
+  "scope": {
+    "focus_sector": "Semiconductors and semiconductor equipment",
+    "semiconductor_firms": 167,
+    "total_catalog_companies": 4836,
+    "share_pct": 3.4533
+  },
+  "econometric_formulas": [
+    "1. OLS Linear Model: Y_i = beta_0 + beta_1 * X_i + epsilon_i  (estimated across N=167 Semiconductor firms)",
+    "2. Pearson Linear Correlation: r = sum((X_i - X_bar)*(Y_i - Y_bar)) / sqrt(sum((X_i - X_bar)^2) * sum((Y_i - Y_bar)^2))",
+    "3. Spearman Rank Correlation: rho = 1 - (6 * sum(d_i^2)) / (N * (N^2 - 1))",
+    "4. Adjusted R-squared: Adj_R2 = 1 - ((1 - R2) * (N - 1) / (N - 2))",
+    "5. Hypothesis Test: t = beta_1 / SE(beta_1), two-tailed p-value (*** p<0.01, ** p<0.05, * p<0.10), RMSE = sqrt(mean(epsilon_i^2))",
+    "6. Proxy Definitions: proxy_debt_valuation_load = market_cap_b / pe_ratio; proxy_estimate_reaction_shock = daily_return * log10(volume); proxy_pbr_book_multiple = market_cap_b / |roe_pct|"
+  ],
+  "regression_and_correlation_results": [
+    {
+      "pair": "earnings_yield vs roe_pct",
+      "x_var": "earnings_yield",
+      "y_var": "roe_pct",
+      "hypothesis": "Earnings yield (100/PE) link with Return on Equity",
+      "n": 167,
+      "pearson_r": -0.927524,
+      "spearman_rho": -1.0,
+      "r2": 0.860301,
+      "adj_r2": 0.859455,
+      "beta1_slope": -5.88795,
+      "beta0_intercept": 43.316889,
+      "se_beta1": 0.184711,
+      "t_stat": -31.8765,
+      "p_value": 0.0,
+      "significance": "***",
+      "rmse": 2.956521
+    },
+    {
+      "pair": "earnings_yield vs daily_return",
+      "x_var": "earnings_yield",
+      "y_var": "daily_return",
+      "hypothesis": "Earnings yield sensitivity to daily stock returns",
+      "n": 167,
+      "pearson_r": -0.090832,
+      "spearman_rho": -0.064974,
+      "r2": 0.00825,
+      "adj_r2": 0.00224,
+      "beta1_slope": -0.00388,
+      "beta0_intercept": 0.015317,
+      "se_beta1": 0.003312,
+      "t_stat": -1.1716,
+      "p_value": 0.243051,
+      "significance": "ns",
+      "rmse": 0.05301
+    },
+    {
+      "pair": "roe_pct vs return_volatility",
+      "x_var": "roe_pct",
+      "y_var": "return_volatility",
+      "hypothesis": "Profitability buffer effect on return volatility",
+      "n": 167,
+      "pearson_r": 0.024944,
+      "spearman_rho": 0.021375,
+      "r2": 0.000622,
+      "adj_r2": -0.005435,
+      "beta1_slope": 0.000142,
+      "beta0_intercept": 0.040848,
+      "se_beta1": 0.000442,
+      "t_stat": 0.3205,
+      "p_value": 0.74899,
+      "significance": "ns",
+      "rmse": 0.044864
+    }
+  ]
+}

@@ -1,5 +1,0 @@
-﻿pair,n,pearson_r,r2,slope,intercept
-proxy_estimate_reaction_shock vs daily_return,167,0.996716,0.993444,0.14912,0.000387
-proxy_estimate_reaction_shock vs pe_ratio,167,0.076862,0.005908,2.111818,27.506266
-proxy_estimate_reaction_shock vs roe_pct,167,0.071604,0.005127,1.591949,19.430281
-proxy_estimate_reaction_shock vs market_cap_b,167,-0.094612,0.008952,-16.994632,133.926477

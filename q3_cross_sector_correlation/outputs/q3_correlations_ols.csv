@@ -1,7 +1,0 @@
-﻿pair,n,pearson_r,r2,slope,intercept
-close vs market_cap_b,7,0.984189,0.968628,0.559386,25.856225
-close vs pe_ratio,7,0.96076,0.923059,0.094819,6.54133
-market_cap_b vs pe_ratio,7,0.992935,0.98592,0.172413,1.827432
-close vs market_cap_b,100,0.038418,0.001476,0.017033,118.012297
-close vs pe_ratio,100,-0.126014,0.015879,-0.011116,23.657091
-close vs roe_pct,100,0.167601,0.02809,0.010675,13.032257
