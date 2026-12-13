@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="520" viewBox="0 0 1080 520">
+<rect x="0" y="0" width="1080" height="520" fill="#ffffff"/>
+<text x="85" y="30" font-family="Arial, sans-serif" font-size="17" font-weight="bold" fill="#111827">Overall Chart: Semiconductor Sector vs. Full Catalog Market</text>
+<text x="85" y="52" font-family="Arial, sans-serif" font-size="12" fill="#4b5563">Sector representation: 167 firms / 4836 total catalog firms | Count / Share (%)</text>
+<line x1="85" y1="78.0" x2="1035" y2="78.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="75" y="82.0" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#374151">4836.000</text>
+<line x1="85" y1="152.2" x2="1035" y2="152.2" stroke="#e5e7eb" stroke-width="1"/>
+<text x="75" y="156.2" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#374151">3627.000</text>
+<line x1="85" y1="226.5" x2="1035" y2="226.5" stroke="#e5e7eb" stroke-width="1"/>
+<text x="75" y="230.5" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#374151">2418.000</text>
+<line x1="85" y1="300.8" x2="1035" y2="300.8" stroke="#e5e7eb" stroke-width="1"/>
+<text x="75" y="304.8" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#374151">1209.000</text>
+<line x1="85" y1="375.0" x2="1035" y2="375.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="75" y="379.0" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#374151">0.000</text>
+<line x1="85" y1="375.0" x2="1035" y2="375.0" stroke="#111827" stroke-width="1.6"/>
+<rect x="169.8" y="78.0" width="68.0" height="297.0" rx="4" fill="#1d4ed8"/>
+<text x="203.8" y="92.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#111827">4836.0000</text>
+<text x="203.8" y="399" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#111827">Catalog Total Firms</text>
+<rect x="407.2" y="364.7" width="68.0" height="10.3" rx="4" fill="#1d4ed8"/>
+<text x="441.2" y="357.7" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#111827">167.0000</text>
+<text x="441.2" y="399" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#111827">Semiconductor Panel N</text>
+<rect x="644.8" y="374.9" width="68.0" height="4.0" rx="4" fill="#1d4ed8"/>
+<text x="678.8" y="367.9" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#111827">1.4389</text>
+<text x="678.8" y="399" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#111827">Sector Share (%)</text>
+<rect x="882.2" y="374.8" width="68.0" height="4.0" rx="4" fill="#1d4ed8"/>
+<text x="916.2" y="367.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#111827">2.5842</text>
+<text x="916.2" y="399" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#111827">Top-2 Share (%)</text>
+</svg>
