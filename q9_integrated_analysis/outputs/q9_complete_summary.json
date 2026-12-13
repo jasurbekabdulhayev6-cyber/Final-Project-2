@@ -1,5 +1,5 @@
 {
-  "status": "recalculated_from_extracted_numeric_columns_167_semiconductors",
+  "status": "multi_format_scan_and_recalculation_completed",
   "question_en": "Among the 167 companies in the Semiconductors and semiconductor equipment sector (KOSPI), how do financial leverage/debt ratios, earnings estimate errors or announcement reactions, and return volatility relate to one another?",
   "period": "2024-03-27 to 2026-09-02",
   "focus_sector": "Semiconductors and semiconductor equipment",
@@ -17,25 +17,10 @@
     "r_squared": "R^2 = r^2"
   },
   "numeric_extraction": {
-    "total_numeric_observations": 3,
-    "source_files_with_numeric_rows": 2,
-    "firms_with_numeric_metrics": 1,
-    "source_files_detail": [
-      {
-        "file": "Final-Project-GitHub\\TOTAL RESULT\\q5_9_numeric_summary.csv",
-        "numeric_rows_extracted": 1,
-        "matched_columns": [
-          "std"
-        ]
-      },
-      {
-        "file": "Final-Project-GitHub\\TOTAL RESULT\\q7_correlation_matrix.csv",
-        "numeric_rows_extracted": 2,
-        "matched_columns": [
-          "daily_return"
-        ]
-      }
-    ]
+    "total_numeric_observations": 0,
+    "source_files_with_numeric_rows": 0,
+    "firms_with_numeric_metrics": 0,
+    "source_files_detail": []
   },
   "empirical_relationships": {
     "debt_vs_volatility_or_return": {
@@ -58,18 +43,216 @@
       "r2": null,
       "slope": null,
       "intercept": null
-    },
-    "debt_tertile_table": []
-  },
-  "firm_numeric_table_sample": [
-    {
-      "firm": "000990",
-      "debt_mean": null,
-      "est_or_reaction_mean": null,
-      "vol_or_ret_mean": 32.262149,
-      "n_debt": 0,
-      "n_err_react": 0,
-      "n_vol_ret": 3
     }
-  ]
+  },
+  "firm_numeric_table_sample": [],
+  "multi_format_discovery": {
+    "total_scanned_files": 419,
+    "extension_counts": {
+      ".py": 163,
+      ".png": 104,
+      ".md": 41,
+      ".pyc": 30,
+      ".csv": 26,
+      ".json": 21,
+      ".txt": 11,
+      ".svg": 9,
+      ".pdf": 4,
+      ".jsonl": 3,
+      ".bak": 3,
+      "<no_ext>": 2,
+      ".yaml": 2
+    },
+    "keyword_file_matches": {
+      "debt_count": 82,
+      "err_or_reaction_count": 140,
+      "vol_or_return_count": 164,
+      "debt_files_sample": [
+        {
+          "file": "Final-Project-2\\audit_q9_columns.py",
+          "column": "<text_match>"
+        },
+        {
+          "file": "Final-Project-2\\complete_q9_final.py",
+          "column": "<text_match>"
+        },
+        {
+          "file": "Final-Project-2\\q5_operating_margin_return\\build_q5_final.py",
+          "column": "<text_match>"
+        },
+        {
+          "file": "Final-Project-2\\q8_debt_volatility\\complete_q8_final.py",
+          "column": "<text_match>"
+        },
+        {
+          "file": "Final-Project-2\\q8_debt_volatility\\outputs\\Q8_ALL_IN_ONE.md",
+          "column": "<text_match>"
+        },
+        {
+          "file": "Final-Project-2\\q8_debt_volatility\\outputs\\Q8_DEFINITION_AND_REPORT.md",
+          "column": "<text_match>"
+        },
+        {
+          "file": "Final-Project-2\\q8_debt_volatility\\read_q8_conclusion.py",
+          "column": "<text_match>"
+        },
+        {
+          "file": "Final-Project-2\\q9_integrated_analysis\\scan_q9_history_and_repo.py",
+          "column": "<text_match>"
+        },
+        {
+          "file": "Final-Project-2\\read_q9_conclusion.py",
+          "column": "<text_match>"
+        },
+        {
+          "file": "Final-Project-2\\read_q9_numeric.py",
+          "column": "<text_match>"
+        },
+        {
+          "file": "Final-Project-2\\recalc_q9_numeric.py",
+          "column": "<text_match>"
+        },
+        {
+          "file": "Final-Project-2\\scan_q8_history_and_repo.py",
+          "column": "<text_match>"
+        },
+        {
+          "file": "Final-Project-2\\scan_q9_multiformat.py",
+          "column": "<text_match>"
+        },
+        {
+          "file": "Final-Project-GitHub\\ALL EXACT RESULTS\\defects_and_solutions.md",
+          "column": "<text_match>"
+        },
+        {
+          "file": "Final-Project-GitHub\\ALL EXACT RESULTS\\professor_presentation.md",
+          "column": "<text_match>"
+        }
+      ],
+      "err_or_reaction_files_sample": [
+        {
+          "file": "Final-Project-2\\audit_q9_columns.py",
+          "column": "<text_match>"
+        },
+        {
+          "file": "Final-Project-2\\check_final_project_q6.py",
+          "column": "<text_match>"
+        },
+        {
+          "file": "Final-Project-2\\check_q5_ready.py",
+          "column": "<text_match>"
+        },
+        {
+          "file": "Final-Project-2\\check_q6_real_numbers.py",
+          "column": "<text_match>"
+        },
+        {
+          "file": "Final-Project-2\\check_semi_diff.py",
+          "column": "<text_match>"
+        },
+        {
+          "file": "Final-Project-2\\complete_q9_final.py",
+          "column": "<text_match>"
+        },
+        {
+          "file": "Final-Project-2\\find_all_companies.py",
+          "column": "<text_match>"
+        },
+        {
+          "file": "Final-Project-2\\plot_q7_chart.py",
+          "column": "<text_match>"
+        },
+        {
+          "file": "Final-Project-2\\q1_market_cap\\run_q1_semiconductors.py",
+          "column": "<text_match>"
+        },
+        {
+          "file": "Final-Project-2\\q2_sector_return_gap\\make_q2_single_file.py",
+          "column": "<text_match>"
+        },
+        {
+          "file": "Final-Project-2\\q2_sector_return_gap\\outputs\\Q2_ALL_IN_ONE.md",
+          "column": "<text_match>"
+        },
+        {
+          "file": "Final-Project-2\\q2_sector_return_gap\\outputs\\Q2_DEFINITION_AND_REPORT.md",
+          "column": "<text_match>"
+        },
+        {
+          "file": "Final-Project-2\\q2_sector_return_gap\\run_q2_full.py",
+          "column": "<text_match>"
+        },
+        {
+          "file": "Final-Project-2\\q3_cross_sector_correlation\\outputs\\Q3_ALL_IN_ONE.md",
+          "column": "<text_match>"
+        },
+        {
+          "file": "Final-Project-2\\q3_cross_sector_correlation\\outputs\\Q3_DEFINITION_AND_REPORT.md",
+          "column": "<text_match>"
+        }
+      ],
+      "vol_or_return_files_sample": [
+        {
+          "file": "Final-Project-2\\audit_q9_columns.py",
+          "column": "<text_match>"
+        },
+        {
+          "file": "Final-Project-2\\check_final_project_q6.py",
+          "column": "<text_match>"
+        },
+        {
+          "file": "Final-Project-2\\check_q5_ready.py",
+          "column": "<text_match>"
+        },
+        {
+          "file": "Final-Project-2\\complete_q9_final.py",
+          "column": "<text_match>"
+        },
+        {
+          "file": "Final-Project-2\\find_all_companies.py",
+          "column": "<text_match>"
+        },
+        {
+          "file": "Final-Project-2\\plot_q7_chart.py",
+          "column": "<text_match>"
+        },
+        {
+          "file": "Final-Project-2\\q1_market_cap\\make_q1_chart.py",
+          "column": "<text_match>"
+        },
+        {
+          "file": "Final-Project-2\\q1_market_cap\\make_q1_full_chart.py",
+          "column": "<text_match>"
+        },
+        {
+          "file": "Final-Project-2\\q1_market_cap\\organize_q1_q2.py",
+          "column": "<text_match>"
+        },
+        {
+          "file": "Final-Project-2\\q1_market_cap\\run_q1_semiconductors.py",
+          "column": "<text_match>"
+        },
+        {
+          "file": "Final-Project-2\\q2_sector_return_gap\\make_q2_single_file.py",
+          "column": "<text_match>"
+        },
+        {
+          "file": "Final-Project-2\\q2_sector_return_gap\\outputs\\Q2_ALL_IN_ONE.md",
+          "column": "<text_match>"
+        },
+        {
+          "file": "Final-Project-2\\q2_sector_return_gap\\outputs\\Q2_DEFINITION_AND_REPORT.md",
+          "column": "<text_match>"
+        },
+        {
+          "file": "Final-Project-2\\q2_sector_return_gap\\run_q2_full.py",
+          "column": "<text_match>"
+        },
+        {
+          "file": "Final-Project-2\\q3_cross_sector_correlation\\outputs\\Q3_ALL_IN_ONE.md",
+          "column": "<text_match>"
+        }
+      ]
+    }
+  }
 }
