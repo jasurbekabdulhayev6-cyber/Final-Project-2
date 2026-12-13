@@ -3,6 +3,7 @@
 - Overall sector vs. market chart: [`overall_sector_vs_market.svg`](overall_sector_vs_market.svg)
 - Report vs. data discrepancy log: [`defect_and_discrepancy_log.md`](defect_and_discrepancy_log.md)
 - Client summary (no statistical jargon): [`client_summary.md`](client_summary.md)
+- Saved Python scripts count: **10** (`python_codes/`)
 
 ## Questions 1 to 9
 

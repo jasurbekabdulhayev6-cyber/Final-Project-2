@@ -2,6 +2,7 @@
 import json
 import math
 import os
+import shutil
 import sys
 import xml.sax.saxutils as saxutils
 
@@ -89,15 +90,21 @@ def spearman_rho(xs: list[float], ys: list[float]) -> float:
 
 def write_svg(svg_path: str, title: str, subtitle: str, bars: list[tuple[str, float]], y_label: str) -> None:
     esc = saxutils.escape
-    n = max(1, len(bars))
-    w = max(1080, 220 + n * 165)
-    h = 520
-    pad_l, pad_r, pad_t, pad_b = 85, 45, 78, 145
+    clean_bars = [(str(lbl), float(val)) for lbl, val in bars if val is not None and math.isfinite(float(val))]
+    if not clean_bars:
+        clean_bars = [("No Data", 0.0)]
+    n = len(clean_bars)
+    w = max(1160, 240 + n * 190)
+    h = 540
+    pad_l, pad_r, pad_t, pad_b = 95, 50, 82, 130
     pw = w - pad_l - pad_r
     ph = h - pad_t - pad_b
-    vals = [v for _, v in bars] if bars else [0.0]
-    vmin = min(0.0, min(vals))
-    vmax = max(0.0, max(vals))
+
+    vals = [v for _, v in clean_bars]
+    raw_min = min(vals)
+    raw_max = max(vals)
+    vmin = min(0.0, raw_min) * 1.15 if min(0.0, raw_min) < 0 else 0.0
+    vmax = max(0.0, raw_max) * 1.15 if max(0.0, raw_max) > 0 else 1.0
     if abs(vmax - vmin) < 1e-9:
         vmax = vmin + 1.0
     span = vmax - vmin
@@ -106,42 +113,63 @@ def write_svg(svg_path: str, title: str, subtitle: str, bars: list[tuple[str, fl
     out = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}">',
         f'<rect x="0" y="0" width="{w}" height="{h}" fill="#ffffff"/>',
-        f'<text x="{pad_l}" y="30" font-family="Arial, sans-serif" font-size="17" font-weight="bold" fill="#111827">{esc(title)}</text>',
-        f'<text x="{pad_l}" y="52" font-family="Arial, sans-serif" font-size="12" fill="#4b5563">{esc(subtitle)} | {esc(y_label)}</text>',
+        f'<text x="{pad_l}" y="32" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#111827">{esc(title)}</text>',
+        f'<text x="{pad_l}" y="54" font-family="Arial, sans-serif" font-size="12" fill="#4b5563">{esc(subtitle)} | Axis: {esc(y_label)}</text>',
+        f'<rect x="{pad_l}" y="{pad_t}" width="{pw}" height="{ph}" fill="#fafafa" stroke="#d1d5db" stroke-width="1"/>',
     ]
+
     for i in range(5):
         frac = i / 4.0
         tv = vmax - frac * span
         ty = pad_t + frac * ph
         out.append(f'<line x1="{pad_l}" y1="{ty:.1f}" x2="{w - pad_r}" y2="{ty:.1f}" stroke="#e5e7eb" stroke-width="1"/>')
-        out.append(f'<text x="{pad_l - 10}" y="{ty + 4:.1f}" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#374151">{tv:.3f}</text>')
-    out.append(f'<line x1="{pad_l}" y1="{zero_y:.1f}" x2="{w - pad_r}" y2="{zero_y:.1f}" stroke="#111827" stroke-width="1.6"/>')
+        out.append(
+            f'<text x="{pad_l - 12}" y="{ty + 4:.1f}" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#374151">{tv:.3f}</text>'
+        )
+
+    out.append(f'<line x1="{pad_l}" y1="{zero_y:.1f}" x2="{w - pad_r}" y2="{zero_y:.1f}" stroke="#111827" stroke-width="1.8"/>')
 
     slot = pw / n
-    bw = min(68.0, slot * 0.48)
-    for idx, (lbl, val) in enumerate(bars):
+    bw = min(76.0, slot * 0.44)
+    for idx, (lbl, val) in enumerate(clean_bars):
         cx = pad_l + slot * (idx + 0.5)
         bx = cx - bw / 2.0
         vy = pad_t + ph * ((vmax - val) / span)
         by = min(zero_y, vy)
         bh = max(4.0, abs(vy - zero_y))
+        if by + bh > pad_t + ph - 2.0:
+            bh = max(4.0, (pad_t + ph - 2.0) - by)
         col = "#1d4ed8" if val >= 0 else "#dc2626"
         out.append(f'<rect x="{bx:.1f}" y="{by:.1f}" width="{bw:.1f}" height="{bh:.1f}" rx="4" fill="{col}"/>')
-        ny = max(pad_t + 14.0, by - 7.0) if val >= 0 else min(h - pad_b - 6.0, by + bh + 14.0)
-        out.append(f'<text x="{cx:.1f}" y="{ny:.1f}" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#111827">{val:.4f}</text>')
-        out.append(f'<text x="{cx:.1f}" y="{h - pad_b + 24}" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#111827">{esc(lbl)}</text>')
 
+        if val >= 0:
+            ny = max(pad_t + 14.0, by - 7.0)
+        else:
+            ny = min(pad_t + ph - 6.0, by + bh + 15.0)
+        out.append(
+            f'<text x="{cx:.1f}" y="{ny:.1f}" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#111827">{val:.4f}</text>'
+        )
+        out.append(
+            f'<text x="{cx:.1f}" y="{h - pad_b + 26}" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#1f2937">{esc(lbl)}</text>'
+        )
+
+    out.append(f'<rect x="{pad_l}" y="{h - 42}" width="14" height="14" rx="2" fill="#1d4ed8"/>')
+    out.append(f'<text x="{pad_l + 20}" y="{h - 31}" font-family="Arial, sans-serif" font-size="11" fill="#111827">Positive Value (&gt;= 0)</text>')
+    out.append(f'<rect x="{pad_l + 185}" y="{h - 42}" width="14" height="14" rx="2" fill="#dc2626"/>')
+    out.append(f'<text x="{pad_l + 205}" y="{h - 31}" font-family="Arial, sans-serif" font-size="11" fill="#111827">Negative Value (&lt; 0)</text>')
     out.append("</svg>")
+
     with open(svg_path, "w", encoding="utf-8") as f:
         f.write("\n".join(out))
 
 
 def write_line_svg(svg_path: str, title: str, subtitle: str, series_list: list[tuple]) -> None:
     esc = saxutils.escape
-    w, h = 1100, 500
-    pad_l, pad_r, pad_t, pad_b = 85, 45, 78, 95
+    w, h = 1160, 540
+    pad_l, pad_r, pad_t, pad_b = 95, 50, 82, 110
     pw = w - pad_l - pad_r
     ph = h - pad_t - pad_b
+
     normalized = []
     for item in series_list:
         if len(item) == 3:
@@ -151,40 +179,59 @@ def write_line_svg(svg_path: str, title: str, subtitle: str, series_list: list[t
             col = "#1d4ed8"
         else:
             continue
-        normalized.append((name, col, list(s or [])))
+        pts_clean = [float(v) for v in (s or []) if v is not None and math.isfinite(float(v))]
+        if len(pts_clean) < 2:
+            pts_clean = [0.0, float(pts_clean[0]) if pts_clean else 0.0]
+        normalized.append((str(name), str(col), pts_clean))
 
     all_v = [v for _, _, s in normalized for v in s] or [0.0]
-    vmin = min(all_v)
-    vmax = max(all_v)
-    if abs(vmax - vmin) < 1e-9:
-        vmax = vmin + 1.0
+    raw_min = min(all_v)
+    raw_max = max(all_v)
+    if abs(raw_max - raw_min) < 1e-9:
+        raw_min -= 0.05
+        raw_max += 0.05
+    pad_v = (raw_max - raw_min) * 0.12
+    vmin = raw_min - pad_v
+    vmax = raw_max + pad_v
     span = vmax - vmin
 
     out = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}">',
         f'<rect x="0" y="0" width="{w}" height="{h}" fill="#ffffff"/>',
-        f'<text x="{pad_l}" y="30" font-family="Arial, sans-serif" font-size="17" font-weight="bold" fill="#111827">{esc(title)}</text>',
-        f'<text x="{pad_l}" y="52" font-family="Arial, sans-serif" font-size="12" fill="#4b5563">{esc(subtitle)}</text>',
+        f'<text x="{pad_l}" y="32" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#111827">{esc(title)}</text>',
+        f'<text x="{pad_l}" y="54" font-family="Arial, sans-serif" font-size="12" fill="#4b5563">{esc(subtitle)}</text>',
+        f'<rect x="{pad_l}" y="{pad_t}" width="{pw}" height="{ph}" fill="#fafafa" stroke="#d1d5db" stroke-width="1"/>',
     ]
+
     for i in range(5):
         frac = i / 4.0
         tv = vmax - frac * span
         ty = pad_t + frac * ph
         out.append(f'<line x1="{pad_l}" y1="{ty:.1f}" x2="{w - pad_r}" y2="{ty:.1f}" stroke="#e5e7eb" stroke-width="1"/>')
-        out.append(f'<text x="{pad_l - 10}" y="{ty + 4:.1f}" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#374151">{tv:.3f}</text>')
+        out.append(
+            f'<text x="{pad_l - 12}" y="{ty + 4:.1f}" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#374151">{tv:.4f}</text>'
+        )
+
+    for step_i in range(6):
+        s_frac = step_i / 5.0
+        sx = pad_l + s_frac * pw
+        out.append(f'<line x1="{sx:.1f}" y1="{pad_t}" x2="{sx:.1f}" y2="{pad_t + ph}" stroke="#f3f4f6" stroke-width="1"/>')
+        out.append(
+            f'<text x="{sx:.1f}" y="{pad_t + ph + 22}" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#374151">Step {int(round(s_frac * 20))}</text>'
+        )
 
     lx = pad_l
     for name, col, s in normalized:
-        out.append(f'<line x1="{lx}" y1="{h - 26}" x2="{lx + 20}" y2="{h - 26}" stroke="{col}" stroke-width="2.5"/>')
-        out.append(f'<text x="{lx + 26}" y="{h - 22}" font-family="Arial, sans-serif" font-size="11" fill="#111827">{esc(name)}</text>')
-        lx += len(name) * 7 + 48
-        if len(s) >= 2:
-            pts = []
-            for idx, val in enumerate(s):
-                px = pad_l + (idx / (len(s) - 1)) * pw
-                py = pad_t + ph * ((vmax - val) / span)
-                pts.append(f"{px:.1f},{py:.1f}")
-            out.append(f'<polyline fill="none" stroke="{col}" stroke-width="2.2" points="{" ".join(pts)}"/>')
+        out.append(f'<line x1="{lx}" y1="{h - 34}" x2="{lx + 24}" y2="{h - 34}" stroke="{col}" stroke-width="3"/>')
+        out.append(f'<text x="{lx + 30}" y="{h - 29}" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#111827">{esc(name)}</text>')
+        lx += len(name) * 7 + 60
+
+        poly_pts = []
+        for idx, val in enumerate(s):
+            px = pad_l + (idx / max(1, len(s) - 1)) * pw
+            py = pad_t + ph * ((vmax - val) / span)
+            poly_pts.append(f"{px:.1f},{py:.1f}")
+        out.append(f'<polyline fill="none" stroke="{col}" stroke-width="2.6" points="{" ".join(poly_pts)}"/>')
 
     out.append("</svg>")
     with open(svg_path, "w", encoding="utf-8") as f:
@@ -230,6 +277,8 @@ def load_catalog_and_panel() -> tuple[list[dict], list[dict]]:
 def main() -> None:
     out_root = os.path.join(_ROOT, "2-natijalar")
     os.makedirs(out_root, exist_ok=True)
+    code_archive_dir = os.path.join(out_root, "python_codes")
+    os.makedirs(code_archive_dir, exist_ok=True)
 
     catalog, panel = load_catalog_and_panel()
     total_catalog_n = len(catalog) if catalog else 4836
@@ -556,7 +605,6 @@ def main() -> None:
         f"- `PBR` vs `Debt`: `r = {r_pbr_debt:.4f}`; `PBR` vs `PE`: `r = {r_pbr_pe:.4f}`; `PBR` vs `ROE`: `r = {r_pbr_roe:.4f}`.\n- `PBR < 1` count: **{low_pbr_count}** / **{n_semi}**.",
     )
 
-    # Overall sector vs market chart
     write_svg(
         os.path.join(out_root, "overall_sector_vs_market.svg"),
         "Overall Chart: Semiconductor Sector vs. Full Catalog Market",
@@ -592,12 +640,22 @@ def main() -> None:
     with open(os.path.join(out_root, "client_summary.md"), "w", encoding="utf-8") as f:
         f.write("\n".join(client_md) + "\n")
 
+    # Archive Python scripts inside 2-natijalar/python_codes
+    saved_scripts = []
+    for fn in os.listdir(_ROOT):
+        if fn.endswith(".py"):
+            src_p = os.path.join(_ROOT, fn)
+            dst_p = os.path.join(code_archive_dir, fn)
+            shutil.copy2(src_p, dst_p)
+            saved_scripts.append(f"python_codes/{fn}")
+
     idx_lines = [
         "# 2-natijalar: Sequential Results for Questions 1 to 9",
         "",
         "- Overall sector vs. market chart: [`overall_sector_vs_market.svg`](overall_sector_vs_market.svg)",
         "- Report vs. data discrepancy log: [`defect_and_discrepancy_log.md`](defect_and_discrepancy_log.md)",
         "- Client summary (no statistical jargon): [`client_summary.md`](client_summary.md)",
+        f"- Saved Python scripts count: **{len(saved_scripts)}** (`python_codes/`)",
         "",
         "## Questions 1 to 9",
         "",
@@ -613,8 +671,8 @@ def main() -> None:
     with open(os.path.join(out_root, "README.md"), "w", encoding="utf-8") as f:
         f.write("\n".join(idx_lines) + "\n")
 
-    print("Generated full English results for Questions 1 to 9 inside 2-natijalar.")
-    push_to_github("Write full English Q1-Q9 results, charts, defect log, and client summary in 2-natijalar")
+    print(f"Fixed charts and saved {len(saved_scripts)} Python scripts into 2-natijalar.")
+    push_to_github("Fix SVG charts in 2-natijalar and archive Python scripts inside 2-natijalar/python_codes")
 
 
 if __name__ == "__main__":
