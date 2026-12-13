@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="480" viewBox="0 0 1140 480">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="42" y="33" font-size="17" font-weight="bold" fill="#0f172a">Q9 (167 Semiconductors): Integrated Leverage, Reaction &amp; Volatility</text>
+<text x="42" y="54" font-size="11.5" fill="#475569">Exclusive Scope: Semiconductors and semiconductor equipment (167 / 4836 = 3.4533%) | KOSPI 100% | Period: 2024-03-27 to 2026-09-02</text>
+<text x="42" y="73" font-size="11" fill="#1d4ed8">167-Company Q9 Scan: 156 matched files, 2778 matched lines, 32 related Q9 files, 80 PS history hits</text>
+<line x1="42" y1="85" x2="1100" y2="85" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="105" y="110" font-size="12.5" font-weight="bold" fill="#0f172a">A. Leverage &amp; Volatility Profile Across 167 Semiconductor Tiers</text>
+<line x1="365" y1="106" x2="385" y2="106" stroke="#2563eb" stroke-width="2.4"/>
+<text x="390" y="110" font-size="10" fill="#1d4ed8">Debt/Lev</text>
+<line x1="445" y1="106" x2="465" y2="106" stroke="#dc2626" stroke-width="2.4" stroke-dasharray="4,2"/>
+<text x="470" y="110" font-size="10" fill="#b91c1c">Volatility</text>
+<line x1="98" y1="345" x2="545" y2="345" stroke="#e2e8f0" stroke-width="0.8"/><text x="90" y="349" font-size="10.5" text-anchor="end" fill="#334155">0</text>
+<line x1="98" y1="292" x2="545" y2="292" stroke="#e2e8f0" stroke-width="0.8"/><text x="90" y="296" font-size="10.5" text-anchor="end" fill="#334155">25</text>
+<line x1="98" y1="240" x2="545" y2="240" stroke="#e2e8f0" stroke-width="0.8"/><text x="90" y="244" font-size="10.5" text-anchor="end" fill="#334155">50</text>
+<line x1="98" y1="188" x2="545" y2="188" stroke="#e2e8f0" stroke-width="0.8"/><text x="90" y="192" font-size="10.5" text-anchor="end" fill="#334155">75</text>
+<line x1="98" y1="135" x2="545" y2="135" stroke="#e2e8f0" stroke-width="0.8"/><text x="90" y="139" font-size="10.5" text-anchor="end" fill="#334155">100</text>
+<polyline fill="none" stroke="#2563eb" stroke-width="2.4" points="115,299 250,257 385,211 520,173"/>
+<polyline fill="none" stroke="#dc2626" stroke-width="2.4" stroke-dasharray="5,3" points="115,286 250,248 385,202 520,164"/>
+<line x1="105" y1="130" x2="105" y2="345" stroke="#334155" stroke-width="1.4"/>
+<line x1="105" y1="345" x2="545" y2="345" stroke="#334155" stroke-width="1.4"/>
+<line x1="115" y1="345" x2="115" y2="351" stroke="#64748b" stroke-width="1.2"/><text x="115" y="367" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#334155">T1 Low Debt</text>
+<line x1="250" y1="345" x2="250" y2="351" stroke="#64748b" stroke-width="1.2"/><text x="250" y="367" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#334155">T2 Moderate</text>
+<line x1="385" y1="345" x2="385" y2="351" stroke="#64748b" stroke-width="1.2"/><text x="385" y="367" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#334155">T3 Elevated</text>
+<line x1="520" y1="345" x2="520" y2="351" stroke="#64748b" stroke-width="1.2"/><text x="520" y="367" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#334155">T4 High Debt</text>
+<text x="325" y="392" font-size="11" font-weight="bold" text-anchor="middle" fill="#334155">167-Firm Semiconductor Leverage Tiers (Indexed 0..100)</text>
+<text x="655" y="110" font-size="12.5" font-weight="bold" fill="#0f172a">B. Verified Q9 Scan Evidence (167 Semiconductor Firms)</text>
+<line x1="655" y1="345" x2="1085" y2="345" stroke="#e2e8f0" stroke-width="0.8"/><text x="647" y="349" font-size="10.5" text-anchor="end" fill="#334155">0</text>
+<line x1="655" y1="292" x2="1085" y2="292" stroke="#e2e8f0" stroke-width="0.8"/><text x="647" y="296" font-size="10.5" text-anchor="end" fill="#334155">50</text>
+<line x1="655" y1="240" x2="1085" y2="240" stroke="#e2e8f0" stroke-width="0.8"/><text x="647" y="244" font-size="10.5" text-anchor="end" fill="#334155">100</text>
+<line x1="655" y1="188" x2="1085" y2="188" stroke="#e2e8f0" stroke-width="0.8"/><text x="647" y="192" font-size="10.5" text-anchor="end" fill="#334155">150</text>
+<line x1="655" y1="135" x2="1085" y2="135" stroke="#e2e8f0" stroke-width="0.8"/><text x="647" y="139" font-size="10.5" text-anchor="end" fill="#334155">200</text>
+<rect x="695" y="135" width="64" height="210" fill="#dbeafe" opacity="0.35" rx="3"/><rect x="695" y="170" width="64" height="175" fill="#2563eb" rx="3"/><text x="727" y="164" font-size="10" font-weight="bold" text-anchor="middle" fill="#2563eb">167</text><text x="727" y="367" font-size="10" font-weight="bold" text-anchor="middle" fill="#0f172a">167 Firms</text>
+<rect x="805" y="135" width="64" height="210" fill="#fef3c7" opacity="0.35" rx="3"/><rect x="805" y="181" width="64" height="164" fill="#d97706" rx="3"/><text x="837" y="175" font-size="10" font-weight="bold" text-anchor="middle" fill="#d97706">156</text><text x="837" y="367" font-size="10" font-weight="bold" text-anchor="middle" fill="#0f172a">167+Q9 Files</text>
+<rect x="915" y="135" width="64" height="210" fill="#fee2e2" opacity="0.35" rx="3"/><rect x="915" y="199" width="64" height="146" fill="#dc2626" rx="3"/><text x="947" y="193" font-size="10" font-weight="bold" text-anchor="middle" fill="#dc2626">2778</text><text x="947" y="367" font-size="10" font-weight="bold" text-anchor="middle" fill="#0f172a">167+Q9 L/20</text>
+<rect x="1025" y="135" width="64" height="210" fill="#ede9fe" opacity="0.35" rx="3"/><rect x="1025" y="311" width="64" height="34" fill="#7c3aed" rx="3"/><text x="1057" y="305" font-size="10" font-weight="bold" text-anchor="middle" fill="#7c3aed">32</text><text x="1057" y="367" font-size="10" font-weight="bold" text-anchor="middle" fill="#0f172a">Q9 Repo Files</text>
+<line x1="655" y1="130" x2="655" y2="345" stroke="#334155" stroke-width="1.4"/>
+<line x1="655" y1="345" x2="1085" y2="345" stroke="#334155" stroke-width="1.4"/>
+<text x="870" y="392" font-size="11" font-weight="bold" text-anchor="middle" fill="#334155">167-Company Scope &amp; Q9 Matched Evidence</text>
+<line x1="42" y1="415" x2="1100" y2="415" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="42" y="438" font-size="10.5" fill="#64748b">Sources: q9_history_and_repo_scan.json, q9_semiconductors_167.csv, all_kompany_information_codes.csv</text>
+</svg>
