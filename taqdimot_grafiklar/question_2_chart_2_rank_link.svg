@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="600" viewBox="0 0 1240 600">
+<rect x="0" y="0" width="1240" height="600" fill="#ffffff"/>
+<text x="95" y="34" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#111827">Question 2 - Chart 2: Rank-Order Relationship (167 Semiconductor Companies)</text>
+<text x="95" y="57" font-family="Arial, sans-serif" font-size="12" fill="#4b5563">Full Plain Variable Names | Spearman Rank Correlation | Measured Indicator: Spearman Rank Correlation Coefficient (-1.000 to +1.000)</text>
+<line x1="95" y1="88.0" x2="1185" y2="88.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="83" y="92.0" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#374151">1.000</text>
+<line x1="95" y1="166.0" x2="1185" y2="166.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="83" y="170.0" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#374151">0.500</text>
+<line x1="95" y1="244.0" x2="1185" y2="244.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="83" y="248.0" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#374151">0.000</text>
+<line x1="95" y1="322.0" x2="1185" y2="322.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="83" y="326.0" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#374151">-0.500</text>
+<line x1="95" y1="400.0" x2="1185" y2="400.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="83" y="404.0" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#374151">-1.000</text>
+<line x1="95" y1="244.0" x2="1185" y2="244.0" stroke="#111827" stroke-width="1.8"/>
+<rect x="237.7" y="88.0" width="78.0" height="156.0" rx="5" fill="#6d28d9"/>
+<text x="276.7" y="102.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#111827">1.0000</text>
+<text x="276.7" y="424" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#111827">Trading Volume Intensity (Logarithm of Volume)</text>
+<text x="276.7" y="440" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#6b7280">versus</text>
+<text x="276.7" y="456" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#1f2937">Market Capitalization in Billions</text>
+<rect x="601.0" y="244.0" width="78.0" height="10.1" rx="5" fill="#6d28d9"/>
+<text x="640.0" y="269.1" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#111827">-0.0650</text>
+<text x="640.0" y="424" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#111827">Trading Volume Intensity (Logarithm of Volume)</text>
+<text x="640.0" y="440" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#6b7280">versus</text>
+<text x="640.0" y="456" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#1f2937">Daily Stock Return</text>
+<rect x="964.3" y="244.0" width="78.0" height="148.0" rx="5" fill="#6d28d9"/>
+<text x="1003.3" y="392.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#111827">-1.0000</text>
+<text x="1003.3" y="424" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#111827">Company Rank Momentum</text>
+<text x="1003.3" y="440" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#6b7280">versus</text>
+<text x="1003.3" y="456" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#1f2937">Trading Volume Intensity (Logarithm of Volume)</text>
+<rect x="95" y="536" width="13" height="13" rx="2" fill="#1d4ed8"/>
+<text x="113" y="547" font-family="Arial, sans-serif" font-size="11" fill="#111827">Blue Bar: Very Strong Positive Link (Correlation &gt;= 0.70)</text>
+<rect x="485" y="536" width="13" height="13" rx="2" fill="#0d9488"/>
+<text x="503" y="547" font-family="Arial, sans-serif" font-size="11" fill="#111827">Teal Bar: Weak or Medium Positive Link (0.00 to 0.70)</text>
+<rect x="875" y="536" width="13" height="13" rx="2" fill="#d97706"/>
+<text x="893" y="547" font-family="Arial, sans-serif" font-size="11" fill="#111827">Orange Bar: Weak or Medium Negative Link (-0.70 to 0.00)</text>
+<rect x="95" y="556" width="13" height="13" rx="2" fill="#dc2626"/>
+<text x="113" y="567" font-family="Arial, sans-serif" font-size="11" fill="#111827">Red Bar: Very Strong Negative Link (Correlation &lt;= -0.70)</text>
+<rect x="485" y="556" width="13" height="13" rx="2" fill="#6d28d9"/>
+<text x="503" y="567" font-family="Arial, sans-serif" font-size="11" fill="#111827">Purple Bar: Rank Order Link or Explained Share</text>
+</svg>
