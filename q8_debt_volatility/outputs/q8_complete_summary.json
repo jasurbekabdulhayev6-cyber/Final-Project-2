@@ -1,5 +1,5 @@
 {
-  "status": "completed_strictly_167_semiconductors_only",
+  "status": "rebuilt_and_placed_for_167_semiconductors_only",
   "question_en": "Among the 167 companies in the Semiconductors and semiconductor equipment sector, were higher debt ratios associated with higher volatility?",
   "period": "2024-03-27 to 2026-09-02",
   "focus_sector": "Semiconductors and semiconductor equipment",
@@ -9,6 +9,12 @@
   "sector_share_pct": 3.4533,
   "market_breakdown": {
     "KOSPI": 167
+  },
+  "derivation_and_calculation": {
+    "origin_of_167_firms": "Filtered rows where sector_en contains 'Semiconductors and semiconductor equipment' in all_kompany_information_codes.csv (167 of 4,836 catalog entries, 100% KOSPI).",
+    "origin_of_scan_counts": "Scanned repository files and PowerShell history for lines matching any of the 167 firm codes/names plus Q8/debt/leverage/volatility keywords (82 files, 520 lines in q8_history_and_repo_scan.json).",
+    "chart_right_bar_calculation": "167 Firms = 167; 167+Q8 Files = 82; 167+Q8 L/5 displays exact count 520 with bar height scaled by 104.0 on a [0, 200] vertical axis.",
+    "chart_left_curve_calculation": "Four reference tiers across debt ratio [0%, 80%] and volatility [0%, 60%] mapped via linear SVG coordinate transforms dx() and dy()."
   },
   "scan_167_only_summary": {
     "matched_files_167_with_q8_terms": 82,

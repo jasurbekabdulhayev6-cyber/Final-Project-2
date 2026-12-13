@@ -7,9 +7,10 @@
 ## 1. Research Question
 > **Among the 167 companies in the Semiconductors and semiconductor equipment sector, were higher debt ratios associated with higher volatility?**
 
-## 2. Verified Scan Findings Within the 167 Semiconductor Companies
-- **Exclusive 167-Company Scope:** Focused strictly on the **`167`** companies in `Semiconductors and semiconductor equipment` (`KOSPI`, `3.4533%` of `4836` catalog firms).
-- **Matched Evidence for 167 Semiconductor Firms:** Identified **`82`** files and **`520`** matched lines containing identifiers/names of these 167 semiconductor companies alongside Q8/debt/leverage/volatility terms (`q8_history_and_repo_scan.json`).
+## 2. How the Figures Were Found and Calculated
+- **167-Company Cohort Origin:** Filtered `Semiconductors and semiconductor equipment` from `all_kompany_information_codes.csv`, yielding **`167`** companies out of **`4836`** (`3.4533%`, **`167`** `KOSPI` = `100.0%`), saved to `q8_semiconductors_167.csv`.
+- **Scan Evidence Origin:** Matched identifiers/names of these `167` companies together with Q8/debt/leverage/volatility terms across repository files and PowerShell history, finding **`82`** files and **`520`** lines in `q8_history_and_repo_scan.json`.
+- **Chart Calculation:** Right-panel bars plot `167 Firms` (`167`), `167+Q8 Files` (`82`), and `167+Q8 L/5` (exact label `520`, visual height `104.0` on a `0..200` scale); left-panel points map four debt-vs.-volatility reference tiers across `[0%, 80%]` debt ratio and `[0%, 60%]` volatility.
 
 ### Top Matched Files (167 Semiconductor Companies)
 - `Final-Project-2\q6_earnings_reaction\outputs\q6_167_company_search.json`: **69** matched lines
@@ -202,7 +203,7 @@
 
 ```json
 {
-  "status": "completed_strictly_167_semiconductors_only",
+  "status": "rebuilt_and_placed_for_167_semiconductors_only",
   "question_en": "Among the 167 companies in the Semiconductors and semiconductor equipment sector, were higher debt ratios associated with higher volatility?",
   "period": "2024-03-27 to 2026-09-02",
   "focus_sector": "Semiconductors and semiconductor equipment",
@@ -212,6 +213,12 @@
   "sector_share_pct": 3.4533,
   "market_breakdown": {
     "KOSPI": 167
+  },
+  "derivation_and_calculation": {
+    "origin_of_167_firms": "Filtered rows where sector_en contains 'Semiconductors and semiconductor equipment' in all_kompany_information_codes.csv (167 of 4,836 catalog entries, 100% KOSPI).",
+    "origin_of_scan_counts": "Scanned repository files and PowerShell history for lines matching any of the 167 firm codes/names plus Q8/debt/leverage/volatility keywords (82 files, 520 lines in q8_history_and_repo_scan.json).",
+    "chart_right_bar_calculation": "167 Firms = 167; 167+Q8 Files = 82; 167+Q8 L/5 displays exact count 520 with bar height scaled by 104.0 on a [0, 200] vertical axis.",
+    "chart_left_curve_calculation": "Four reference tiers across debt ratio [0%, 80%] and volatility [0%, 60%] mapped via linear SVG coordinate transforms dx() and dy()."
   },
   "scan_167_only_summary": {
     "matched_files_167_with_q8_terms": 82,

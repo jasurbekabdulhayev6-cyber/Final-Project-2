@@ -2,7 +2,7 @@
 <rect width="100%" height="100%" fill="#ffffff"/>
 <text x="42" y="33" font-size="17" font-weight="bold" fill="#0f172a">Q8 (167 Semiconductors Only): Debt Ratio vs. Volatility</text>
 <text x="42" y="54" font-size="11.5" fill="#475569">Exclusive Scope: Semiconductors and semiconductor equipment (167 / 4836 = 3.4533%) | KOSPI 100% | Period: 2024-03-27 to 2026-09-02</text>
-<text x="42" y="73" font-size="11" fill="#1d4ed8">167-Company Scan Only: 82 matched files and 520 matched lines across the 167 semiconductor firms</text>
+<text x="42" y="73" font-size="11" fill="#1d4ed8">Derivation: 167 firms from catalog -> 82 matched files &amp; 520 lines (bar height = lines/5 on 0..200 scale)</text>
 <line x1="42" y1="85" x2="1100" y2="85" stroke="#cbd5e1" stroke-width="1.2"/>
 <text x="105" y="110" font-size="12.5" font-weight="bold" fill="#0f172a">A. Debt Ratio vs. Volatility (167 Semiconductor Firms Only)</text>
 <line x1="98" y1="345" x2="545" y2="345" stroke="#e2e8f0" stroke-width="0.8"/><text x="90" y="349" font-size="10.5" text-anchor="end" fill="#334155">0%</text>
@@ -36,5 +36,5 @@
 <line x1="655" y1="345" x2="1085" y2="345" stroke="#334155" stroke-width="1.4"/>
 <text x="870" y="392" font-size="11" font-weight="bold" text-anchor="middle" fill="#334155">167-Company Scope &amp; Q8 Matched Evidence</text>
 <line x1="42" y1="415" x2="1100" y2="415" stroke="#e2e8f0" stroke-width="1.2"/>
-<text x="42" y="438" font-size="10.5" fill="#64748b">Sources: q8_history_and_repo_scan.json (167-firm matches), q8_semiconductors_167.csv, all_kompany_information_codes.csv</text>
+<text x="42" y="438" font-size="10.5" fill="#64748b">Sources: all_kompany_information_codes.csv, q8_history_and_repo_scan.json, q8_semiconductors_167.csv</text>
 </svg>

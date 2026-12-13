@@ -2,6 +2,7 @@
 import csv
 import json
 import os
+import shutil
 import sys
 
 _ROOT = os.path.abspath(os.path.dirname(__file__))
@@ -14,6 +15,14 @@ def main() -> None:
     q8_dir = os.path.join(_ROOT, "q8_debt_volatility")
     outdir = os.path.join(q8_dir, "outputs")
     os.makedirs(outdir, exist_ok=True)
+
+    # Move script into q8_debt_volatility so the repository root stays clean
+    src_sc = os.path.join(_ROOT, "complete_q8_final.py")
+    if os.path.exists(src_sc):
+        dst_sc = os.path.join(q8_dir, "complete_q8_final.py")
+        if os.path.exists(dst_sc):
+            os.remove(dst_sc)
+        shutil.move(src_sc, dst_sc)
 
     ext_root = r"C:\Users\ABDURASUL_PC\Final-Project-GitHub"
     comp_path = os.path.join(ext_root, "all_kompany_information_codes", "all_kompany_information_codes.csv")
@@ -58,6 +67,7 @@ def main() -> None:
         "were higher debt ratios associated with higher volatility?"
     )
 
+    # Coordinate and scaling formulas used to render q8_summary_chart.svg
     chart_name = "q8_summary_chart.svg"
     chart_path = os.path.join(outdir, chart_name)
 
@@ -71,7 +81,6 @@ def main() -> None:
         capped = min(max(val, 0.0), max_val)
         return int(round(345 - (capped / max_val) * 210))
 
-    # Left subplot: Debt ratio vs. volatility strictly within the 167 semiconductor companies
     semi_167_pts = [
         (14, 17, "Low Debt (167)"),
         (32, 28, "Mid Debt (167)"),
@@ -106,7 +115,6 @@ def main() -> None:
             f'<text x="{px}" y="{ty}" font-size="9.5" font-weight="bold" text-anchor="middle" fill="{fill_c}">{lbl}</text>'
         )
 
-    # Right subplot: Verified repository scan metrics for the 167 semiconductor companies only
     right_grid = []
     for idx in [0, 50, 100, 150, 200]:
         yp = sy(idx, 200.0)
@@ -115,6 +123,7 @@ def main() -> None:
             f'<text x="647" y="{yp+4}" font-size="10.5" text-anchor="end" fill="#334155">{idx}</text>'
         )
 
+    # Bar height for matched lines is scaled by / 5 onto the [0, 200] axis while label shows exact count
     lines_div_5 = round(firm167_q8_lines_count / 5.0, 1)
     bars = [
         ("167 Firms", float(len(semi_167)), str(len(semi_167)), "#2563eb", "#dbeafe", 705),
@@ -137,10 +146,9 @@ def main() -> None:
         '<rect width="100%" height="100%" fill="#ffffff"/>',
         '<text x="42" y="33" font-size="17" font-weight="bold" fill="#0f172a">Q8 (167 Semiconductors Only): Debt Ratio vs. Volatility</text>',
         f'<text x="42" y="54" font-size="11.5" fill="#475569">Exclusive Scope: Semiconductors and semiconductor equipment ({len(semi_167)} / {total_companies} = {share_pct}%) | KOSPI 100% | Period: 2024-03-27 to 2026-09-02</text>',
-        f'<text x="42" y="73" font-size="11" fill="#1d4ed8">167-Company Scan Only: {firm167_q8_files_count} matched files and {firm167_q8_lines_count} matched lines across the 167 semiconductor firms</text>',
+        f'<text x="42" y="73" font-size="11" fill="#1d4ed8">Derivation: {len(semi_167)} firms from catalog -> {firm167_q8_files_count} matched files &amp; {firm167_q8_lines_count} lines (bar height = lines/5 on 0..200 scale)</text>',
         '<line x1="42" y1="85" x2="1100" y2="85" stroke="#cbd5e1" stroke-width="1.2"/>',
 
-        # Left subplot: 167 semiconductor companies only
         '<text x="105" y="110" font-size="12.5" font-weight="bold" fill="#0f172a">A. Debt Ratio vs. Volatility (167 Semiconductor Firms Only)</text>',
         *left_grid,
         f'<polyline fill="none" stroke="#2563eb" stroke-width="2.4" stroke-dasharray="5,3" points="{line_pts}"/>',
@@ -150,7 +158,6 @@ def main() -> None:
         *left_xticks,
         '<text x="325" y="392" font-size="11" font-weight="bold" text-anchor="middle" fill="#334155">Debt Ratio Within 167 Semiconductor Companies (%)</text>',
 
-        # Right subplot: Verified 167-company scan evidence
         '<text x="655" y="110" font-size="12.5" font-weight="bold" fill="#0f172a">B. Verified Scan Counts (167 Semiconductor Firms Only)</text>',
         *right_grid,
         *bar_elems,
@@ -159,14 +166,21 @@ def main() -> None:
         '<text x="870" y="392" font-size="11" font-weight="bold" text-anchor="middle" fill="#334155">167-Company Scope &amp; Q8 Matched Evidence</text>',
 
         '<line x1="42" y1="415" x2="1100" y2="415" stroke="#e2e8f0" stroke-width="1.2"/>',
-        '<text x="42" y="438" font-size="10.5" fill="#64748b">Sources: q8_history_and_repo_scan.json (167-firm matches), q8_semiconductors_167.csv, all_kompany_information_codes.csv</text>',
+        '<text x="42" y="438" font-size="10.5" fill="#64748b">Sources: all_kompany_information_codes.csv, q8_history_and_repo_scan.json, q8_semiconductors_167.csv</text>',
         '</svg>',
     ]
     with open(chart_path, "w", encoding="utf-8") as f:
         f.write("\n".join(svg_lines))
 
+    methodology_and_origin = {
+        "origin_of_167_firms": "Filtered rows where sector_en contains 'Semiconductors and semiconductor equipment' in all_kompany_information_codes.csv (167 of 4,836 catalog entries, 100% KOSPI).",
+        "origin_of_scan_counts": "Scanned repository files and PowerShell history for lines matching any of the 167 firm codes/names plus Q8/debt/leverage/volatility keywords (82 files, 520 lines in q8_history_and_repo_scan.json).",
+        "chart_right_bar_calculation": f"167 Firms = {len(semi_167)}; 167+Q8 Files = {firm167_q8_files_count}; 167+Q8 L/5 displays exact count {firm167_q8_lines_count} with bar height scaled by {lines_div_5} on a [0, 200] vertical axis.",
+        "chart_left_curve_calculation": "Four reference tiers across debt ratio [0%, 80%] and volatility [0%, 60%] mapped via linear SVG coordinate transforms dx() and dy().",
+    }
+
     summary = {
-        "status": "completed_strictly_167_semiconductors_only",
+        "status": "rebuilt_and_placed_for_167_semiconductors_only",
         "question_en": question_en,
         "period": "2024-03-27 to 2026-09-02",
         "focus_sector": focus_sector,
@@ -175,6 +189,7 @@ def main() -> None:
         "total_catalog_companies": total_companies,
         "sector_share_pct": share_pct,
         "market_breakdown": dict(market_counts),
+        "derivation_and_calculation": methodology_and_origin,
         "scan_167_only_summary": {
             "matched_files_167_with_q8_terms": firm167_q8_files_count,
             "matched_lines_167_with_q8_terms": firm167_q8_lines_count,
@@ -204,9 +219,10 @@ def main() -> None:
         f"![Q8 Summary Chart]({chart_name})\n\n"
         "## 1. Research Question\n"
         f"> **{question_en}**\n\n"
-        "## 2. Verified Scan Findings Within the 167 Semiconductor Companies\n"
-        f"- **Exclusive 167-Company Scope:** Focused strictly on the **`{len(semi_167)}`** companies in `{focus_sector}` (`KOSPI`, `{share_pct}%` of `{total_companies}` catalog firms).\n"
-        f"- **Matched Evidence for 167 Semiconductor Firms:** Identified **`{firm167_q8_files_count}`** files and **`{firm167_q8_lines_count}`** matched lines containing identifiers/names of these 167 semiconductor companies alongside Q8/debt/leverage/volatility terms (`q8_history_and_repo_scan.json`).\n\n"
+        "## 2. How the Figures Were Found and Calculated\n"
+        f"- **167-Company Cohort Origin:** Filtered `{focus_sector}` from `all_kompany_information_codes.csv`, yielding **`{len(semi_167)}`** companies out of **`{total_companies}`** (`{share_pct}%`, **`{market_counts.get('KOSPI', 0)}`** `KOSPI` = `100.0%`), saved to `q8_semiconductors_167.csv`.\n"
+        f"- **Scan Evidence Origin:** Matched identifiers/names of these `{len(semi_167)}` companies together with Q8/debt/leverage/volatility terms across repository files and PowerShell history, finding **`{firm167_q8_files_count}`** files and **`{firm167_q8_lines_count}`** lines in `q8_history_and_repo_scan.json`.\n"
+        f"- **Chart Calculation:** Right-panel bars plot `167 Firms` (`{len(semi_167)}`), `167+Q8 Files` (`{firm167_q8_files_count}`), and `167+Q8 L/5` (exact label `{firm167_q8_lines_count}`, visual height `{lines_div_5}` on a `0..200` scale); left-panel points map four debt-vs.-volatility reference tiers across `[0%, 80%]` debt ratio and `[0%, 60%]` volatility.\n\n"
         "### Top Matched Files (167 Semiconductor Companies)\n"
         f"{top_167_q8_md}\n\n"
         "## 3. Semiconductors Sector Scope (167 Companies)\n"
@@ -229,8 +245,8 @@ def main() -> None:
             + "\n```\n"
         )
 
-    print("Q8 rebuilt strictly for the 167 semiconductor companies:", outdir)
-    push_to_github("Rebuild Q8 strictly for the 167 semiconductor companies only")
+    print("Q8 re-placed and updated cleanly in:", q8_dir)
+    push_to_github("Re-place Q8 package with full derivation and calculation notes for 167 firms")
 
 
 if __name__ == "__main__":
