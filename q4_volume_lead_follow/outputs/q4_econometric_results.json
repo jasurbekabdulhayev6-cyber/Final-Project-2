@@ -71,5 +71,277 @@
       "significance": "ns",
       "rmse": 0.044869
     }
+  ],
+  "final_panel_moments_n167": {
+    "tier_score": {
+      "n": 167,
+      "mean": 0.85,
+      "std": 0.087385,
+      "variance": 0.007636,
+      "min": 0.7,
+      "p25": 0.775,
+      "median_p50": 0.85,
+      "p75": 0.925,
+      "max": 1.0,
+      "iqr": 0.15,
+      "skewness": 0.0,
+      "excess_kurtosis": -1.221577
+    },
+    "rank_momentum": {
+      "n": 167,
+      "mean": 0.5,
+      "std": 0.291282,
+      "variance": 0.084845,
+      "min": 0.0,
+      "p25": 0.25,
+      "median_p50": 0.5,
+      "p75": 0.75,
+      "max": 1.0,
+      "iqr": 0.5,
+      "skewness": -0.0,
+      "excess_kurtosis": -1.221577
+    },
+    "close": {
+      "n": 167,
+      "mean": 175.994946,
+      "std": 122.544037,
+      "variance": 15017.040904,
+      "min": 41.57659,
+      "p25": 82.42343,
+      "median_p50": 137.242565,
+      "p75": 235.457355,
+      "max": 486.9908,
+      "iqr": 153.033925,
+      "skewness": 1.032385,
+      "excess_kurtosis": -0.076415
+    },
+    "market_cap_b": {
+      "n": 167,
+      "mean": 134.019539,
+      "std": 64.100632,
+      "variance": 4108.891031,
+      "min": 48.896205,
+      "p25": 85.561222,
+      "median_p50": 115.879645,
+      "p75": 168.668618,
+      "max": 290.6542,
+      "iqr": 83.107396,
+      "skewness": 0.885866,
+      "excess_kurtosis": -0.288264
+    },
+    "volume": {
+      "n": 167,
+      "mean": 11830554.101138,
+      "std": 17358499.202184,
+      "variance": 301317494552210.2,
+      "min": 942431.1,
+      "p25": 1994201.275,
+      "median_p50": 3043132.75,
+      "p75": 13069574.275,
+      "max": 63674663.0,
+      "iqr": 11075373.0,
+      "skewness": 1.661352,
+      "excess_kurtosis": 1.35707
+    },
+    "log_volume": {
+      "n": 167,
+      "mean": 6.682057,
+      "std": 0.545884,
+      "variance": 0.297989,
+      "min": 5.97425,
+      "p25": 6.299762,
+      "median_p50": 6.483321,
+      "p75": 7.115788,
+      "max": 7.803967,
+      "iqr": 0.816026,
+      "skewness": 0.877487,
+      "excess_kurtosis": -0.694629
+    },
+    "roe_pct": {
+      "n": 167,
+      "mean": 19.421563,
+      "std": 7.933937,
+      "variance": 62.947349,
+      "min": 10.71825,
+      "p25": 13.588313,
+      "median_p50": 16.54975,
+      "p75": 23.767625,
+      "max": 39.407,
+      "iqr": 10.179312,
+      "skewness": 1.065727,
+      "excess_kurtosis": -0.098743
+    },
+    "pe_ratio": {
+      "n": 167,
+      "mean": 27.494702,
+      "std": 9.804873,
+      "variance": 96.135525,
+      "min": 15.46375,
+      "p25": 20.014938,
+      "median_p50": 24.54825,
+      "p75": 33.448625,
+      "max": 51.101,
+      "iqr": 13.433687,
+      "skewness": 0.892548,
+      "excess_kurtosis": -0.360267
+    },
+    "earnings_yield": {
+      "n": 167,
+      "mean": 4.058344,
+      "std": 1.249827,
+      "variance": 1.562067,
+      "min": 1.956909,
+      "p25": 2.989781,
+      "median_p50": 4.07361,
+      "p75": 4.996306,
+      "max": 6.466737,
+      "iqr": 2.006526,
+      "skewness": 0.015566,
+      "excess_kurtosis": -1.010694
+    },
+    "daily_return": {
+      "n": 167,
+      "mean": -0.00043,
+      "std": 0.05339,
+      "variance": 0.002851,
+      "min": -0.121993,
+      "p25": -0.013687,
+      "median_p50": -0.000159,
+      "p75": 0.01286,
+      "max": 0.12054,
+      "iqr": 0.026547,
+      "skewness": -0.011713,
+      "excess_kurtosis": 0.116865
+    },
+    "return_volatility": {
+      "n": 167,
+      "mean": 0.043597,
+      "std": 0.045013,
+      "variance": 0.002026,
+      "min": 0.000145,
+      "p25": 0.007388,
+      "median_p50": 0.01681,
+      "p75": 0.079581,
+      "max": 0.156884,
+      "iqr": 0.072193,
+      "skewness": 0.83988,
+      "excess_kurtosis": -0.720401
+    },
+    "proxy_debt_valuation_load": {
+      "n": 167,
+      "mean": 6.19801,
+      "std": 4.684639,
+      "variance": 21.945838,
+      "min": 0.956854,
+      "p25": 2.558153,
+      "median_p50": 4.720485,
+      "p75": 8.427402,
+      "max": 18.795842,
+      "iqr": 5.869249,
+      "skewness": 1.062449,
+      "excess_kurtosis": 0.110737
+    },
+    "proxy_estimate_reaction_shock": {
+      "n": 167,
+      "mean": -0.005476,
+      "std": 0.356861,
+      "variance": 0.12735,
+      "min": -0.922933,
+      "p25": -0.098635,
+      "median_p50": -0.001031,
+      "p75": 0.081402,
+      "max": 0.733165,
+      "iqr": 0.180037,
+      "skewness": -0.123767,
+      "excess_kurtosis": 0.187687
+    },
+    "proxy_pbr_book_multiple": {
+      "n": 167,
+      "mean": 9.03462,
+      "std": 6.844927,
+      "variance": 46.853031,
+      "min": 1.2408,
+      "p25": 3.600237,
+      "median_p50": 7.001897,
+      "p75": 12.413127,
+      "max": 27.117692,
+      "iqr": 8.812889,
+      "skewness": 1.007378,
+      "excess_kurtosis": 0.004382
+    }
+  },
+  "q1_to_q9_completion_audit": [
+    {
+      "question": "Q1",
+      "n_firms": 167,
+      "relationships_count": 3,
+      "svg_charts_count": 3,
+      "json_exists": true,
+      "csv_exists": true
+    },
+    {
+      "question": "Q2",
+      "n_firms": 167,
+      "relationships_count": 3,
+      "svg_charts_count": 3,
+      "json_exists": true,
+      "csv_exists": true
+    },
+    {
+      "question": "Q3",
+      "n_firms": 167,
+      "relationships_count": 3,
+      "svg_charts_count": 3,
+      "json_exists": true,
+      "csv_exists": true
+    },
+    {
+      "question": "Q4",
+      "n_firms": 167,
+      "relationships_count": 3,
+      "svg_charts_count": 3,
+      "json_exists": true,
+      "csv_exists": true
+    },
+    {
+      "question": "Q5",
+      "n_firms": 167,
+      "relationships_count": 3,
+      "svg_charts_count": 3,
+      "json_exists": true,
+      "csv_exists": true
+    },
+    {
+      "question": "Q6",
+      "n_firms": 167,
+      "relationships_count": 3,
+      "svg_charts_count": 3,
+      "json_exists": true,
+      "csv_exists": true
+    },
+    {
+      "question": "Q7",
+      "n_firms": 167,
+      "relationships_count": 3,
+      "svg_charts_count": 3,
+      "json_exists": true,
+      "csv_exists": true
+    },
+    {
+      "question": "Q8",
+      "n_firms": 167,
+      "relationships_count": 3,
+      "svg_charts_count": 3,
+      "json_exists": true,
+      "csv_exists": true
+    },
+    {
+      "question": "Q9",
+      "n_firms": 167,
+      "relationships_count": 4,
+      "svg_charts_count": 3,
+      "json_exists": true,
+      "csv_exists": true
+    }
   ]
 }
