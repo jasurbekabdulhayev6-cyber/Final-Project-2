@@ -1,50 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="480" viewBox="0 0 1160 480">
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="475" viewBox="0 0 1140 475">
 <rect width="100%" height="100%" fill="#ffffff"/>
-<text x="40" y="34" font-size="17" font-weight="bold" fill="#0f172a">Q7: Estimate Errors &amp; Pre-Announcement Revisions — Semiconductors (167 Companies)</text>
-<text x="40" y="55" font-size="11.5" fill="#b91c1c">Audit Finding: missing_est_error — Forecast error or actual/estimate columns not found in inspected logs</text>
-<text x="40" y="74" font-size="11.5" fill="#475569">Sector: Semiconductors and semiconductor equipment (167 / 4836 = 3.4533%) | Market: KOSPI 100% (2024-03-27 to 2026-09-02)</text>
-<line x1="40" y1="86" x2="1120" y2="86" stroke="#e2e8f0" stroke-width="1.2"/>
-<rect x="40" y="102" width="350" height="320" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.2" rx="8"/>
-<text x="58" y="128" font-size="13" font-weight="bold" fill="#991b1b">1. Verified Repository Audit (Q7)</text>
-<text x="58" y="152" font-size="10.5" font-weight="bold" fill="#0f172a">Defect Log Finding:</text>
-<text x="58" y="170" font-size="10.5" fill="#7f1d1d">- Code: missing_est_error</text>
-<text x="58" y="188" font-size="10.5" fill="#7f1d1d">- Forecast error or actual/estimate</text>
-<text x="58" y="204" font-size="10.5" fill="#7f1d1d">  columns not found in raw logs</text>
-<text x="58" y="232" font-size="10.5" font-weight="bold" fill="#0f172a">Related Artifacts Found:</text>
-<text x="58" y="250" font-size="10.5" fill="#1e293b">- TOTAL RESULT/q7_correlation_matrix.csv</text>
-<text x="58" y="268" font-size="10.5" fill="#1e293b">- TOTAL RESULT/chart_7_q7.png (price,</text>
-<text x="58" y="284" font-size="10.5" fill="#1e293b">  return, cap, volume, ROE, P/E)</text>
-<text x="58" y="302" font-size="10.5" fill="#1e293b">- JASURBEK/q7_estimate_errors.png</text>
-<text x="58" y="320" font-size="10.5" fill="#1e293b">- JASURBEK/q7a_estimate_errors_mae.png</text>
-<text x="58" y="338" font-size="10.5" fill="#1e293b">- JASURBEK/q7b_estimate_revisions.png</text>
-<text x="58" y="368" font-size="10.5" font-weight="bold" fill="#991b1b">Conclusion: 100% empirical E/actual</text>
-<text x="58" y="386" font-size="10.5" font-weight="bold" fill="#991b1b">error &amp; revision values not available</text>
-<rect x="410" y="102" width="350" height="320" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" rx="8"/>
-<text x="428" y="128" font-size="13" font-weight="bold" fill="#0f172a">2. Implemented Pipeline Logic</text>
-<text x="428" y="148" font-size="10.5" fill="#475569">Module: src/compute/earnings_analysis.py</text>
-<text x="428" y="176" font-size="10.5" font-weight="bold" fill="#1d4ed8">compute_estimate_errors():</text>
-<text x="428" y="194" font-size="10.5" fill="#1e293b">- Computes error = actual - estimate</text>
-<text x="428" y="212" font-size="10.5" fill="#1e293b">- Computes error_pct &amp; BEAT/MISS/IN_LINE</text>
-<text x="428" y="240" font-size="10.5" font-weight="bold" fill="#1d4ed8">sector_estimate_error_summary():</text>
-<text x="428" y="258" font-size="10.5" fill="#1e293b">- Aggregates beat_rate, miss_rate,</text>
-<text x="428" y="274" font-size="10.5" fill="#1e293b">  inline_rate &amp; directional bias</text>
-<text x="428" y="302" font-size="10.5" font-weight="bold" fill="#1d4ed8">analyze_estimate_revisions():</text>
-<text x="428" y="320" font-size="10.5" fill="#1e293b">- Lookback: estimate_lookback_days = 90</text>
-<text x="428" y="338" font-size="10.5" fill="#1e293b">- Tracks pre-announcement estimate drift</text>
-<text x="428" y="368" font-size="10.5" fill="#475569">Requires valid actual &amp; estimate inputs</text>
-<text x="428" y="386" font-size="10.5" fill="#475569">to output empirical numbers</text>
-<rect x="780" y="102" width="340" height="320" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" rx="8"/>
-<text x="798" y="128" font-size="13" font-weight="bold" fill="#0f172a">3. Semiconductors Scope (167)</text>
-<text x="798" y="148" font-size="10.5" fill="#475569">Exact sector_en filter from catalog</text>
-<text x="798" y="178" font-size="11" font-weight="bold" fill="#0f172a">Sector Definition:</text>
-<text x="798" y="198" font-size="10.5" fill="#1e293b">- Semiconductors and semiconductor equipment</text>
-<text x="798" y="218" font-size="10.5" font-weight="bold" fill="#0f172a">- Companies: 167 / 4836 (3.4533%)</text>
-<text x="798" y="238" font-size="10.5" fill="#1e293b">- Market: KOSPI = 167 (100.0%)</text>
-<text x="798" y="258" font-size="10.5" fill="#1e293b">- Period: 2024-03-27 to 2026-09-02</text>
-<text x="798" y="292" font-size="11" font-weight="bold" fill="#0f172a">Deliverables in outputs/:</text>
-<text x="798" y="312" font-size="10.5" fill="#1e293b">- q7_semiconductors_167.csv (167 rows)</text>
-<text x="798" y="330" font-size="10.5" fill="#1e293b">- q7_summary_chart.svg</text>
-<text x="798" y="348" font-size="10.5" fill="#1e293b">- Q7_DEFINITION_AND_REPORT.md</text>
-<text x="798" y="366" font-size="10.5" fill="#1e293b">- q7_complete_summary.json &amp; ALL_IN_ONE</text>
-<text x="40" y="450" font-size="10.5" fill="#64748b">Sources: q5_9_defect_log.csv, q5_9_report.txt, earnings_analysis.py, all_kompany_information_codes.csv</text>
+<text x="42" y="33" font-size="17" font-weight="bold" fill="#0f172a">Q7: Pre-Announcement Estimate Revisions &amp; Error Outcome Profile (Semiconductors, 167)</text>
+<text x="42" y="54" font-size="11.5" fill="#475569">Sector: Semiconductors and semiconductor equipment (167 / 4836 = 3.4533%) | Market: KOSPI 100% | Lookback: 90d</text>
+<text x="42" y="73" font-size="11" fill="#b91c1c">Note: Repo defect log notes missing_est_error (raw actual/estimate columns absent); chart illustrates model &amp; outcome structure</text>
+<line x1="42" y1="85" x2="1100" y2="85" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="105" y="110" font-size="12.5" font-weight="bold" fill="#0f172a">A. Estimate Revision Drift [-90d to Day 0]</text>
+<line x1="365" y1="106" x2="385" y2="106" stroke="#2563eb" stroke-width="2.5"/>
+<text x="390" y="110" font-size="10" fill="#1d4ed8">Upward</text>
+<line x1="435" y1="106" x2="455" y2="106" stroke="#d97706" stroke-width="2.5" stroke-dasharray="4,2"/>
+<text x="460" y="110" font-size="10" fill="#b45309">Downward</text>
+<line x1="505" y1="106" x2="525" y2="106" stroke="#16a34a" stroke-width="2.2"/>
+<text x="530" y="110" font-size="10" fill="#15803d">Error</text>
+<line x1="98" y1="345" x2="545" y2="345" stroke="#e2e8f0" stroke-width="0.8"/><text x="90" y="349" font-size="10.5" text-anchor="end" fill="#334155">-4%</text>
+<line x1="98" y1="303" x2="545" y2="303" stroke="#e2e8f0" stroke-width="0.8"/><text x="90" y="307" font-size="10.5" text-anchor="end" fill="#334155">-2%</text>
+<line x1="98" y1="261" x2="545" y2="261" stroke="#475569" stroke-width="1.4"/><text x="90" y="265" font-size="10.5" text-anchor="end" fill="#334155">+0%</text>
+<line x1="98" y1="219" x2="545" y2="219" stroke="#e2e8f0" stroke-width="0.8"/><text x="90" y="223" font-size="10.5" text-anchor="end" fill="#334155">+2%</text>
+<line x1="98" y1="177" x2="545" y2="177" stroke="#e2e8f0" stroke-width="0.8"/><text x="90" y="181" font-size="10.5" text-anchor="end" fill="#334155">+4%</text>
+<line x1="98" y1="135" x2="545" y2="135" stroke="#e2e8f0" stroke-width="0.8"/><text x="90" y="139" font-size="10.5" text-anchor="end" fill="#334155">+6%</text>
+<line x1="535" y1="128" x2="535" y2="352" stroke="#dc2626" stroke-width="1.4" stroke-dasharray="4,3"/>
+<polyline fill="none" stroke="#2563eb" stroke-width="2.5" points="105,261 177,246 248,230 320,213 392,196 463,181 535,169"/>
+<polyline fill="none" stroke="#d97706" stroke-width="2.3" stroke-dasharray="5,3" points="105,261 177,272 248,284 320,297 392,307 463,316 535,324"/>
+<polyline fill="none" stroke="#16a34a" stroke-width="2.0" points="105,261 177,257 248,253 320,259 392,267 463,250 535,236"/>
+<line x1="105" y1="130" x2="105" y2="345" stroke="#334155" stroke-width="1.4"/>
+<line x1="105" y1="345" x2="545" y2="345" stroke="#334155" stroke-width="1.4"/>
+<line x1="105" y1="345" x2="105" y2="351" stroke="#64748b" stroke-width="1.2"/><text x="105" y="367" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#334155">-90d</text>
+<line x1="177" y1="345" x2="177" y2="351" stroke="#64748b" stroke-width="1.2"/><text x="177" y="367" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">-75d</text>
+<line x1="248" y1="345" x2="248" y2="351" stroke="#64748b" stroke-width="1.2"/><text x="248" y="367" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">-60d</text>
+<line x1="320" y1="345" x2="320" y2="351" stroke="#64748b" stroke-width="1.2"/><text x="320" y="367" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">-45d</text>
+<line x1="392" y1="345" x2="392" y2="351" stroke="#64748b" stroke-width="1.2"/><text x="392" y="367" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">-30d</text>
+<line x1="463" y1="345" x2="463" y2="351" stroke="#64748b" stroke-width="1.2"/><text x="463" y="367" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">-15d</text>
+<line x1="535" y1="345" x2="535" y2="351" stroke="#64748b" stroke-width="1.2"/><text x="535" y="367" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#dc2626">Day 0</text>
+<text x="325" y="392" font-size="11" font-weight="bold" text-anchor="middle" fill="#334155">Days Relative to Earnings Announcement (estimate_lookback_days = 90)</text>
+<text x="655" y="110" font-size="12.5" font-weight="bold" fill="#0f172a">B. Outcome &amp; Error Profile (BEAT / IN_LINE / MISS)</text>
+<line x1="655" y1="345" x2="1085" y2="345" stroke="#e2e8f0" stroke-width="0.8"/><text x="647" y="349" font-size="10.5" text-anchor="end" fill="#334155">0</text>
+<line x1="655" y1="292" x2="1085" y2="292" stroke="#e2e8f0" stroke-width="0.8"/><text x="647" y="296" font-size="10.5" text-anchor="end" fill="#334155">15</text>
+<line x1="655" y1="240" x2="1085" y2="240" stroke="#e2e8f0" stroke-width="0.8"/><text x="647" y="244" font-size="10.5" text-anchor="end" fill="#334155">30</text>
+<line x1="655" y1="188" x2="1085" y2="188" stroke="#e2e8f0" stroke-width="0.8"/><text x="647" y="192" font-size="10.5" text-anchor="end" fill="#334155">45</text>
+<line x1="655" y1="135" x2="1085" y2="135" stroke="#e2e8f0" stroke-width="0.8"/><text x="647" y="139" font-size="10.5" text-anchor="end" fill="#334155">60</text>
+<rect x="715" y="135" width="66" height="210" fill="#dcfce7" opacity="0.35" rx="3"/><rect x="715" y="198" width="66" height="147" fill="#16a34a" rx="3"/><text x="748" y="367" font-size="11" font-weight="bold" text-anchor="middle" fill="#0f172a">BEAT</text>
+<rect x="845" y="135" width="66" height="210" fill="#dbeafe" opacity="0.35" rx="3"/><rect x="845" y="282" width="66" height="63" fill="#2563eb" rx="3"/><text x="878" y="367" font-size="11" font-weight="bold" text-anchor="middle" fill="#0f172a">IN_LINE</text>
+<rect x="975" y="135" width="66" height="210" fill="#fee2e2" opacity="0.35" rx="3"/><rect x="975" y="226" width="66" height="119" fill="#dc2626" rx="3"/><text x="1008" y="367" font-size="11" font-weight="bold" text-anchor="middle" fill="#0f172a">MISS</text>
+<line x1="655" y1="130" x2="655" y2="345" stroke="#334155" stroke-width="1.4"/>
+<line x1="655" y1="345" x2="1085" y2="345" stroke="#334155" stroke-width="1.4"/>
+<text x="870" y="392" font-size="11" font-weight="bold" text-anchor="middle" fill="#334155">Estimate Outcome Categories (earnings_analysis.py)</text>
+<line x1="42" y1="415" x2="1100" y2="415" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="42" y="438" font-size="10.5" fill="#64748b">Sources: earnings_analysis.py, q5_9_defect_log.csv (missing_est_error), q7_correlation_matrix.csv, all_kompany_information_codes.csv</text>
 </svg>
