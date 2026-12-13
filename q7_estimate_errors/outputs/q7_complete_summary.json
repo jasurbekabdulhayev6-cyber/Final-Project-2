@@ -22,7 +22,12 @@
       "miss_rate",
       "inline_rate"
     ],
-    "empirical_output_status": "Analysis functions defined in src/compute/earnings_analysis.py; no precomputed empirical error/revision CSV table found in repository files."
+    "outcome_categories": [
+      "BEAT",
+      "IN_LINE",
+      "MISS"
+    ],
+    "empirical_output_status": "Analysis functions implemented in src/compute/earnings_analysis.py; no precomputed empirical error/revision CSV table found in repository files."
   },
   "all_167_semiconductor_companies": [
     {

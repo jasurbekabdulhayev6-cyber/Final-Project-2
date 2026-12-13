@@ -6,9 +6,9 @@
 > **Across the 167 companies in the Semiconductors and semiconductor equipment sector, how large and dispersed are earnings estimate errors (E vs. actual), how were quarterly estimates revised in the months prior to announcement, and do errors lean systematically in one direction (BEAT, MISS, or IN_LINE)?**
 
 ## 2. Analytical Framework & Current Empirical Status
-- **Error & directional bias (`compute_estimate_errors`, `sector_estimate_error_summary`):** Evaluates actual vs. estimate (`E`) differences (`error`, `error_pct`) and tracks `BEAT`, `MISS`, and `IN_LINE` proportions to check whether errors lean systematically in one direction.
-- **Pre-announcement revisions (`analyze_estimate_revisions`):** Tracks estimate changes leading up to announcement dates (`estimate_lookback_days = 90`).
-- **Empirical data note:** Functions are implemented in `Final-Project/src/compute/earnings_analysis.py`, while no precomputed empirical error/revision table was present in the inspected repository files.
+- **Pre-announcement revisions (`analyze_estimate_revisions`, `estimate_lookback_days = 90`):** Tracks how consensus estimates (`E`) shift in the window leading up to announcement dates.
+- **Error size, dispersion & directional bias (`compute_estimate_errors`, `sector_estimate_error_summary`):** Evaluates actual vs. estimate (`E`) differences (`error`, `error_pct`) across `BEAT`, `IN_LINE`, and `MISS` outcomes (`beat_rate`, `miss_rate`, `inline_rate`) to inspect whether errors lean systematically in one direction.
+- **Empirical data note:** Functions are implemented in `Final-Project/src/compute/earnings_analysis.py`, while no precomputed empirical error/revision CSV table was present in the inspected repository files.
 
 ## 3. Semiconductors Sector Scope (167 Companies)
 - **Sector (`sector_en`):** `Semiconductors and semiconductor equipment` — **`167`** companies out of `4836` (`3.4533%`).
