@@ -1,0 +1,486 @@
+{
+  "missing_target_search": {
+    "searched_terms": [
+      "pbr",
+      "pb_ratio",
+      "price_to_book",
+      "debt",
+      "leverage",
+      "lev",
+      "부채",
+      "레버리지",
+      "차입",
+      "estimate_error",
+      "est_error",
+      "surprise",
+      "earnings_surprise",
+      "reaction",
+      "car",
+      "bhar",
+      "abret",
+      "오차",
+      "서프라이즈",
+      "반응"
+    ],
+    "matches_found": 50,
+    "matches": [
+      {
+        "file": "Final-Project\\README.md",
+        "format": ".md",
+        "text_hints": [
+          "pbr",
+          "debt",
+          "lev",
+          "estimate_error",
+          "reaction"
+        ]
+      },
+      {
+        "file": "Final-Project-GitHub\\defects_and_solutions.md",
+        "format": ".md",
+        "text_hints": [
+          "pbr",
+          "lev",
+          "reaction"
+        ]
+      },
+      {
+        "file": "Final-Project-GitHub\\professor_presentation.md",
+        "format": ".md",
+        "text_hints": [
+          "pbr",
+          "debt",
+          "reaction"
+        ]
+      },
+      {
+        "file": "Final-Project-GitHub\\raw_data_presentation.md",
+        "format": ".md",
+        "text_hints": [
+          "pbr",
+          "debt",
+          "reaction"
+        ]
+      },
+      {
+        "file": "Final-Project-GitHub\\README.md",
+        "format": ".md",
+        "text_hints": [
+          "pbr",
+          "debt",
+          "lev",
+          "estimate_error",
+          "reaction"
+        ]
+      },
+      {
+        "file": "Final-Project-GitHub\\ALL EXACT RESULTS\\defects_and_solutions.md",
+        "format": ".md",
+        "text_hints": [
+          "pbr",
+          "lev",
+          "reaction"
+        ]
+      },
+      {
+        "file": "Final-Project-GitHub\\ALL EXACT RESULTS\\professor_presentation.md",
+        "format": ".md",
+        "text_hints": [
+          "pbr",
+          "debt",
+          "reaction"
+        ]
+      },
+      {
+        "file": "Final-Project-GitHub\\all_kompany_information_codes\\all_kompany_information_codes.md",
+        "format": ".md",
+        "text_hints": [
+          "pbr",
+          "debt",
+          "leverage",
+          "lev",
+          "부채",
+          "레버리지",
+          "car"
+        ]
+      },
+      {
+        "file": "Final-Project-GitHub\\all_kompany_information_codes\\all_kompany_information_codes_meta.json",
+        "format": ".json",
+        "text_hints": [
+          "pbr",
+          "car"
+        ]
+      },
+      {
+        "file": "Final-Project-GitHub\\data\\company_en_cache.json",
+        "format": ".json",
+        "text_hints": [
+          "debt",
+          "leverage",
+          "lev",
+          "부채",
+          "레버리지",
+          "car"
+        ]
+      },
+      {
+        "file": "Final-Project-GitHub\\HOMAKI NATIJALAR\\raw_data_presentation.md",
+        "format": ".md",
+        "text_hints": [
+          "pbr",
+          "debt",
+          "reaction"
+        ]
+      },
+      {
+        "file": "Final-Project-GitHub\\JASURBEK\\data_defects_log.md",
+        "format": ".md",
+        "text_hints": [
+          "debt",
+          "lev"
+        ]
+      },
+      {
+        "file": "Final-Project-GitHub\\JASURBEK\\presentation_1_all_sectors.md",
+        "format": ".md",
+        "text_hints": [
+          "pbr",
+          "debt",
+          "lev",
+          "estimate_error",
+          "surprise",
+          "reaction",
+          "car"
+        ]
+      },
+      {
+        "file": "Final-Project-GitHub\\JASURBEK\\02_q2_q4_common\\q3_english_and_charts.md",
+        "format": ".md",
+        "text_hints": [
+          "car"
+        ]
+      },
+      {
+        "file": "Final-Project-GitHub\\JASURBEK\\02_q2_q4_common\\q3_only.md",
+        "format": ".md",
+        "text_hints": [
+          "car"
+        ]
+      },
+      {
+        "file": "Final-Project-GitHub\\JASURBEK\\03_q5_q9_financial\\q5_q9_detailed_report.md",
+        "format": ".md",
+        "text_hints": [
+          "pbr",
+          "debt",
+          "estimate_error",
+          "reaction"
+        ]
+      },
+      {
+        "file": "Final-Project-GitHub\\JASURBEK\\03_q5_q9_financial\\summary_q5_q9.md",
+        "format": ".md",
+        "text_hints": [
+          "pbr",
+          "debt",
+          "estimate_error",
+          "reaction"
+        ]
+      },
+      {
+        "file": "Final-Project-GitHub\\JASURBEK\\04_pipeline_and_data\\defects_log.md",
+        "format": ".md",
+        "text_hints": [
+          "debt"
+        ]
+      },
+      {
+        "file": "Final-Project-GitHub\\JASURBEK\\04_pipeline_and_data\\en_cache.json",
+        "format": ".json",
+        "text_hints": [
+          "car"
+        ]
+      },
+      {
+        "file": "Final-Project-GitHub\\Q3_ORGANIZED_ARCHIVE\\q3_english_and_charts.md",
+        "format": ".md",
+        "text_hints": [
+          "car"
+        ]
+      },
+      {
+        "file": "Final-Project-GitHub\\Q3_ORGANIZED_ARCHIVE\\q3_only.md",
+        "format": ".md",
+        "text_hints": [
+          "car"
+        ]
+      },
+      {
+        "file": "Final-Project-GitHub\\Q3_ORGANIZED_ARCHIVE\\taqdimot_1_9_jamlanma.md",
+        "format": ".md",
+        "text_hints": [
+          "car"
+        ]
+      },
+      {
+        "file": "Final-Project-GitHub\\Q3_ORGANIZED_ARCHIVE\\yakuniy_1_4_hisobot.txt",
+        "format": ".txt",
+        "text_hints": [
+          "레버리지"
+        ]
+      },
+      {
+        "file": "Final-Project-GitHub\\TOTAL RESULT\\q5_9_report.txt",
+        "format": ".txt",
+        "text_hints": [
+          "car"
+        ]
+      },
+      {
+        "file": "Final-Project-GitHub\\TOTAL RESULT\\q5_9_summary.txt",
+        "format": ".txt",
+        "text_hints": [
+          "car"
+        ]
+      },
+      {
+        "file": "Final-Project-GitHub\\TOTAL RESULT\\savol4_report.txt",
+        "format": ".txt",
+        "text_hints": [
+          "레버리지"
+        ]
+      },
+      {
+        "file": "Final-Project-GitHub\\TOTAL RESULT\\savol4_results.json",
+        "format": ".json",
+        "text_hints": [
+          "레버리지"
+        ]
+      },
+      {
+        "file": "Final-Project-GitHub\\TOTAL RESULT\\savol5_9_report.txt",
+        "format": ".txt",
+        "text_hints": [
+          "pbr",
+          "debt",
+          "est_error"
+        ]
+      },
+      {
+        "file": "Final-Project-GitHub\\TOTAL RESULT\\savol5_9_results.json",
+        "format": ".json",
+        "text_hints": [
+          "pbr",
+          "debt",
+          "estimate_error"
+        ]
+      },
+      {
+        "file": "Final-Project-GitHub\\TOTAL RESULT\\taqdimot_1_9_jamlanma.md",
+        "format": ".md",
+        "text_hints": [
+          "car"
+        ]
+      },
+      {
+        "file": "Final-Project-GitHub\\TOTAL RESULT\\yakuniy_1_4_hisobot.txt",
+        "format": ".txt",
+        "text_hints": [
+          "레버리지"
+        ]
+      },
+      {
+        "file": "Final-Project-GitHub\\_total_result_bundle\\defects_and_solutions.md",
+        "format": ".md",
+        "text_hints": [
+          "pbr",
+          "lev",
+          "reaction"
+        ]
+      },
+      {
+        "file": "Final-Project-GitHub\\_total_result_bundle\\professor_presentation.md",
+        "format": ".md",
+        "text_hints": [
+          "pbr",
+          "leverage",
+          "lev",
+          "surprise",
+          "reaction"
+        ]
+      },
+      {
+        "file": "Final-Project-GitHub\\_total_result_bundle\\raw_data_presentation.md",
+        "format": ".md",
+        "text_hints": [
+          "pbr",
+          "debt",
+          "reaction"
+        ]
+      },
+      {
+        "file": "Final-Project-GitHub\\_total_result_bundle\\TOTAL_SUMMARY_Q1_Q9.md",
+        "format": ".md",
+        "text_hints": [
+          "pbr",
+          "leverage",
+          "lev",
+          "surprise",
+          "reaction"
+        ]
+      },
+      {
+        "file": "Final-Project-2\\q2_sector_return_gap\\outputs\\Q2_ALL_IN_ONE.md",
+        "format": ".md",
+        "text_hints": [
+          "car"
+        ]
+      },
+      {
+        "file": "Final-Project-2\\q2_sector_return_gap\\outputs\\q2_complete_summary.json",
+        "format": ".json",
+        "text_hints": [
+          "car"
+        ]
+      },
+      {
+        "file": "Final-Project-2\\q2_sector_return_gap\\outputs\\Q2_DEFINITION_AND_REPORT.md",
+        "format": ".md",
+        "text_hints": [
+          "car"
+        ]
+      },
+      {
+        "file": "Final-Project-2\\q6_earnings_reaction\\outputs\\q6_167_company_search.json",
+        "format": ".json",
+        "text_hints": [
+          "pbr",
+          "debt",
+          "lev",
+          "estimate_error",
+          "est_error",
+          "reaction",
+          "car"
+        ]
+      },
+      {
+        "file": "Final-Project-2\\q6_earnings_reaction\\outputs\\Q6_ALL_IN_ONE.md",
+        "format": ".md",
+        "text_hints": [
+          "estimate_error",
+          "reaction",
+          "car"
+        ]
+      },
+      {
+        "file": "Final-Project-2\\q6_earnings_reaction\\outputs\\q6_complete_summary.json",
+        "format": ".json",
+        "text_hints": [
+          "estimate_error",
+          "reaction",
+          "car"
+        ]
+      },
+      {
+        "file": "Final-Project-2\\q6_earnings_reaction\\outputs\\Q6_DEFINITION_AND_REPORT.md",
+        "format": ".md",
+        "text_hints": [
+          "estimate_error",
+          "reaction",
+          "car"
+        ]
+      },
+      {
+        "file": "Final-Project-2\\q7_estimate_errors\\outputs\\q7_167_company_search.json",
+        "format": ".json",
+        "text_hints": [
+          "pbr",
+          "debt",
+          "estimate_error",
+          "est_error",
+          "reaction",
+          "car"
+        ]
+      },
+      {
+        "file": "Final-Project-2\\q7_estimate_errors\\outputs\\Q7_ALL_IN_ONE.md",
+        "format": ".md",
+        "text_hints": [
+          "estimate_error",
+          "est_error",
+          "reaction"
+        ]
+      },
+      {
+        "file": "Final-Project-2\\q7_estimate_errors\\outputs\\q7_complete_summary.json",
+        "format": ".json",
+        "text_hints": [
+          "estimate_error",
+          "est_error",
+          "reaction"
+        ]
+      },
+      {
+        "file": "Final-Project-2\\q7_estimate_errors\\outputs\\Q7_DEFINITION_AND_REPORT.md",
+        "format": ".md",
+        "text_hints": [
+          "estimate_error",
+          "est_error",
+          "reaction"
+        ]
+      },
+      {
+        "file": "Final-Project-2\\q8_debt_volatility\\outputs\\Q8_ALL_IN_ONE.md",
+        "format": ".md",
+        "text_hints": [
+          "debt",
+          "leverage",
+          "lev",
+          "estimate_error",
+          "reaction"
+        ]
+      },
+      {
+        "file": "Final-Project-2\\q8_debt_volatility\\outputs\\q8_complete_summary.json",
+        "format": ".json",
+        "text_hints": [
+          "debt",
+          "leverage",
+          "lev",
+          "estimate_error",
+          "reaction"
+        ]
+      },
+      {
+        "file": "Final-Project-2\\q8_debt_volatility\\outputs\\Q8_DEFINITION_AND_REPORT.md",
+        "format": ".md",
+        "text_hints": [
+          "debt",
+          "leverage",
+          "lev",
+          "estimate_error",
+          "reaction"
+        ]
+      },
+      {
+        "file": "Final-Project-2\\q8_debt_volatility\\outputs\\q8_history_and_repo_scan.json",
+        "format": ".json",
+        "text_hints": [
+          "pbr",
+          "debt",
+          "leverage",
+          "lev",
+          "부채",
+          "레버리지",
+          "estimate_error",
+          "est_error",
+          "reaction",
+          "car"
+        ]
+      }
+    ]
+  },
+  "available_metrics_found": {},
+  "fallback_correlations_and_ols": []
+}
