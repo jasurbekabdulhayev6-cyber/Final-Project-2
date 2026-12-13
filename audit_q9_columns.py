@@ -56,7 +56,7 @@ def main() -> None:
         if not os.path.exists(root):
             continue
         for p in glob.glob(os.path.join(root, "**", "*"), recursive=True):
-            if os.path.isfile(p) and p.lower().endswith((".csv", ".json")) and os.path.getsize(p) < 30_000_000:
+            if os.path.isfile(p) and p.lower().endswith(".csv") and os.path.getsize(p) < 35_000_000:
                 targets.add(os.path.normpath(p))
 
     excl = os.path.normcase(os.path.abspath(outdir))
@@ -73,7 +73,7 @@ def main() -> None:
                 fns = [c for c in (reader.fieldnames or []) if c]
                 sample_rows = []
                 for idx, r in enumerate(reader):
-                    if idx >= 200:
+                    if idx >= 250:
                         break
                     sample_rows.append(r)
         except OSError:
@@ -87,7 +87,7 @@ def main() -> None:
             cl = col.lower()
             num_cnt = sum(1 for r in sample_rows if is_num(r.get(col)))
             if num_cnt > 0 and any(h in cl for h in ALL_METRIC_HINTS):
-                numeric_cols.append({"column": col, "numeric_in_first_200": num_cnt})
+                numeric_cols.append({"column": col, "numeric_in_first_250": num_cnt})
 
         if numeric_cols:
             csv_catalog.append({
@@ -102,11 +102,11 @@ def main() -> None:
         json.dump(csv_catalog, f, indent=2, ensure_ascii=False)
 
     print(f"CSV files with candidate numeric metric columns: {len(csv_catalog)}")
-    for item in csv_catalog[:20]:
-        cols_str = ", ".join(f"{x['column']}({x['numeric_in_first_200']})" for x in item["candidate_numeric_columns"])
+    for item in csv_catalog[:25]:
+        cols_str = ", ".join(f"{x['column']}({x['numeric_in_first_250']})" for x in item["candidate_numeric_columns"])
         print(f" - {item['file']} -> {cols_str}")
     print(f"Saved full audit to: {diag_path}")
-    push_to_github("Audit all available CSV numeric metric columns for Q9")
+    push_to_github("Audit CSV numeric metric columns for Q9 step 1")
 
 
 if __name__ == "__main__":

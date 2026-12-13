@@ -15,7 +15,7 @@
     "candidate_numeric_columns": [
       {
         "column": "std",
-        "numeric_in_first_200": 6
+        "numeric_in_first_250": 6
       }
     ]
   },
@@ -31,7 +31,7 @@
     "candidate_numeric_columns": [
       {
         "column": "std",
-        "numeric_in_first_200": 6
+        "numeric_in_first_250": 6
       }
     ]
   },
@@ -47,7 +47,7 @@
     "candidate_numeric_columns": [
       {
         "column": "daily_return",
-        "numeric_in_first_200": 4
+        "numeric_in_first_250": 4
       }
     ]
   },
@@ -68,15 +68,15 @@
     "candidate_numeric_columns": [
       {
         "column": "close",
-        "numeric_in_first_200": 100
+        "numeric_in_first_250": 100
       },
       {
         "column": "daily_return",
-        "numeric_in_first_200": 100
+        "numeric_in_first_250": 100
       },
       {
         "column": "volume",
-        "numeric_in_first_200": 100
+        "numeric_in_first_250": 100
       }
     ]
   }
