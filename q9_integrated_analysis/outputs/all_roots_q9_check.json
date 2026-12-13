@@ -1,0 +1,190 @@
+{
+  "roots": {
+    "C:\\Users\\ABDURASUL_PC\\Final-Project": {
+      "exists": true,
+      "total_files": 61
+    },
+    "C:\\Users\\ABDURASUL_PC\\Final-Project-GitHub": {
+      "exists": true,
+      "total_files": 278
+    },
+    "C:\\Users\\ABDURASUL_PC\\Final-Project-2": {
+      "exists": true,
+      "total_files": 91
+    }
+  },
+  "matched_files": [
+    {
+      "rel": "Final-Project-GitHub\\HOMAKI NATIJALAR\\Question_9_real.png",
+      "size": 82696
+    },
+    {
+      "rel": "Final-Project-GitHub\\JASURBEK\\03_q5_q9_financial\\q5_q9_detailed_report.md",
+      "size": 1716
+    },
+    {
+      "rel": "Final-Project-GitHub\\JASURBEK\\03_q5_q9_financial\\solve_q5_q9_complete.py",
+      "size": 23269
+    },
+    {
+      "rel": "Final-Project-GitHub\\JASURBEK\\03_q5_q9_financial\\summary_q5_q9.md",
+      "size": 1716
+    },
+    {
+      "rel": "Final-Project-GitHub\\JASURBEK\\04_pipeline_and_data\\build_all_q1_q9_presentation.py",
+      "size": 25463
+    },
+    {
+      "rel": "Final-Project-GitHub\\JASURBEK\\04_pipeline_and_data\\finalize_all_q1_q9.py",
+      "size": 40393
+    },
+    {
+      "rel": "Final-Project-GitHub\\JASURBEK\\04_pipeline_and_data\\fix_q5_q9_charts.py",
+      "size": 18362
+    },
+    {
+      "rel": "Final-Project-GitHub\\JASURBEK\\q9_low_pbr_analysis.png",
+      "size": 168128
+    },
+    {
+      "rel": "Final-Project-GitHub\\JASURBEK\\q9a_low_pbr_sectors.png",
+      "size": 88690
+    },
+    {
+      "rel": "Final-Project-GitHub\\JASURBEK\\q9b_low_pbr_outcomes.png",
+      "size": 95845
+    },
+    {
+      "rel": "Final-Project-GitHub\\Q3_ORGANIZED_ARCHIVE\\taqdimot_1_9_jamlanma.md",
+      "size": 28444
+    },
+    {
+      "rel": "Final-Project-GitHub\\TOTAL RESULT\\chart_9_q9.png",
+      "size": 29468
+    },
+    {
+      "rel": "Final-Project-GitHub\\TOTAL RESULT\\q5_9_defect_log.csv",
+      "size": 439
+    },
+    {
+      "rel": "Final-Project-GitHub\\TOTAL RESULT\\q5_9_empirical_results.json",
+      "size": 272
+    },
+    {
+      "rel": "Final-Project-GitHub\\TOTAL RESULT\\q5_9_numeric_summary.csv",
+      "size": 663
+    },
+    {
+      "rel": "Final-Project-GitHub\\TOTAL RESULT\\q5_9_report.txt",
+      "size": 1288
+    },
+    {
+      "rel": "Final-Project-GitHub\\TOTAL RESULT\\q5_9_results.json",
+      "size": 272
+    },
+    {
+      "rel": "Final-Project-GitHub\\TOTAL RESULT\\q5_9_summary.txt",
+      "size": 797
+    },
+    {
+      "rel": "Final-Project-GitHub\\TOTAL RESULT\\savol5_9_defect_log.csv",
+      "size": 385
+    },
+    {
+      "rel": "Final-Project-GitHub\\TOTAL RESULT\\savol5_9_report.txt",
+      "size": 777
+    },
+    {
+      "rel": "Final-Project-GitHub\\TOTAL RESULT\\savol5_9_results.json",
+      "size": 407
+    },
+    {
+      "rel": "Final-Project-GitHub\\TOTAL RESULT\\taqdimot_1_9_jamlanma.md",
+      "size": 28444
+    },
+    {
+      "rel": "Final-Project-GitHub\\_total_result_bundle\\Question_9_real.png",
+      "size": 82696
+    },
+    {
+      "rel": "Final-Project-GitHub\\_total_result_bundle\\TOTAL_SUMMARY_Q1_Q9.md",
+      "size": 3248
+    },
+    {
+      "rel": "Final-Project-GitHub\\questions\\Question_9_real.png",
+      "size": 82696
+    },
+    {
+      "rel": "Final-Project-2\\audit_q9_columns.py",
+      "size": 3977
+    },
+    {
+      "rel": "Final-Project-2\\check_all_roots_q9.py",
+      "size": 1712
+    },
+    {
+      "rel": "Final-Project-2\\complete_q9_final.py",
+      "size": 13825
+    },
+    {
+      "rel": "Final-Project-2\\find_fp_q9.py",
+      "size": 5363
+    },
+    {
+      "rel": "Final-Project-2\\q9_integrated_analysis\\outputs\\Q9_ALL_IN_ONE.md",
+      "size": 4283
+    },
+    {
+      "rel": "Final-Project-2\\q9_integrated_analysis\\outputs\\Q9_DEFINITION_AND_REPORT.md",
+      "size": 1791
+    },
+    {
+      "rel": "Final-Project-2\\q9_integrated_analysis\\outputs\\final_project_q9_discovery.json",
+      "size": 146
+    },
+    {
+      "rel": "Final-Project-2\\q9_integrated_analysis\\outputs\\q9_available_columns_audit.json",
+      "size": 1674
+    },
+    {
+      "rel": "Final-Project-2\\q9_integrated_analysis\\outputs\\q9_complete_summary.json",
+      "size": 8312
+    },
+    {
+      "rel": "Final-Project-2\\q9_integrated_analysis\\outputs\\q9_history_and_repo_scan.json",
+      "size": 433259
+    },
+    {
+      "rel": "Final-Project-2\\q9_integrated_analysis\\outputs\\q9_numeric_firm_table.csv",
+      "size": 85
+    },
+    {
+      "rel": "Final-Project-2\\q9_integrated_analysis\\outputs\\q9_semiconductors_167.csv",
+      "size": 19360
+    },
+    {
+      "rel": "Final-Project-2\\q9_integrated_analysis\\outputs\\q9_summary_chart.svg",
+      "size": 5424
+    },
+    {
+      "rel": "Final-Project-2\\q9_integrated_analysis\\scan_q9_history_and_repo.py",
+      "size": 8000
+    },
+    {
+      "rel": "Final-Project-2\\read_q9_conclusion.py",
+      "size": 3036
+    },
+    {
+      "rel": "Final-Project-2\\read_q9_numeric.py",
+      "size": 1950
+    },
+    {
+      "rel": "Final-Project-2\\recalc_q9_numeric.py",
+      "size": 24802
+    },
+    {
+      "rel": "Final-Project-2\\scan_q9_multiformat.py",
+      "size": 17029
+    }
+  ]
+}
