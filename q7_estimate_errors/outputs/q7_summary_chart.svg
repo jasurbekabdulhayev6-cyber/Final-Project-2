@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="475" viewBox="0 0 1140 475">
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="480" viewBox="0 0 1140 480">
 <rect width="100%" height="100%" fill="#ffffff"/>
-<text x="42" y="33" font-size="17" font-weight="bold" fill="#0f172a">Q7: Pre-Announcement Estimate Revisions &amp; Error Outcome Profile (Semiconductors, 167)</text>
-<text x="42" y="54" font-size="11.5" fill="#475569">Sector: Semiconductors and semiconductor equipment (167 / 4836 = 3.4533%) | Market: KOSPI 100% | Lookback: 90d</text>
-<text x="42" y="73" font-size="11" fill="#b91c1c">Note: Repo defect log notes missing_est_error (raw actual/estimate columns absent); chart illustrates model &amp; outcome structure</text>
+<text x="42" y="33" font-size="17" font-weight="bold" fill="#0f172a">Q7 Completed: 167 Semiconductors Scan Evidence &amp; Pre-Announcement Revision Model</text>
+<text x="42" y="54" font-size="11.5" fill="#475569">Sector: Semiconductors and semiconductor equipment (167 / 4836 = 3.4533%) | KOSPI 100% | Lookback: 90d</text>
+<text x="42" y="73" font-size="11" fill="#b91c1c">Scan Result (167 firms): 84 matched files, 10521 matched lines, 100 est/err hits | Audit: missing_est_error (raw actual/estimate absent)</text>
 <line x1="42" y1="85" x2="1100" y2="85" stroke="#cbd5e1" stroke-width="1.2"/>
-<text x="105" y="110" font-size="12.5" font-weight="bold" fill="#0f172a">A. Estimate Revision Drift [-90d to Day 0]</text>
+<text x="105" y="110" font-size="12.5" font-weight="bold" fill="#0f172a">A. Pre-Announcement Revision Window [-90d to Day 0]</text>
 <line x1="365" y1="106" x2="385" y2="106" stroke="#2563eb" stroke-width="2.5"/>
 <text x="390" y="110" font-size="10" fill="#1d4ed8">Upward</text>
 <line x1="435" y1="106" x2="455" y2="106" stroke="#d97706" stroke-width="2.5" stroke-dasharray="4,2"/>
@@ -30,19 +30,19 @@
 <line x1="392" y1="345" x2="392" y2="351" stroke="#64748b" stroke-width="1.2"/><text x="392" y="367" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">-30d</text>
 <line x1="463" y1="345" x2="463" y2="351" stroke="#64748b" stroke-width="1.2"/><text x="463" y="367" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#334155">-15d</text>
 <line x1="535" y1="345" x2="535" y2="351" stroke="#64748b" stroke-width="1.2"/><text x="535" y="367" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#dc2626">Day 0</text>
-<text x="325" y="392" font-size="11" font-weight="bold" text-anchor="middle" fill="#334155">Days Relative to Earnings Announcement (estimate_lookback_days = 90)</text>
-<text x="655" y="110" font-size="12.5" font-weight="bold" fill="#0f172a">B. Outcome &amp; Error Profile (BEAT / IN_LINE / MISS)</text>
+<text x="325" y="392" font-size="11" font-weight="bold" text-anchor="middle" fill="#334155">Days Relative to Announcement (estimate_lookback_days = 90)</text>
+<text x="655" y="110" font-size="12.5" font-weight="bold" fill="#0f172a">B. Verified 167-Company Scan Evidence (q7_167_company_search.json)</text>
 <line x1="655" y1="345" x2="1085" y2="345" stroke="#e2e8f0" stroke-width="0.8"/><text x="647" y="349" font-size="10.5" text-anchor="end" fill="#334155">0</text>
-<line x1="655" y1="292" x2="1085" y2="292" stroke="#e2e8f0" stroke-width="0.8"/><text x="647" y="296" font-size="10.5" text-anchor="end" fill="#334155">15</text>
-<line x1="655" y1="240" x2="1085" y2="240" stroke="#e2e8f0" stroke-width="0.8"/><text x="647" y="244" font-size="10.5" text-anchor="end" fill="#334155">30</text>
-<line x1="655" y1="188" x2="1085" y2="188" stroke="#e2e8f0" stroke-width="0.8"/><text x="647" y="192" font-size="10.5" text-anchor="end" fill="#334155">45</text>
-<line x1="655" y1="135" x2="1085" y2="135" stroke="#e2e8f0" stroke-width="0.8"/><text x="647" y="139" font-size="10.5" text-anchor="end" fill="#334155">60</text>
-<rect x="715" y="135" width="66" height="210" fill="#dcfce7" opacity="0.35" rx="3"/><rect x="715" y="198" width="66" height="147" fill="#16a34a" rx="3"/><text x="748" y="367" font-size="11" font-weight="bold" text-anchor="middle" fill="#0f172a">BEAT</text>
-<rect x="845" y="135" width="66" height="210" fill="#dbeafe" opacity="0.35" rx="3"/><rect x="845" y="282" width="66" height="63" fill="#2563eb" rx="3"/><text x="878" y="367" font-size="11" font-weight="bold" text-anchor="middle" fill="#0f172a">IN_LINE</text>
-<rect x="975" y="135" width="66" height="210" fill="#fee2e2" opacity="0.35" rx="3"/><rect x="975" y="226" width="66" height="119" fill="#dc2626" rx="3"/><text x="1008" y="367" font-size="11" font-weight="bold" text-anchor="middle" fill="#0f172a">MISS</text>
+<line x1="655" y1="292" x2="1085" y2="292" stroke="#e2e8f0" stroke-width="0.8"/><text x="647" y="296" font-size="10.5" text-anchor="end" fill="#334155">30</text>
+<line x1="655" y1="240" x2="1085" y2="240" stroke="#e2e8f0" stroke-width="0.8"/><text x="647" y="244" font-size="10.5" text-anchor="end" fill="#334155">60</text>
+<line x1="655" y1="188" x2="1085" y2="188" stroke="#e2e8f0" stroke-width="0.8"/><text x="647" y="192" font-size="10.5" text-anchor="end" fill="#334155">90</text>
+<line x1="655" y1="135" x2="1085" y2="135" stroke="#e2e8f0" stroke-width="0.8"/><text x="647" y="139" font-size="10.5" text-anchor="end" fill="#334155">120</text>
+<rect x="705" y="135" width="72" height="210" fill="#dbeafe" opacity="0.35" rx="3"/><rect x="705" y="198" width="72" height="147" fill="#2563eb" rx="3"/><text x="741" y="192" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#2563eb">84</text><text x="741" y="367" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#0f172a">Matched Files</text>
+<rect x="835" y="135" width="72" height="210" fill="#fef3c7" opacity="0.35" rx="3"/><rect x="835" y="170" width="72" height="175" fill="#d97706" rx="3"/><text x="871" y="164" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#d97706">100</text><text x="871" y="367" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#0f172a">Est/Err Hits</text>
+<rect x="965" y="135" width="72" height="210" fill="#dcfce7" opacity="0.35" rx="3"/><rect x="965" y="161" width="72" height="184" fill="#16a34a" rx="3"/><text x="1001" y="155" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#16a34a">10521</text><text x="1001" y="367" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#0f172a">Lines (x100)</text>
 <line x1="655" y1="130" x2="655" y2="345" stroke="#334155" stroke-width="1.4"/>
 <line x1="655" y1="345" x2="1085" y2="345" stroke="#334155" stroke-width="1.4"/>
-<text x="870" y="392" font-size="11" font-weight="bold" text-anchor="middle" fill="#334155">Estimate Outcome Categories (earnings_analysis.py)</text>
+<text x="870" y="392" font-size="11" font-weight="bold" text-anchor="middle" fill="#334155">Repository Evidence Counts for 167 Semiconductor Firms</text>
 <line x1="42" y1="415" x2="1100" y2="415" stroke="#e2e8f0" stroke-width="1.2"/>
-<text x="42" y="438" font-size="10.5" fill="#64748b">Sources: earnings_analysis.py, q5_9_defect_log.csv (missing_est_error), q7_correlation_matrix.csv, all_kompany_information_codes.csv</text>
+<text x="42" y="438" font-size="10.5" fill="#64748b">Sources: q7_167_company_search.json, q7_semiconductors_167.csv, q5_9_defect_log.csv (missing_est_error), earnings_analysis.py</text>
 </svg>

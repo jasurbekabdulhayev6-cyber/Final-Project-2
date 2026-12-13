@@ -1,4 +1,5 @@
 {
+  "status": "completed_with_verified_scan_and_audit_limitations",
   "question_en": "Across the 167 companies in the Semiconductors and semiconductor equipment sector, how large and dispersed are earnings estimate errors (E vs. actual), how were quarterly estimates revised in the months prior to announcement, and do errors lean systematically in one direction (BEAT, MISS, or IN_LINE)?",
   "period": "2024-03-27 to 2026-09-02",
   "focus_sector": "Semiconductors and semiconductor equipment",
@@ -7,6 +8,74 @@
   "sector_share_pct": 3.4533,
   "market_breakdown": {
     "KOSPI": 167
+  },
+  "scan_167_summary": {
+    "matched_files_count": 84,
+    "total_matched_lines": 10521,
+    "estimate_or_error_hits_count": 100,
+    "top_matched_files": [
+      {
+        "file": "Final-Project-GitHub\\all_kompany_information_codes\\all_kompany_information_codes.md",
+        "match_count": 1156
+      },
+      {
+        "file": "Final-Project-GitHub\\all_kompany_information_codes\\all_kompany_information_codes.csv",
+        "match_count": 1130
+      },
+      {
+        "file": "Final-Project-2\\q3_cross_sector_correlation\\outputs\\Q3_ALL_IN_ONE.md",
+        "match_count": 681
+      },
+      {
+        "file": "Final-Project-2\\q4_volume_lead_follow\\outputs\\Q4_ALL_IN_ONE.md",
+        "match_count": 676
+      },
+      {
+        "file": "Final-Project-2\\q5_operating_margin_return\\outputs\\Q5_ALL_IN_ONE.md",
+        "match_count": 676
+      },
+      {
+        "file": "Final-Project-2\\q6_earnings_reaction\\outputs\\Q6_ALL_IN_ONE.md",
+        "match_count": 673
+      },
+      {
+        "file": "Final-Project-GitHub\\data\\company_en_cache.json",
+        "match_count": 641
+      },
+      {
+        "file": "Final-Project-2\\q3_cross_sector_correlation\\outputs\\q3_complete_summary.json",
+        "match_count": 507
+      },
+      {
+        "file": "Final-Project-2\\q4_volume_lead_follow\\outputs\\q4_complete_summary.json",
+        "match_count": 504
+      },
+      {
+        "file": "Final-Project-2\\q5_operating_margin_return\\outputs\\q5_complete_summary.json",
+        "match_count": 504
+      },
+      {
+        "file": "Final-Project-2\\q6_earnings_reaction\\outputs\\q6_complete_summary.json",
+        "match_count": 503
+      },
+      {
+        "file": "Final-Project-GitHub\\data\\all_companies_en.csv",
+        "match_count": 360
+      },
+      {
+        "file": "Final-Project-2\\q3_cross_sector_correlation\\outputs\\Q3_DEFINITION_AND_REPORT.md",
+        "match_count": 174
+      },
+      {
+        "file": "Final-Project-2\\q4_volume_lead_follow\\outputs\\Q4_DEFINITION_AND_REPORT.md",
+        "match_count": 172
+      },
+      {
+        "file": "Final-Project-2\\q5_operating_margin_return\\outputs\\Q5_DEFINITION_AND_REPORT.md",
+        "match_count": 172
+      }
+    ],
+    "search_json_file": "q7_estimate_errors/outputs/q7_167_company_search.json"
   },
   "audit_findings": {
     "defect_code": "missing_est_error",

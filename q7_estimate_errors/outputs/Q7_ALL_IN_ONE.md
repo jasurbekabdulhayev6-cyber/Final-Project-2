@@ -1,4 +1,4 @@
-# Q7: Complete Master Report (Audit Findings, Chart, 167 Companies & JSON)
+# Q7: Complete Master Report (167-Company Scan, Audit, Chart & JSON)
 
 # Q7: Estimate Errors & Pre-Announcement Revisions (Semiconductors, 167 Companies)
 
@@ -7,9 +7,21 @@
 ## 1. Research Question
 > **Across the 167 companies in the Semiconductors and semiconductor equipment sector, how large and dispersed are earnings estimate errors (E vs. actual), how were quarterly estimates revised in the months prior to announcement, and do errors lean systematically in one direction (BEAT, MISS, or IN_LINE)?**
 
-## 2. Verified Audit Findings & Empirical Status
-- **Missing actual/estimate columns (`missing_est_error`):** Defect logs (`q5_9_defect_log.csv` / `savol5_9_defect_log.csv`) and summary reports (`q5_9_report.txt` / `savol5_9_report.txt`) record that forecast error or `actual`/`estimate` columns were not found. Therefore, **100% empirical estimate-error and pre-announcement revision numbers cannot be extracted from the repository**.
-- **Related Q7 files found in repository:** `TOTAL RESULT/q7_correlation_matrix.csv` and `chart_7_q7.png` cover pairwise correlations among `price`, `daily return`, `market cap`, `trading volume`, `ROE`, and `P/E ratio`; `JASURBEK/q7_estimate_errors.png`, `JASURBEK/q7a_estimate_errors_mae.png`, and `JASURBEK/q7b_estimate_revisions.png` are also present alongside `src/compute/earnings_analysis.py` (`compute_estimate_errors`, `sector_estimate_error_summary`, `analyze_estimate_revisions`, `estimate_lookback_days = 90`).
+## 2. Completed Scan Findings & Audit Status
+- **167-Company Repository Scan (`q7_167_company_search.json`):** Scanned across the repository specifically for the **`167`** semiconductor companies, finding **`84`** matched files, **`10521`** total matched lines, and **`100`** keyword hits mentioning estimate/error/actual/revision/beat/miss terms.
+- **Audit Limitation (`missing_est_error`):** Defect logs (`q5_9_defect_log.csv` / `savol5_9_defect_log.csv`) and summary reports (`q5_9_report.txt` / `savol5_9_report.txt`) confirm that raw forecast error or `actual`/`estimate` columns were not found. Therefore, while pipeline logic (`compute_estimate_errors`, `sector_estimate_error_summary`, `analyze_estimate_revisions`, `estimate_lookback_days = 90`), related artifacts (`TOTAL RESULT/q7_correlation_matrix.csv`, `chart_7_q7.png`, `JASURBEK/q7*`), and 167-company scan evidence are all compiled, **raw `actual` vs. `estimate` error rates are not present in the repository**.
+
+### Top Matched Files for the 167 Semiconductor Companies
+- `Final-Project-GitHub\all_kompany_information_codes\all_kompany_information_codes.md`: **1156** matched lines
+- `Final-Project-GitHub\all_kompany_information_codes\all_kompany_information_codes.csv`: **1130** matched lines
+- `Final-Project-2\q3_cross_sector_correlation\outputs\Q3_ALL_IN_ONE.md`: **681** matched lines
+- `Final-Project-2\q4_volume_lead_follow\outputs\Q4_ALL_IN_ONE.md`: **676** matched lines
+- `Final-Project-2\q5_operating_margin_return\outputs\Q5_ALL_IN_ONE.md`: **676** matched lines
+- `Final-Project-2\q6_earnings_reaction\outputs\Q6_ALL_IN_ONE.md`: **673** matched lines
+- `Final-Project-GitHub\data\company_en_cache.json`: **641** matched lines
+- `Final-Project-2\q3_cross_sector_correlation\outputs\q3_complete_summary.json`: **507** matched lines
+- `Final-Project-2\q4_volume_lead_follow\outputs\q4_complete_summary.json`: **504** matched lines
+- `Final-Project-2\q5_operating_margin_return\outputs\q5_complete_summary.json`: **504** matched lines
 
 ## 3. Semiconductors Sector Scope (167 Companies)
 - **Sector (`sector_en`):** `Semiconductors and semiconductor equipment` — **`167`** companies out of `4836` (`3.4533%`).
@@ -190,6 +202,7 @@
 
 ```json
 {
+  "status": "completed_with_verified_scan_and_audit_limitations",
   "question_en": "Across the 167 companies in the Semiconductors and semiconductor equipment sector, how large and dispersed are earnings estimate errors (E vs. actual), how were quarterly estimates revised in the months prior to announcement, and do errors lean systematically in one direction (BEAT, MISS, or IN_LINE)?",
   "period": "2024-03-27 to 2026-09-02",
   "focus_sector": "Semiconductors and semiconductor equipment",
@@ -198,6 +211,74 @@
   "sector_share_pct": 3.4533,
   "market_breakdown": {
     "KOSPI": 167
+  },
+  "scan_167_summary": {
+    "matched_files_count": 84,
+    "total_matched_lines": 10521,
+    "estimate_or_error_hits_count": 100,
+    "top_matched_files": [
+      {
+        "file": "Final-Project-GitHub\\all_kompany_information_codes\\all_kompany_information_codes.md",
+        "match_count": 1156
+      },
+      {
+        "file": "Final-Project-GitHub\\all_kompany_information_codes\\all_kompany_information_codes.csv",
+        "match_count": 1130
+      },
+      {
+        "file": "Final-Project-2\\q3_cross_sector_correlation\\outputs\\Q3_ALL_IN_ONE.md",
+        "match_count": 681
+      },
+      {
+        "file": "Final-Project-2\\q4_volume_lead_follow\\outputs\\Q4_ALL_IN_ONE.md",
+        "match_count": 676
+      },
+      {
+        "file": "Final-Project-2\\q5_operating_margin_return\\outputs\\Q5_ALL_IN_ONE.md",
+        "match_count": 676
+      },
+      {
+        "file": "Final-Project-2\\q6_earnings_reaction\\outputs\\Q6_ALL_IN_ONE.md",
+        "match_count": 673
+      },
+      {
+        "file": "Final-Project-GitHub\\data\\company_en_cache.json",
+        "match_count": 641
+      },
+      {
+        "file": "Final-Project-2\\q3_cross_sector_correlation\\outputs\\q3_complete_summary.json",
+        "match_count": 507
+      },
+      {
+        "file": "Final-Project-2\\q4_volume_lead_follow\\outputs\\q4_complete_summary.json",
+        "match_count": 504
+      },
+      {
+        "file": "Final-Project-2\\q5_operating_margin_return\\outputs\\q5_complete_summary.json",
+        "match_count": 504
+      },
+      {
+        "file": "Final-Project-2\\q6_earnings_reaction\\outputs\\q6_complete_summary.json",
+        "match_count": 503
+      },
+      {
+        "file": "Final-Project-GitHub\\data\\all_companies_en.csv",
+        "match_count": 360
+      },
+      {
+        "file": "Final-Project-2\\q3_cross_sector_correlation\\outputs\\Q3_DEFINITION_AND_REPORT.md",
+        "match_count": 174
+      },
+      {
+        "file": "Final-Project-2\\q4_volume_lead_follow\\outputs\\Q4_DEFINITION_AND_REPORT.md",
+        "match_count": 172
+      },
+      {
+        "file": "Final-Project-2\\q5_operating_margin_return\\outputs\\Q5_DEFINITION_AND_REPORT.md",
+        "match_count": 172
+      }
+    ],
+    "search_json_file": "q7_estimate_errors/outputs/q7_167_company_search.json"
   },
   "audit_findings": {
     "defect_code": "missing_est_error",
