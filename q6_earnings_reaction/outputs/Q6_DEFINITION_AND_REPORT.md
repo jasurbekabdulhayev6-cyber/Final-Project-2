@@ -1,14 +1,35 @@
-# Q6: Earnings Announcement Reaction [-10d to +10d] (Semiconductors, 167 Companies)
+# Q6: Earnings Reaction & Event Windows (Semiconductors, 167 Companies)
 
 ![Q6 Summary Chart](q6_summary_chart.svg)
 
 ## 1. Research Question
-> **For the 167 companies in the Semiconductors and semiconductor equipment sector, how does stock price reaction (cumulative and abnormal return) behave across the [-10, +10] day window around an earnings table update (Day 0), and how are BEAT, MISS, and IN_LINE events evaluated?**
+> **Across the 167 companies in the Semiconductors and semiconductor equipment sector, how do stock returns and trading reactions behave around earnings announcements (pre- vs. post-announcement windows, positive vs. negative earnings reactions, and volatility shifts)?**
 
-## 2. Pipeline Implementation & Current Empirical Status
-- **Event detection (`src/parse/earnings_parser.py`):** Identifies earnings announcement/update dates when the daily parsed earnings table hash changes (`compute_table_hash`).
-- **Reaction & beat/miss logic (`src/compute/earnings_analysis.py`):** Configures `reaction_window = 10` days and `beat_threshold = 0.0`, computing cumulative return (`cum_ret`), abnormal return (`abn` against `market_return`), estimate error percentage (`error_pct`), and `BEAT` / `MISS` / `IN_LINE` groupings (`compute_earnings_reaction`, `earnings_reaction_by_beat_miss`).
-- **Empirical data note:** The calculation functions are present in `Final-Project`, while no precomputed empirical output CSV table was found in the inspected repository files; curve trajectories in the chart illustrate the analytical event window rather than saved numerical output.
+## 2. Completed 167-Company Scan Findings & Data Completeness Check
+- **167-Company Repository Scan (`q6_167_company_search.json`):** Scanned specifically across the **`167`** semiconductor companies, identifying **`237`** matched files, **`15474`** total matched lines, **`120`** Q6-related keyword hits, and **`8`** related Q6 files across the repositories.
+- **Data Gap & Completeness Status:** Explicit cumulative abnormal return (`CAR`) or precomputed event-window return columns in sampled keyword hits (`explicit_car_or_event_window_keyword_in_sample_hits = False`) require inspection of the raw matched lines and related Q6 files stored in `q6_167_company_search.json` before treating any window numbers as empirical aggregates.
+
+### Top Matched Files for the 167 Semiconductor Companies
+- `Final-Project-GitHub\all_kompany_information_codes\all_kompany_information_codes.md`: **1156** matched lines
+- `Final-Project-GitHub\all_kompany_information_codes\all_kompany_information_codes.csv`: **1130** matched lines
+- `Final-Project-2\q7_estimate_errors\outputs\q7_167_company_search.json`: **731** matched lines
+- `Final-Project-2\q7_estimate_errors\outputs\Q7_ALL_IN_ONE.md`: **689** matched lines
+- `Final-Project-2\q3_cross_sector_correlation\outputs\Q3_ALL_IN_ONE.md`: **681** matched lines
+- `Final-Project-2\q4_volume_lead_follow\outputs\Q4_ALL_IN_ONE.md`: **676** matched lines
+- `Final-Project-2\q5_operating_margin_return\outputs\Q5_ALL_IN_ONE.md`: **676** matched lines
+- `Final-Project-GitHub\data\company_en_cache.json`: **641** matched lines
+- `Final-Project-2\q7_estimate_errors\outputs\q7_complete_summary.json`: **514** matched lines
+- `Final-Project-2\q3_cross_sector_correlation\outputs\q3_complete_summary.json`: **507** matched lines
+
+### Related Q6 Files Identified in Repositories
+- `Final-Project-GitHub\JASURBEK\q6_earnings_reaction.png` (106470 bytes)
+- `Final-Project-GitHub\TOTAL RESULT\chart_6_q6.png` (42683 bytes)
+- `Final-Project-GitHub\TOTAL RESULT\q6_sector_dispersion.csv` (354 bytes)
+- `Final-Project-2\check_final_project_q6.py` (1118 bytes)
+- `Final-Project-2\check_q6_real_numbers.py` (1105 bytes)
+- `Final-Project-2\q6_earnings_reaction\build_q6_final.py` (10176 bytes)
+- `Final-Project-2\q6_earnings_reaction\finalize_q6_complete.py` (11605 bytes)
+- `Final-Project-2\scan_q6_167_only.py` (6793 bytes)
 
 ## 3. Semiconductors Sector Scope (167 Companies)
 - **Sector (`sector_en`):** `Semiconductors and semiconductor equipment` — **`167`** companies out of `4836` (`3.4533%`).
