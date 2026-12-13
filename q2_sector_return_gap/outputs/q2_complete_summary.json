@@ -75,7 +75,7 @@
     ]
   },
   "compare": {
-    "semiconductors_vs_market_context": "Semiconductors and semiconductor equipment 167 ta kompaniya bilan bozorning yirik texnologik segmentini tashkil qiladi (Q1 da Top-30 birlashmasida n=4, o'rtacha siljish 11.5, median 0.0). Sektorlararo tafovutda esa eng yuqori va eng past daromadli chekka sektorlar umumiy yoyilmaning asosiy qismini belgilaydi.",
+    "semiconductors_vs_market_context": "Semiconductors and semiconductor equipment 167 ta kompaniya bilan bozorning yirik texnologik segmentini tashkil qiladi. Sektorlararo tafovutda esa eng yuqori va eng past daromadli sektorlar umumiy yoyilmaning asosiy qismini belgilaydi.",
     "baseline_note": "Sektorlar o'rtasidagi farqni teng vaznli (equal-weighted) umumiy o'rtacha daromad bilan solishtirganda chekka sektorlar va ichki tebranish (std) asosiy farqni yaratadi."
   },
   "interpret": {

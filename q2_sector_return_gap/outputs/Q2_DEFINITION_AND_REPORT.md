@@ -14,7 +14,7 @@
 - **Charts:** `q2_sector_return_gap.svg`, `q2_dispersion_overview.svg`
 
 ## 3. Compare
-- Compares cross-sector return spread (`max - min`) against within-sector volatility (`std`) and places **Semiconductors and semiconductor equipment** (167 companies; Q1 Top-30 union n=4, mean abs move 11.5) within the broader market structure.
+- Compares cross-sector return spread (`max - min`) against within-sector volatility (`std`) and places **Semiconductors and semiconductor equipment** (167 companies) within the broader market structure.
 
 ## 4. Interpret (One-Page Client Summary)
 - **One-line takeaway:** Sektorlar o'rtasida aniq daromad tafovuti (max - min) va farqli ichki tebranish mavjud; Semiconductors sektori 167 ta kompaniya bilan bozor dinamikasida muhim o'rin tutadi, biroq vaqt o'qi bo'yicha kengayish/torayishni yakuniy isbotlash uchun serverdagi kunlik panel zarur.
