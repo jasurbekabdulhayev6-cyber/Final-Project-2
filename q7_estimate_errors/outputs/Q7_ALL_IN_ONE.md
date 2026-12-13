@@ -1,4 +1,4 @@
-# Q7: Complete Master Report (Chart, Framework, 167 Companies & JSON)
+# Q7: Complete Master Report (Audit Findings, Chart, 167 Companies & JSON)
 
 # Q7: Estimate Errors & Pre-Announcement Revisions (Semiconductors, 167 Companies)
 
@@ -7,10 +7,9 @@
 ## 1. Research Question
 > **Across the 167 companies in the Semiconductors and semiconductor equipment sector, how large and dispersed are earnings estimate errors (E vs. actual), how were quarterly estimates revised in the months prior to announcement, and do errors lean systematically in one direction (BEAT, MISS, or IN_LINE)?**
 
-## 2. Analytical Framework & Current Empirical Status
-- **Pre-announcement revisions (`analyze_estimate_revisions`, `estimate_lookback_days = 90`):** Tracks how consensus estimates (`E`) shift in the window leading up to announcement dates.
-- **Error size, dispersion & directional bias (`compute_estimate_errors`, `sector_estimate_error_summary`):** Evaluates actual vs. estimate (`E`) differences (`error`, `error_pct`) across `BEAT`, `IN_LINE`, and `MISS` outcomes (`beat_rate`, `miss_rate`, `inline_rate`) to inspect whether errors lean systematically in one direction.
-- **Empirical data note:** Functions are implemented in `Final-Project/src/compute/earnings_analysis.py`, while no precomputed empirical error/revision CSV table was present in the inspected repository files.
+## 2. Verified Audit Findings & Empirical Status
+- **Missing actual/estimate columns (`missing_est_error`):** Defect logs (`q5_9_defect_log.csv` / `savol5_9_defect_log.csv`) and summary reports (`q5_9_report.txt` / `savol5_9_report.txt`) record that forecast error or `actual`/`estimate` columns were not found. Therefore, **100% empirical estimate-error and pre-announcement revision numbers cannot be extracted from the repository**.
+- **Related Q7 files found in repository:** `TOTAL RESULT/q7_correlation_matrix.csv` and `chart_7_q7.png` cover pairwise correlations among `price`, `daily return`, `market cap`, `trading volume`, `ROE`, and `P/E ratio`; `JASURBEK/q7_estimate_errors.png`, `JASURBEK/q7a_estimate_errors_mae.png`, and `JASURBEK/q7b_estimate_revisions.png` are also present alongside `src/compute/earnings_analysis.py` (`compute_estimate_errors`, `sector_estimate_error_summary`, `analyze_estimate_revisions`, `estimate_lookback_days = 90`).
 
 ## 3. Semiconductors Sector Scope (167 Companies)
 - **Sector (`sector_en`):** `Semiconductors and semiconductor equipment` — **`167`** companies out of `4836` (`3.4533%`).
@@ -200,26 +199,24 @@
   "market_breakdown": {
     "KOSPI": 167
   },
-  "estimate_error_framework": {
-    "lookback_days": 90,
-    "functions": [
+  "audit_findings": {
+    "defect_code": "missing_est_error",
+    "defect_message": "Forecast error or actual/estimate columns not found",
+    "empirical_100pct_available": false,
+    "related_files_in_repo": [
+      "TOTAL RESULT/q7_correlation_matrix.csv",
+      "TOTAL RESULT/chart_7_q7.png",
+      "JASURBEK/q7_estimate_errors.png",
+      "JASURBEK/q7a_estimate_errors_mae.png",
+      "JASURBEK/q7b_estimate_revisions.png",
+      "JASURBEK/03_q5_q9_financial/summary_q5_q9.md"
+    ],
+    "implemented_functions": [
       "compute_estimate_errors",
       "sector_estimate_error_summary",
       "analyze_estimate_revisions"
     ],
-    "metrics": [
-      "error",
-      "error_pct",
-      "beat_rate",
-      "miss_rate",
-      "inline_rate"
-    ],
-    "outcome_categories": [
-      "BEAT",
-      "IN_LINE",
-      "MISS"
-    ],
-    "empirical_output_status": "Analysis functions implemented in src/compute/earnings_analysis.py; no precomputed empirical error/revision CSV table found in repository files."
+    "estimate_lookback_days": 90
   },
   "all_167_semiconductor_companies": [
     {

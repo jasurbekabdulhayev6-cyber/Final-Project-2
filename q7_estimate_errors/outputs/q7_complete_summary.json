@@ -8,26 +8,24 @@
   "market_breakdown": {
     "KOSPI": 167
   },
-  "estimate_error_framework": {
-    "lookback_days": 90,
-    "functions": [
+  "audit_findings": {
+    "defect_code": "missing_est_error",
+    "defect_message": "Forecast error or actual/estimate columns not found",
+    "empirical_100pct_available": false,
+    "related_files_in_repo": [
+      "TOTAL RESULT/q7_correlation_matrix.csv",
+      "TOTAL RESULT/chart_7_q7.png",
+      "JASURBEK/q7_estimate_errors.png",
+      "JASURBEK/q7a_estimate_errors_mae.png",
+      "JASURBEK/q7b_estimate_revisions.png",
+      "JASURBEK/03_q5_q9_financial/summary_q5_q9.md"
+    ],
+    "implemented_functions": [
       "compute_estimate_errors",
       "sector_estimate_error_summary",
       "analyze_estimate_revisions"
     ],
-    "metrics": [
-      "error",
-      "error_pct",
-      "beat_rate",
-      "miss_rate",
-      "inline_rate"
-    ],
-    "outcome_categories": [
-      "BEAT",
-      "IN_LINE",
-      "MISS"
-    ],
-    "empirical_output_status": "Analysis functions implemented in src/compute/earnings_analysis.py; no precomputed empirical error/revision CSV table found in repository files."
+    "estimate_lookback_days": 90
   },
   "all_167_semiconductor_companies": [
     {
