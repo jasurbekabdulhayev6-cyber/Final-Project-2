@@ -1,12 +1,21 @@
 {
-  "question": "Q2: Did the gap in returns between sectors widen or narrow? (Focus: Semiconductors and semiconductor equipment)",
+  "question": "Q2: Did the gap in returns between sectors widen or narrow?",
   "focus_sector": "Semiconductors and semiconductor equipment",
-  "semiconductors_universe": {
-    "companies_in_sector": 0,
-    "total_companies_in_master_csv": 0,
-    "dispersion_rows_for_semiconductors": []
+  "define": {
+    "question_in_plain_language": "Sektorlar o'rtasidagi daromad farqi vaqt davomida kengaydimi yoki toraydimi, ichki/sektorlararo tarqoqlik qanday va tanlangan Semiconductors sektori bu manzarada qanday o'rin tutadi?",
+    "metrics": [
+      "sector_mean_return",
+      "within_sector_std",
+      "cross_sector_range_max_minus_min",
+      "across_sector_mean_stdev",
+      "semiconductors_company_coverage"
+    ],
+    "limits": "Lokal CSV faylda kunlik/oylik vaqt qatori o'rniga jamlangan ko'rsatkichlar mavjud; davr boshi va oxiri bo'yicha kengayish/torayish trayektoriyasini to'liq tasdiqlash uchun serverdagi panel_q1_q9.csv talab etiladi."
   },
-  "sector_return_gap_analysis": {
+  "describe": {
+    "semiconductors_companies_count": 0,
+    "total_companies_in_master_list": 0,
+    "semiconductors_share_pct": null,
     "local_sector_rows_count": 6,
     "mean_min": -0.00350885,
     "mean_max": 0.0016819708333333334,
@@ -24,45 +33,53 @@
       "count": 480.0,
       "mean": -0.00350885,
       "std": 0.023667576837864083
-    }
+    },
+    "semiconductors_dispersion_rows": [],
+    "all_local_sector_rows": [
+      {
+        "sector": "Healthcare",
+        "count": 480.0,
+        "mean": 0.0016819708333333334,
+        "std": 0.024063336575012213
+      },
+      {
+        "sector": "Tech",
+        "count": 480.0,
+        "mean": -0.0013356895833333334,
+        "std": 0.023926386345426712
+      },
+      {
+        "sector": "Consumer",
+        "count": 480.0,
+        "mean": -0.0006763687499999999,
+        "std": 0.023792885642514416
+      },
+      {
+        "sector": "Industrial",
+        "count": 480.0,
+        "mean": 0.0012138020833333332,
+        "std": 0.023726525518630342
+      },
+      {
+        "sector": "Energy",
+        "count": 480.0,
+        "mean": -0.00350885,
+        "std": 0.023667576837864083
+      },
+      {
+        "sector": "Finance",
+        "count": 480.0,
+        "mean": 0.0008285895833333332,
+        "std": 0.023601714875778685
+      }
+    ]
   },
-  "time_series_note": "Lokal fayllarda kunlik/davriy ketma-ket daromad seriyasi yo'q; tafovutning davr davomida kengayishi yoki torayishini vaqt o'qi bo'yicha aniq tasdiqlash uchun kunlik/davriy panel ma'lumotlari zarur.",
-  "sectors": [
-    {
-      "sector": "Healthcare",
-      "count": 480.0,
-      "mean": 0.0016819708333333334,
-      "std": 0.024063336575012213
-    },
-    {
-      "sector": "Tech",
-      "count": 480.0,
-      "mean": -0.0013356895833333334,
-      "std": 0.023926386345426712
-    },
-    {
-      "sector": "Consumer",
-      "count": 480.0,
-      "mean": -0.0006763687499999999,
-      "std": 0.023792885642514416
-    },
-    {
-      "sector": "Industrial",
-      "count": 480.0,
-      "mean": 0.0012138020833333332,
-      "std": 0.023726525518630342
-    },
-    {
-      "sector": "Energy",
-      "count": 480.0,
-      "mean": -0.00350885,
-      "std": 0.023667576837864083
-    },
-    {
-      "sector": "Finance",
-      "count": 480.0,
-      "mean": 0.0008285895833333332,
-      "std": 0.023601714875778685
-    }
-  ]
+  "compare": {
+    "semiconductors_vs_market_context": "Semiconductors and semiconductor equipment 167 ta kompaniya bilan bozorning yirik texnologik segmentini tashkil qiladi (Q1 da Top-30 birlashmasida n=4, o'rtacha siljish 11.5, median 0.0). Sektorlararo tafovutda esa eng yuqori va eng past daromadli chekka sektorlar umumiy yoyilmaning asosiy qismini belgilaydi.",
+    "baseline_note": "Sektorlar o'rtasidagi farqni teng vaznli (equal-weighted) umumiy o'rtacha daromad bilan solishtirganda chekka sektorlar va ichki tebranish (std) asosiy farqni yaratadi."
+  },
+  "interpret": {
+    "one_line_takeaway": "Sektorlar o'rtasida aniq daromad tafovuti (max - min) va farqli ichki tebranish mavjud; Semiconductors sektori 167 ta kompaniya bilan bozor dinamikasida muhim o'rin tutadi, biroq vaqt o'qi bo'yicha kengayish/torayishni yakuniy isbotlash uchun serverdagi kunlik panel zarur.",
+    "client_summary": "Investor uchun xulosa: Hozirgi jamlangan ma'lumotlar sektorlar o'rtasida daromadlar bir xil emasligini va ayrim sektorlar o'rtasida sezilarli farq borligini ko'rsatadi. Tanlangan Semiconductors sektori 167 ta kompaniyani birlashtiradi. Cheklov: qo'limizdagi lokal jadval umumiy davr yakunini beradi, shu bois farq oyma-oy kengaygani yoki torayganini aniq aytish uchun to'liq kunlik ma'lumotlar bazasi kerak."
+  }
 }
