@@ -1,0 +1,3 @@
+﻿pair,n,pearson_r,r2,slope,intercept
+proxy_debt_valuation_load vs daily_return,7,0.699732,0.489625,0.049984,-0.254075
+proxy_debt_valuation_load vs market_cap_b,7,0.350924,0.123148,31.206321,-46.60117

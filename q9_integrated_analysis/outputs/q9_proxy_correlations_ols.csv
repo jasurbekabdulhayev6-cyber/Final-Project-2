@@ -1,0 +1,4 @@
+﻿pair,n,pearson_r,r2,slope,intercept
+proxy_pbr_book_multiple vs pe_ratio,7,0.272796,0.074418,1.81044,8.748124
+proxy_pbr_book_multiple vs roe_pct,7,0.419705,0.176152,2.500878,-3.582358
+proxy_debt_valuation_load vs proxy_pbr_book_multiple,7,0.920876,0.848012,2.142557,-3.995123
