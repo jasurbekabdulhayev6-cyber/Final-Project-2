@@ -13,12 +13,8 @@
         "q1_chart_2_spearman_rho.svg",
         "q1_chart_3_adj_r2.svg"
       ],
-      "issues_count": 3,
-      "issues": [
-        "q1_chart_1_pearson_r.svg: non-numeric rect dimension: width=100%, height=100%",
-        "q1_chart_2_spearman_rho.svg: non-numeric rect dimension: width=100%, height=100%",
-        "q1_chart_3_adj_r2.svg: non-numeric rect dimension: width=100%, height=100%"
-      ]
+      "issues_count": 0,
+      "issues": []
     },
     "Q2": {
       "pairs_count": 3,
@@ -28,12 +24,8 @@
         "q2_chart_2_spearman_rho.svg",
         "q2_chart_3_adj_r2.svg"
       ],
-      "issues_count": 3,
-      "issues": [
-        "q2_chart_1_pearson_r.svg: non-numeric rect dimension: width=100%, height=100%",
-        "q2_chart_2_spearman_rho.svg: non-numeric rect dimension: width=100%, height=100%",
-        "q2_chart_3_adj_r2.svg: non-numeric rect dimension: width=100%, height=100%"
-      ]
+      "issues_count": 0,
+      "issues": []
     },
     "Q3": {
       "pairs_count": 3,
@@ -43,12 +35,8 @@
         "q3_chart_2_spearman_rho.svg",
         "q3_chart_3_adj_r2.svg"
       ],
-      "issues_count": 3,
-      "issues": [
-        "q3_chart_1_pearson_r.svg: non-numeric rect dimension: width=100%, height=100%",
-        "q3_chart_2_spearman_rho.svg: non-numeric rect dimension: width=100%, height=100%",
-        "q3_chart_3_adj_r2.svg: non-numeric rect dimension: width=100%, height=100%"
-      ]
+      "issues_count": 0,
+      "issues": []
     },
     "Q4": {
       "pairs_count": 3,
@@ -58,12 +46,8 @@
         "q4_chart_2_spearman_rho.svg",
         "q4_chart_3_adj_r2.svg"
       ],
-      "issues_count": 3,
-      "issues": [
-        "q4_chart_1_pearson_r.svg: non-numeric rect dimension: width=100%, height=100%",
-        "q4_chart_2_spearman_rho.svg: non-numeric rect dimension: width=100%, height=100%",
-        "q4_chart_3_adj_r2.svg: non-numeric rect dimension: width=100%, height=100%"
-      ]
+      "issues_count": 0,
+      "issues": []
     },
     "Q5": {
       "pairs_count": 3,
@@ -73,13 +57,8 @@
         "q5_chart_2_spearman_rho.svg",
         "q5_chart_3_adj_r2.svg"
       ],
-      "issues_count": 4,
-      "issues": [
-        "q5_chart_1_pearson_r.svg: non-numeric rect dimension: width=100%, height=100%",
-        "q5_chart_2_spearman_rho.svg: non-numeric rect dimension: width=100%, height=100%",
-        "q5_chart_3_adj_r2.svg: non-numeric rect dimension: width=100%, height=100%",
-        "q5_chart_3_adj_r2.svg: possible text overlap near (822,398): '-0.0014' vs 'roe_pct vs'"
-      ]
+      "issues_count": 0,
+      "issues": []
     },
     "Q6": {
       "pairs_count": 3,
@@ -89,13 +68,8 @@
         "q6_chart_2_spearman_rho.svg",
         "q6_chart_3_adj_r2.svg"
       ],
-      "issues_count": 4,
-      "issues": [
-        "q6_chart_1_pearson_r.svg: non-numeric rect dimension: width=100%, height=100%",
-        "q6_chart_2_spearman_rho.svg: non-numeric rect dimension: width=100%, height=100%",
-        "q6_chart_3_adj_r2.svg: non-numeric rect dimension: width=100%, height=100%",
-        "q6_chart_3_adj_r2.svg: possible text overlap near (822,396): '-0.0054' vs 'roe_pct vs'"
-      ]
+      "issues_count": 0,
+      "issues": []
     },
     "Q7": {
       "pairs_count": 3,
@@ -105,14 +79,8 @@
         "q7_chart_2_spearman_rho.svg",
         "q7_chart_3_adj_r2.svg"
       ],
-      "issues_count": 5,
-      "issues": [
-        "q7_chart_1_pearson_r.svg: non-numeric rect dimension: width=100%, height=100%",
-        "q7_chart_2_spearman_rho.svg: non-numeric rect dimension: width=100%, height=100%",
-        "q7_chart_3_adj_r2.svg: non-numeric rect dimension: width=100%, height=100%",
-        "q7_chart_3_adj_r2.svg: possible text overlap near (528,398): '-0.0001' vs 'proxy_estimate_reaction_shock vs'",
-        "q7_chart_3_adj_r2.svg: possible text overlap near (822,398): '-0.0009' vs 'proxy_estimate_reaction_shock vs'"
-      ]
+      "issues_count": 0,
+      "issues": []
     },
     "Q8": {
       "pairs_count": 3,
@@ -122,13 +90,8 @@
         "q8_chart_2_spearman_rho.svg",
         "q8_chart_3_adj_r2.svg"
       ],
-      "issues_count": 4,
-      "issues": [
-        "q8_chart_1_pearson_r.svg: non-numeric rect dimension: width=100%, height=100%",
-        "q8_chart_2_spearman_rho.svg: non-numeric rect dimension: width=100%, height=100%",
-        "q8_chart_3_adj_r2.svg: non-numeric rect dimension: width=100%, height=100%",
-        "q8_chart_3_adj_r2.svg: possible text overlap near (232,396): '-0.0056' vs 'proxy_debt_valuation_load vs'"
-      ]
+      "issues_count": 0,
+      "issues": []
     },
     "Q9": {
       "pairs_count": 4,
@@ -138,17 +101,13 @@
         "q9_chart_2_spearman_rho.svg",
         "q9_chart_3_adj_r2.svg"
       ],
-      "issues_count": 3,
-      "issues": [
-        "q9_chart_1_pearson_r.svg: non-numeric rect dimension: width=100%, height=100%",
-        "q9_chart_2_spearman_rho.svg: non-numeric rect dimension: width=100%, height=100%",
-        "q9_chart_3_adj_r2.svg: non-numeric rect dimension: width=100%, height=100%"
-      ]
+      "issues_count": 0,
+      "issues": []
     }
   },
   "readme_check": {
     "issues_count": 0,
     "issues": []
   },
-  "total_issues_found": 32
+  "total_issues_found": 0
 }
