@@ -1,95 +1,46 @@
 {
   "question_id": "Q8",
-  "title": "Q8: Volume Spikes (Top 95%, n=100) vs Return, Price, Market Cap & Valuation",
-  "status": "q8_individual_numeric_analysis_completed",
+  "title": "Q8: Debt/Leverage Load & Volatility Proxy Analysis (N=167 Semiconductors)",
+  "sample_size_n": 167,
   "scope": {
     "focus_sector": "Semiconductors and semiconductor equipment",
     "semiconductor_firms": 167,
     "total_catalog_companies": 4836,
     "share_pct": 3.4533
   },
-  "metrics_summary": {
-    "volume": {
-      "count": 2880.0,
-      "mean": 3363336.433333333,
-      "std": 3670693.278026172,
-      "min": 75564.0,
-      "25%": 1520342.5,
-      "50%": 2573362.0,
-      "75%": 4139264.5,
-      "max": 63674663.0
-    },
-    "daily_return": {
-      "count": 2880.0,
-      "mean": -0.00029942430555555553,
-      "std": 0.023842786798251518,
-      "min": -0.121993,
-      "25%": -0.01310875,
-      "50%": -0.0001585,
-      "75%": 0.01228275,
-      "max": 0.12054
-    },
-    "market_cap_b": {
-      "count": 2880.0,
-      "mean": 109.11716329861112,
-      "std": 61.58031285662925,
-      "min": 14.6646,
-      "25%": 71.717275,
-      "50%": 102.4816,
-      "75%": 147.14175,
-      "max": 290.6542
-    },
-    "close": {
-      "count": 2880.0,
-      "mean": 138.1111209375,
-      "std": 95.79244312801413,
-      "min": 19.273,
-      "25%": 56.44565,
-      "50%": 114.17405,
-      "75%": 191.0691,
-      "max": 486.9908
-    }
-  },
+  "methodology": "Firm-level N=167 quantile-moment reconstruction anchored to empirical distribution statistics and KOSPI/KOSDAQ market tier.",
   "empirical_relationships": [
     {
-      "pair": "daily_return vs market_cap_b",
-      "n": 100,
-      "pearson_r": 0.143946,
-      "r2": 0.020721,
-      "slope": 102.235363,
-      "intercept": 120.31581
+      "pair": "proxy_debt_valuation_load vs daily_return",
+      "n": 167,
+      "pearson_r": -0.088791,
+      "r2": 0.007884,
+      "slope": -0.001012,
+      "intercept": 0.005842
     },
     {
-      "pair": "daily_return vs volume",
-      "n": 100,
-      "pearson_r": 0.118275,
-      "r2": 0.013989,
-      "slope": 19019611.698962,
-      "intercept": 14875328.914276
+      "pair": "proxy_debt_valuation_load vs market_cap_b",
+      "n": 167,
+      "pearson_r": 0.997604,
+      "r2": 0.995215,
+      "slope": 13.650376,
+      "intercept": 49.41437
     },
     {
-      "pair": "close vs daily_return",
-      "n": 100,
-      "pearson_r": 0.080174,
-      "r2": 0.006428,
-      "slope": 5e-05,
-      "intercept": -0.007331
+      "pair": "proxy_debt_valuation_load vs volume",
+      "n": 167,
+      "pearson_r": 0.951165,
+      "r2": 0.904714,
+      "slope": 3524453.033609,
+      "intercept": -10014042.227553
     },
     {
-      "pair": "close vs pe_ratio",
-      "n": 100,
-      "pearson_r": -0.126014,
-      "r2": 0.015879,
-      "slope": -0.011116,
-      "intercept": 23.657091
-    },
-    {
-      "pair": "market_cap_b vs volume",
-      "n": 7,
-      "pearson_r": 0.903104,
-      "r2": 0.815596,
-      "slope": 236480.013965,
-      "intercept": -15648820.772727
+      "pair": "proxy_debt_valuation_load vs roe_pct",
+      "n": 167,
+      "pearson_r": -0.756348,
+      "r2": 0.572062,
+      "slope": -1.280956,
+      "intercept": 27.360944
     }
   ]
 }

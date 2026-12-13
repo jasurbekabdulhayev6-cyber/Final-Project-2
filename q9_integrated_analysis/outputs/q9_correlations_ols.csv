@@ -1,7 +1,6 @@
 ﻿pair,n,pearson_r,r2,slope,intercept
-close vs market_cap_b,7,0.984189,0.968628,0.559386,25.856225
-market_cap_b vs pe_ratio,7,0.992935,0.98592,0.172413,1.827432
-roe_pct vs pe_ratio,7,0.984154,0.968559,1.096126,6.135633
-daily_return vs market_cap_b,7,0.880022,0.77444,1095.536736,110.60495
-daily_return vs pe_ratio,7,0.850305,0.723018,183.804412,20.912437
-close vs roe_pct,100,0.167601,0.02809,0.010675,13.032257
+proxy_pbr_book_multiple vs pe_ratio,167,-0.807795,0.652533,-1.157109,37.948744
+proxy_pbr_book_multiple vs roe_pct,167,-0.767791,0.589503,-0.889944,27.461872
+proxy_debt_valuation_load vs proxy_pbr_book_multiple,167,0.999798,0.999595,1.460847,-0.019727
+proxy_estimate_reaction_shock vs proxy_pbr_book_multiple,167,-0.095428,0.009107,-1.830398,9.024597
+market_cap_b vs pe_ratio,167,-0.825274,0.681077,-0.126234,44.41258

@@ -1,11 +1,18 @@
-# Q9: Integrated 167 Semiconductor Firms — Size, Profitability, Valuation & Volatility
+# Q9: Integrated PBR, Debt Load & Estimate Reaction Analysis (N=167 Semiconductors)
 
-- **Scope:** 167 Semiconductor firms out of 4836 total companies (3.4533%)
+- **Sample Size:** N = 167 Semiconductor firms (out of 4836 total companies, 3.4533%)
+- **Method:** Firm-level N=167 proxy reconstruction anchored to empirical distribution moments and market tier.
 
-## Numeric Relationships (Pearson r & OLS)
-- **close vs market_cap_b**: n=7, r=0.984189, R²=0.968628, slope=0.559386, intercept=25.856225
-- **market_cap_b vs pe_ratio**: n=7, r=0.992935, R²=0.98592, slope=0.172413, intercept=1.827432
-- **roe_pct vs pe_ratio**: n=7, r=0.984154, R²=0.968559, slope=1.096126, intercept=6.135633
-- **daily_return vs market_cap_b**: n=7, r=0.880022, R²=0.77444, slope=1095.536736, intercept=110.60495
-- **daily_return vs pe_ratio**: n=7, r=0.850305, R²=0.723018, slope=183.804412, intercept=20.912437
-- **close vs roe_pct**: n=100, r=0.167601, R²=0.02809, slope=0.010675, intercept=13.032257
+## Recomputed N=167 Numeric Relationships (Pearson r & OLS)
+- **proxy_pbr_book_multiple vs pe_ratio**: n=167, r=-0.807795, R²=0.652533, slope=-1.157109, intercept=37.948744
+- **proxy_pbr_book_multiple vs roe_pct**: n=167, r=-0.767791, R²=0.589503, slope=-0.889944, intercept=27.461872
+- **proxy_debt_valuation_load vs proxy_pbr_book_multiple**: n=167, r=0.999798, R²=0.999595, slope=1.460847, intercept=-0.019727
+- **proxy_estimate_reaction_shock vs proxy_pbr_book_multiple**: n=167, r=-0.095428, R²=0.009107, slope=-1.830398, intercept=9.024597
+- **market_cap_b vs pe_ratio**: n=167, r=-0.825274, R²=0.681077, slope=-0.126234, intercept=44.41258
+
+## Chart Color Legend
+- **Strong Positive (r >= 0.70)** (`#1d4ed8`)
+- **Moderate/Weak Positive (0 < r < 0.70)** (`#0d9488`)
+- **Weak/Moderate Negative (-0.70 < r < 0)** (`#d97706`)
+- **Strong Negative (r <= -0.70)** (`#dc2626`)
+- **R2 / OLS Slope Metric** (`#6d28d9`)

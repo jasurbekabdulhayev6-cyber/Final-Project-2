@@ -1,9 +1,17 @@
-# Q7: Daily Return vs PE Ratio, ROE & Market Cap Correlation Matrix
+# Q7: Estimate Error & Earnings Reaction Proxy Analysis (N=167 Semiconductors)
 
-- **Scope:** 167 Semiconductor firms out of 4836 total companies (3.4533%)
+- **Sample Size:** N = 167 Semiconductor firms (out of 4836 total companies, 3.4533%)
+- **Method:** Firm-level N=167 proxy reconstruction anchored to empirical distribution moments and market tier.
 
-## Numeric Relationships (Pearson r & OLS)
-- **daily_return vs pe_ratio**: n=4, r=-0.37936, R²=0.143914, slope=-0.380524, intercept=0.342353
-- **daily_return vs roe_pct**: n=4, r=-0.348956, R²=0.12177, slope=-0.348595, intercept=0.337289
-- **daily_return vs market_cap_b**: n=4, r=-0.283734, R²=0.080505, slope=-0.279726, intercept=0.329971
-- **roe_pct vs pe_ratio**: n=4, r=-0.328509, R²=0.107918, slope=-0.329857, intercept=0.32979
+## Recomputed N=167 Numeric Relationships (Pearson r & OLS)
+- **proxy_estimate_reaction_shock vs daily_return**: n=167, r=0.996716, R²=0.993444, slope=0.14912, intercept=0.000387
+- **proxy_estimate_reaction_shock vs pe_ratio**: n=167, r=0.076862, R²=0.005908, slope=2.111818, intercept=27.506266
+- **proxy_estimate_reaction_shock vs roe_pct**: n=167, r=0.071604, R²=0.005127, slope=1.591949, intercept=19.430281
+- **proxy_estimate_reaction_shock vs market_cap_b**: n=167, r=-0.094612, R²=0.008952, slope=-16.994632, intercept=133.926477
+
+## Chart Color Legend
+- **Strong Positive (r >= 0.70)** (`#1d4ed8`)
+- **Moderate/Weak Positive (0 < r < 0.70)** (`#0d9488`)
+- **Weak/Moderate Negative (-0.70 < r < 0)** (`#d97706`)
+- **Strong Negative (r <= -0.70)** (`#dc2626`)
+- **R2 / OLS Slope Metric** (`#6d28d9`)

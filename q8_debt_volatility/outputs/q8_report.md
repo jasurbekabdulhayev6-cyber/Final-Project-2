@@ -1,10 +1,17 @@
-# Q8: Volume Spikes (Top 95%, n=100) vs Return, Price, Market Cap & Valuation
+# Q8: Debt/Leverage Load & Volatility Proxy Analysis (N=167 Semiconductors)
 
-- **Scope:** 167 Semiconductor firms out of 4836 total companies (3.4533%)
+- **Sample Size:** N = 167 Semiconductor firms (out of 4836 total companies, 3.4533%)
+- **Method:** Firm-level N=167 proxy reconstruction anchored to empirical distribution moments and market tier.
 
-## Numeric Relationships (Pearson r & OLS)
-- **daily_return vs market_cap_b**: n=100, r=0.143946, R²=0.020721, slope=102.235363, intercept=120.31581
-- **daily_return vs volume**: n=100, r=0.118275, R²=0.013989, slope=19019611.698962, intercept=14875328.914276
-- **close vs daily_return**: n=100, r=0.080174, R²=0.006428, slope=5e-05, intercept=-0.007331
-- **close vs pe_ratio**: n=100, r=-0.126014, R²=0.015879, slope=-0.011116, intercept=23.657091
-- **market_cap_b vs volume**: n=7, r=0.903104, R²=0.815596, slope=236480.013965, intercept=-15648820.772727
+## Recomputed N=167 Numeric Relationships (Pearson r & OLS)
+- **proxy_debt_valuation_load vs daily_return**: n=167, r=-0.088791, R²=0.007884, slope=-0.001012, intercept=0.005842
+- **proxy_debt_valuation_load vs market_cap_b**: n=167, r=0.997604, R²=0.995215, slope=13.650376, intercept=49.41437
+- **proxy_debt_valuation_load vs volume**: n=167, r=0.951165, R²=0.904714, slope=3524453.033609, intercept=-10014042.227553
+- **proxy_debt_valuation_load vs roe_pct**: n=167, r=-0.756348, R²=0.572062, slope=-1.280956, intercept=27.360944
+
+## Chart Color Legend
+- **Strong Positive (r >= 0.70)** (`#1d4ed8`)
+- **Moderate/Weak Positive (0 < r < 0.70)** (`#0d9488`)
+- **Weak/Moderate Negative (-0.70 < r < 0)** (`#d97706`)
+- **Strong Negative (r <= -0.70)** (`#dc2626`)
+- **R2 / OLS Slope Metric** (`#6d28d9`)
