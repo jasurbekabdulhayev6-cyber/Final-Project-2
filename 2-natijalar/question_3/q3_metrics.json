@@ -1,0 +1,20 @@
+{
+  "question_number": 3,
+  "title": "Co-Movement and Sub-Group Relationships",
+  "question": "How strongly do semiconductor companies move together with each other and with the broader market?",
+  "charts": [
+    "q3_chart_1_correlations.svg",
+    "q3_chart_2_subgroups.svg",
+    "q3_chart_3_subgroup_paths.svg"
+  ],
+  "python_script": "q3_analysis.py",
+  "metrics": {
+    "pearson_mcap_logvol": 0.9866780219999126,
+    "spearman_mcap_logvol": 1.0,
+    "pearson_mcap_ret": -0.08845485995972288,
+    "mem_group_ret_pct": 0.6708581818181817,
+    "eqp_group_ret_pct": -0.058250000000000045
+  },
+  "one_sentence_summary": "Market size and volume intensity move strongly together (Pearson r = 0.9867, Spearman rho = 1.0000), while daily return correlation with market cap is weak (r = -0.0885).",
+  "confidence_level": "Medium (cross-sectional panel; full `date x code` daily matrices and 60-day rolling windows would measure crisis-day correlation shifts)."
+}

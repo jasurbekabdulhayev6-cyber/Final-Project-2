@@ -1,0 +1,17 @@
+{
+  "question_number": 7,
+  "title": "Estimate Errors and Directional Bias",
+  "question": "How inaccurate are estimates for semiconductor companies, and are errors biased in one direction?",
+  "charts": [
+    "q7_chart_1_bias_stats.svg",
+    "q7_chart_2_shock_profile.svg"
+  ],
+  "python_script": "q7_analysis.py",
+  "metrics": {
+    "shock_mean": -0.0054760059880239525,
+    "shock_median": -0.001031,
+    "pearson_shock_pe": 0.07686235173305313
+  },
+  "one_sentence_summary": "Reaction shock mean (-0.005476) and median (-0.001031) stay close to zero, with weak correlation against PE ratio (r = 0.0769).",
+  "confidence_level": "Low-Medium (direct analyst consensus estimates and revision tables were not present in local files)."
+}

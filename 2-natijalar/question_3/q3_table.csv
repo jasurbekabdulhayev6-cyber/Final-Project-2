@@ -1,0 +1,6 @@
+metric,value
+pearson_mcap_logvol,0.9866780219999126
+spearman_mcap_logvol,1.0
+pearson_mcap_ret,-0.08845485995972288
+mem_group_ret_pct,0.6708581818181817
+eqp_group_ret_pct,-0.058250000000000045

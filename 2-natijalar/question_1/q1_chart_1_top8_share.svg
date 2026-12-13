@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1720" height="530" viewBox="0 0 1720 530">
+<rect x="0" y="0" width="1720" height="530" fill="#ffffff"/>
+<text x="95" y="32" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#111827">Q1 Chart 1: Top-8 Market Cap Share (%)</text>
+<text x="95" y="54" font-family="Arial, sans-serif" font-size="12" fill="#4b5563">HHI=0.0073 | Axis: Share (%)</text>
+<rect x="95" y="82" width="1575" height="323" fill="#fafafa" stroke="#d1d5db" stroke-width="1"/>
+<line x1="95" y1="82.0" x2="1670" y2="82.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="83" y="86.0" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#374151">1.493</text>
+<line x1="95" y1="162.8" x2="1670" y2="162.8" stroke="#e5e7eb" stroke-width="1"/>
+<text x="83" y="166.8" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#374151">1.120</text>
+<line x1="95" y1="243.5" x2="1670" y2="243.5" stroke="#e5e7eb" stroke-width="1"/>
+<text x="83" y="247.5" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#374151">0.747</text>
+<line x1="95" y1="324.2" x2="1670" y2="324.2" stroke="#e5e7eb" stroke-width="1"/>
+<text x="83" y="328.2" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#374151">0.373</text>
+<line x1="95" y1="405.0" x2="1670" y2="405.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="83" y="409.0" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#374151">0.000</text>
+<line x1="95" y1="405.0" x2="1670" y2="405.0" stroke="#111827" stroke-width="1.8"/>
+<rect x="156.4" y="124.1" width="74.0" height="278.9" rx="4" fill="#1d4ed8"/>
+<text x="193.4" y="117.1" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#111827">1.2986</text>
+<text x="193.4" y="431" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#1f2937"></text>
+<rect x="353.3" y="127.0" width="74.0" height="276.0" rx="4" fill="#1d4ed8"/>
+<text x="390.3" y="120.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#111827">1.2855</text>
+<text x="390.3" y="431" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#1f2937"></text>
+<rect x="550.2" y="129.8" width="74.0" height="273.2" rx="4" fill="#1d4ed8"/>
+<text x="587.2" y="122.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#111827">1.2724</text>
+<text x="587.2" y="431" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#1f2937"></text>
+<rect x="747.1" y="132.7" width="74.0" height="270.3" rx="4" fill="#1d4ed8"/>
+<text x="784.1" y="125.7" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#111827">1.2592</text>
+<text x="784.1" y="431" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#1f2937"></text>
+<rect x="943.9" y="135.5" width="74.0" height="267.5" rx="4" fill="#1d4ed8"/>
+<text x="980.9" y="128.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#111827">1.2461</text>
+<text x="980.9" y="431" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#1f2937"></text>
+<rect x="1140.8" y="138.3" width="74.0" height="264.7" rx="4" fill="#1d4ed8"/>
+<text x="1177.8" y="131.3" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#111827">1.2330</text>
+<text x="1177.8" y="431" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#1f2937"></text>
+<rect x="1337.7" y="141.2" width="74.0" height="261.8" rx="4" fill="#1d4ed8"/>
+<text x="1374.7" y="134.2" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#111827">1.2198</text>
+<text x="1374.7" y="431" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#1f2937"></text>
+<rect x="1534.6" y="144.0" width="74.0" height="259.0" rx="4" fill="#1d4ed8"/>
+<text x="1571.6" y="137.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#111827">1.2067</text>
+<text x="1571.6" y="431" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#1f2937"></text>
+<rect x="95" y="492" width="14" height="14" rx="2" fill="#1d4ed8"/>
+<text x="115" y="503" font-family="Arial, sans-serif" font-size="11" fill="#111827">Blue: Value &gt;= 0 (Positive / Upward)</text>
+<rect x="345" y="492" width="14" height="14" rx="2" fill="#dc2626"/>
+<text x="365" y="503" font-family="Arial, sans-serif" font-size="11" fill="#111827">Red: Value &lt; 0 (Negative / Downward)</text>
+</svg>

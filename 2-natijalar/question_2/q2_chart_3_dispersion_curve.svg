@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="530" viewBox="0 0 1160 530">
+<rect x="0" y="0" width="1160" height="530" fill="#ffffff"/>
+<text x="95" y="32" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#111827">Q2 Chart 3: Sorted Return Profile Across Sample</text>
+<text x="95" y="54" font-family="Arial, sans-serif" font-size="12" fill="#4b5563">N=167</text>
+<rect x="95" y="82" width="1015" height="340" fill="#fafafa" stroke="#d1d5db" stroke-width="1"/>
+<line x1="95" y1="82.0" x2="1110" y2="82.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="83" y="86.0" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#374151">14.9644</text>
+<line x1="95" y1="167.0" x2="1110" y2="167.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="83" y="171.0" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#374151">7.4459</text>
+<line x1="95" y1="252.0" x2="1110" y2="252.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="83" y="256.0" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#374151">-0.0726</text>
+<line x1="95" y1="337.0" x2="1110" y2="337.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="83" y="341.0" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#374151">-7.5912</text>
+<line x1="95" y1="422.0" x2="1110" y2="422.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="83" y="426.0" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#374151">-15.1097</text>
+<line x1="95.0" y1="82" x2="95.0" y2="422" stroke="#f3f4f6" stroke-width="1"/>
+<text x="95.0" y="444" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#374151">Step 0</text>
+<line x1="298.0" y1="82" x2="298.0" y2="422" stroke="#f3f4f6" stroke-width="1"/>
+<text x="298.0" y="444" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#374151">Step 4</text>
+<line x1="501.0" y1="82" x2="501.0" y2="422" stroke="#f3f4f6" stroke-width="1"/>
+<text x="501.0" y="444" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#374151">Step 8</text>
+<line x1="704.0" y1="82" x2="704.0" y2="422" stroke="#f3f4f6" stroke-width="1"/>
+<text x="704.0" y="444" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#374151">Step 12</text>
+<line x1="907.0" y1="82" x2="907.0" y2="422" stroke="#f3f4f6" stroke-width="1"/>
+<text x="907.0" y="444" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#374151">Step 16</text>
+<line x1="1110.0" y1="82" x2="1110.0" y2="422" stroke="#f3f4f6" stroke-width="1"/>
+<text x="1110.0" y="444" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#374151">Step 20</text>
+<line x1="95" y1="498" x2="119" y2="498" stroke="#0d9488" stroke-width="3"/>
+<text x="125" y="503" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#111827">Sorted Returns (%)</text>
+<polyline fill="none" stroke="#0d9488" stroke-width="2.6" points="95.0,389.1 101.1,386.1 107.2,383.2 113.3,380.2 119.5,377.2 125.6,374.3 131.7,371.3 137.8,368.3 143.9,365.4 150.0,362.4 156.1,359.4 162.3,356.5 168.4,353.5 174.5,350.5 180.6,347.6 186.7,344.6 192.8,341.6 198.9,338.7 205.1,335.7 211.2,332.7 217.3,329.8 223.4,326.8 229.5,323.8 235.6,320.9 241.7,317.9 247.9,314.9 254.0,312.0 260.1,309.0 266.2,306.0 272.3,303.1 278.4,300.1 284.5,297.1 290.7,294.2 296.8,291.2 302.9,288.2 309.0,285.3 315.1,282.3 321.2,279.3 327.3,276.4 333.5,273.4 339.6,270.4 345.7,267.5 351.8,265.8 357.9,265.5 364.0,265.1 370.2,264.8 376.3,264.4 382.4,264.1 388.5,263.7 394.6,263.4 400.7,263.0 406.8,262.6 413.0,262.3 419.1,261.9 425.2,261.6 431.3,261.2 437.4,260.9 443.5,260.5 449.6,260.2 455.8,259.8 461.9,259.5 468.0,259.1 474.1,258.8 480.2,258.4 486.3,258.1 492.4,257.7 498.6,257.4 504.7,257.0 510.8,256.6 516.9,256.3 523.0,255.9 529.1,255.6 535.2,255.2 541.4,254.9 547.5,254.5 553.6,254.2 559.7,253.8 565.8,253.5 571.9,253.1 578.0,252.8 584.2,252.4 590.3,252.1 596.4,251.7 602.5,251.4 608.6,251.0 614.7,250.7 620.8,250.3 627.0,250.0 633.1,249.7 639.2,249.3 645.3,249.0 651.4,248.6 657.5,248.3 663.6,248.0 669.8,247.6 675.9,247.3 682.0,247.0 688.1,246.6 694.2,246.3 700.3,245.9 706.4,245.6 712.6,245.3 718.7,244.9 724.8,244.6 730.9,244.2 737.0,243.9 743.1,243.6 749.2,243.2 755.4,242.9 761.5,242.5 767.6,242.2 773.7,241.9 779.8,241.5 785.9,241.2 792.0,240.9 798.2,240.5 804.3,240.2 810.4,239.8 816.5,239.5 822.6,239.2 828.7,238.8 834.8,238.5 841.0,238.1 847.1,237.8 853.2,237.5 859.3,235.8 865.4,232.9 871.5,229.9 877.7,227.0 883.8,224.0 889.9,221.1 896.0,218.1 902.1,215.2 908.2,212.2 914.3,209.3 920.5,206.3 926.6,203.4 932.7,200.4 938.8,197.5 944.9,194.5 951.0,191.6 957.1,188.6 963.3,185.7 969.4,182.7 975.5,179.8 981.6,176.8 987.7,173.9 993.8,170.9 999.9,168.0 1006.1,165.0 1012.2,162.1 1018.3,159.1 1024.4,156.2 1030.5,153.2 1036.6,150.3 1042.7,147.3 1048.9,144.4 1055.0,141.4 1061.1,138.5 1067.2,135.5 1073.3,132.6 1079.4,129.6 1085.5,126.7 1091.7,123.8 1097.8,120.8 1103.9,117.9 1110.0,114.9"/>
+</svg>

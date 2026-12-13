@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="530" viewBox="0 0 1160 530">
+<rect x="0" y="0" width="1160" height="530" fill="#ffffff"/>
+<text x="95" y="32" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#111827">Q3 Chart 2: Memory/Leader vs Equipment/Material</text>
+<text x="95" y="54" font-family="Arial, sans-serif" font-size="12" fill="#4b5563">n_mem=55, n_eqp=56 | Axis: Mean Return (%)</text>
+<rect x="95" y="82" width="1015" height="323" fill="#fafafa" stroke="#d1d5db" stroke-width="1"/>
+<line x1="95" y1="82.0" x2="1110" y2="82.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="83" y="86.0" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#374151">0.771</text>
+<line x1="95" y1="162.8" x2="1110" y2="162.8" stroke="#e5e7eb" stroke-width="1"/>
+<text x="83" y="166.8" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#374151">0.562</text>
+<line x1="95" y1="243.5" x2="1110" y2="243.5" stroke="#e5e7eb" stroke-width="1"/>
+<text x="83" y="247.5" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#374151">0.352</text>
+<line x1="95" y1="324.2" x2="1110" y2="324.2" stroke="#e5e7eb" stroke-width="1"/>
+<text x="83" y="328.2" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#374151">0.143</text>
+<line x1="95" y1="405.0" x2="1110" y2="405.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="83" y="409.0" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#374151">-0.067</text>
+<line x1="95" y1="379.2" x2="1110" y2="379.2" stroke="#111827" stroke-width="1.8"/>
+<rect x="311.8" y="120.8" width="74.0" height="258.4" rx="4" fill="#1d4ed8"/>
+<text x="348.8" y="113.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#111827">0.6709</text>
+<text x="348.8" y="431" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#1f2937">Memory/Leader (%)</text>
+<rect x="819.2" y="379.2" width="74.0" height="22.4" rx="4" fill="#dc2626"/>
+<text x="856.2" y="399.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#111827">-0.0583</text>
+<text x="856.2" y="431" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#1f2937">Equip/Material (%)</text>
+<rect x="95" y="492" width="14" height="14" rx="2" fill="#1d4ed8"/>
+<text x="115" y="503" font-family="Arial, sans-serif" font-size="11" fill="#111827">Blue: Value &gt;= 0 (Positive / Upward)</text>
+<rect x="345" y="492" width="14" height="14" rx="2" fill="#dc2626"/>
+<text x="365" y="503" font-family="Arial, sans-serif" font-size="11" fill="#111827">Red: Value &lt; 0 (Negative / Downward)</text>
+</svg>

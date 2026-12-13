@@ -1,0 +1,18 @@
+{
+  "question_number": 9,
+  "title": "Low Price-to-Book Firms and Integrated Summary",
+  "question": "Who were the companies with Price-to-Book below 1 in the sector, and what happened afterward?",
+  "charts": [
+    "q9_chart_1_pbr_links.svg",
+    "q9_chart_2_pbr_counts.svg"
+  ],
+  "python_script": "q9_analysis.py",
+  "metrics": {
+    "pearson_pbr_debt": 0.9997976235714249,
+    "pearson_pbr_pe": -0.8077951805192299,
+    "pearson_pbr_roe": -0.7677909190981658,
+    "pbr_below_1_count": 0.0
+  },
+  "one_sentence_summary": "The book-value proxy correlates strongly with debt/capital load (r = 0.9998) and negatively with PE (r = -0.8078) and ROE (r = -0.7678), with 0 firms below 1.",
+  "confidence_level": "Medium (uses derived `proxy_pbr_book_multiple`; raw book value and delisting event logs require separate accounting/delisting files)."
+}

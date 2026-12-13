@@ -2,36 +2,29 @@
 
 **Question:** Did companies with higher or rising margins within the sector deliver higher returns?
 
-## Calculation Method and Formula
-- Association metrics: `Pearson r` and `Spearman rho` across `ROE`, `PE`, and `Market Cap`.
+## Files in This Question Folder
+- Python code: [`q5_analysis.py`](q5_analysis.py)
+- Metrics JSON: [`q5_metrics.json`](q5_metrics.json)
+- Metrics CSV: [`q5_table.csv`](q5_table.csv)
+- Chart 1: [`q5_chart_1_roe_links.svg`](q5_chart_1_roe_links.svg)
+- Chart 2: [`q5_chart_2_roe_quantiles.svg`](q5_chart_2_roe_quantiles.svg)
+- Chart 3: [`q5_chart_3_roe_curve.svg`](q5_chart_3_roe_curve.svg)
 
-## Chart and Results
-- Chart file: [`../question_5/q5_profitability_and_valuation.svg`](../question_5/q5_profitability_and_valuation.svg)
+## Calculated Metrics
+| Metric | Value |
+|---|---:|
+| `pearson_roe_pe` | 0.997542 |
+| `spearman_roe_pe` | 1.000000 |
+| `pearson_roe_mcap` | -0.786491 |
+| `roe_median_pct` | 16.549750 |
 
-- `ROE` vs `PE`: Pearson `r = 0.9975`, Spearman `rho = 1.0000`.
-- `ROE` vs `Market Cap`: Pearson `r = -0.7865`.
+## Chart Colors and Lines Meaning
+- **Blue:** Value >= 0 (positive value or upward direction).
+- **Red:** Value < 0 (negative value or downward direction).
+- **Thick Black Horizontal Line:** Zero (`0.000`) baseline.
+- **Light Gray Lines & Area:** Gridlines and inner plotting area on a clean white background.
 
 ## One-Sentence Summary
-Return on equity correlates positively with valuation multiple (Pearson r = 0.9975, Spearman rho = 1.0000) but negatively with market capitalization (r = -0.7865).
+Return on equity correlates positively with valuation multiple (Pearson r = 0.9975, Spearman rho = 1.0000) and negatively with market cap (r = -0.7865).
 
-**Confidence Level:** Medium (panel `ROE` and `PE` indicators used; dedicated historical operating margin series and `E` flags were not separately present).
-
-
-## Question Conclusion
-Conclusion for Question 5: Higher profitability tends to align with higher valuation multiples, while very large firms show more moderate percentage ratios.
-
-## Chart Colors and Lines Meaning (Plain Language, No Abbreviations)
-
-- **Blue:** Shows a value above zero (`0.000`), meaning a positive value or upward direction.
-- **Red:** Shows a value below zero (`0.000`), meaning a negative value or downward direction.
-- **Thick Black Horizontal Line:** Marks the zero (`0.000`) baseline between positive and negative values.
-- **Light Gray Horizontal Lines:** Help compare each bar height against the numbers on the left axis.
-- **Light Gray Chart Area:** The inner plotting area where all bars and lines are drawn.
-- **White Outer Background:** Keeps the chart clean and easy to read.
-
-## How Calculations Were Performed
-
-1. **Data Cleaning and Preparation:** Company codes, names, market segments, market capitalization, share price, trading volume, profitability percentage, valuation ratio, daily return, price volatility, and derived indicators across **167 semiconductor companies** were checked and cleaned so missing or invalid numbers did not break calculations.
-2. **Relationship and Rank Checks:** Pairwise relationships were measured using straight-line correlation and rank-order correlation (`1st` to `167th` rank) so extreme company values do not distort the overall pattern.
-3. **Group and Share Comparisons:** Companies were ranked by market size, concentration and leading-firm shares were calculated, and weighted vs. unweighted group averages were compared.
-4. **Conclusion and Confidence Rating:** Clear findings, one-sentence summaries, and confidence levels based on data availability were recorded for every question.
+**Confidence Level:** Medium (uses panel `ROE` and `PE`; dedicated operating margin time series and `E` flags were not separately stored).

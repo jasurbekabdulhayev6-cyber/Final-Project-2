@@ -1,0 +1,19 @@
+{
+  "question_number": 1,
+  "title": "Market Capitalization Ranking and Sector Share",
+  "question": "Did rankings change among semiconductor companies, and how did the sector's share of the market change?",
+  "charts": [
+    "q1_chart_1_top8_share.svg",
+    "q1_chart_2_concentration.svg",
+    "q1_chart_3_top15_curve.svg"
+  ],
+  "python_script": "q1_analysis.py",
+  "metrics": {
+    "hhi": 0.007349667800177811,
+    "top2_share_pct": 2.584165989192911,
+    "top5_share_pct": 6.361914781375888,
+    "est_sector_share_pct": 1.438861317893576
+  },
+  "one_sentence_summary": "Sector market capitalization is heavily concentrated among top companies (HHI = 0.0073, Top-2 share = 2.58%), with estimated market share near 1.44%.",
+  "confidence_level": "Medium-High (N=167 cross-sectional panel; full daily market cap and IPO/split logs will refine exact daily shifts)."
+}

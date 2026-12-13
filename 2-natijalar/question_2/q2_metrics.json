@@ -1,0 +1,20 @@
+{
+  "question_number": 2,
+  "title": "Return Dispersion and Stock Selection Importance",
+  "question": "How important is picking the right stock within the sector? Did dispersion across companies widen?",
+  "charts": [
+    "q2_chart_1_weights_vs_dispersion.svg",
+    "q2_chart_2_extremes.svg",
+    "q2_chart_3_dispersion_curve.svg"
+  ],
+  "python_script": "q2_analysis.py",
+  "metrics": {
+    "cap_weighted_ret_pct": -0.2674842553161176,
+    "equal_weighted_ret_pct": -0.04295628742514974,
+    "ex_top2_ret_pct": 0.045558181818181775,
+    "disp_std": 0.05339037095628704,
+    "disp_iqr": 0.026547
+  },
+  "one_sentence_summary": "Return dispersion across semiconductor firms is material (STD = 0.0534, IQR = 0.0265), making stock selection meaningful inside the sector.",
+  "confidence_level": "Medium (cross-sectional panel evaluated; multi-month `resample('ME')` time series would show monthly dispersion changes)."
+}

@@ -1,0 +1,16 @@
+{
+  "question_number": 6,
+  "title": "Post-Announcement Reaction Speed and Strength",
+  "question": "How quickly and strongly do semiconductor companies react after earnings announcements?",
+  "charts": [
+    "q6_chart_1_trajectory.svg",
+    "q6_chart_2_shock_corr.svg"
+  ],
+  "python_script": "q6_analysis.py",
+  "metrics": {
+    "pearson_shock_ret": 0.9967164068892663,
+    "spearman_shock_ret": 0.9994898327269729
+  },
+  "one_sentence_summary": "Reaction shock shows a very strong positive correlation with daily return (Pearson r = 0.9967, Spearman rho = 0.9995).",
+  "confidence_level": "Low-Medium (MD5 earnings-date detection and `-10..+10` CAR windows require raw earnings release tables)."
+}

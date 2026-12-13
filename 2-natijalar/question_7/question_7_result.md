@@ -2,35 +2,27 @@
 
 **Question:** How inaccurate are estimates for semiconductor companies, and are errors biased in one direction?
 
-## Calculation Method and Formula
-- Directional bias check via `mean` and `median` of reaction shock plus `Pearson r` against `PE`.
+## Files in This Question Folder
+- Python code: [`q7_analysis.py`](q7_analysis.py)
+- Metrics JSON: [`q7_metrics.json`](q7_metrics.json)
+- Metrics CSV: [`q7_table.csv`](q7_table.csv)
+- Chart 1: [`q7_chart_1_bias_stats.svg`](q7_chart_1_bias_stats.svg)
+- Chart 2: [`q7_chart_2_shock_profile.svg`](q7_chart_2_shock_profile.svg)
 
-## Chart and Results
-- Chart file: [`../question_7/q7_estimate_shock_and_bias.svg`](../question_7/q7_estimate_shock_and_bias.svg)
+## Calculated Metrics
+| Metric | Value |
+|---|---:|
+| `shock_mean` | -0.005476 |
+| `shock_median` | -0.001031 |
+| `pearson_shock_pe` | 0.076862 |
 
-- Mean reaction shock: **-0.005476**; Median: **-0.001031**; `Shock` vs `PE` `r`: **0.0769**.
+## Chart Colors and Lines Meaning
+- **Blue:** Value >= 0 (positive value or upward direction).
+- **Red:** Value < 0 (negative value or downward direction).
+- **Thick Black Horizontal Line:** Zero (`0.000`) baseline.
+- **Light Gray Lines & Area:** Gridlines and inner plotting area on a clean white background.
 
 ## One-Sentence Summary
-Reaction shock mean (-0.005476) and median (-0.001031) sit very close to zero, with weak correlation against PE ratio (r = 0.0769).
+Reaction shock mean (-0.005476) and median (-0.001031) stay close to zero, with weak correlation against PE ratio (r = 0.0769).
 
-**Confidence Level:** Low-Medium (direct analyst consensus estimates and revision history tables were not available in local files).
-
-
-## Question Conclusion
-Conclusion for Question 7: Average and middle (`Median`) reaction values stay very close to zero, showing no strong one-sided shift in the cross-sectional data.
-
-## Chart Colors and Lines Meaning (Plain Language, No Abbreviations)
-
-- **Blue:** Shows a value above zero (`0.000`), meaning a positive value or upward direction.
-- **Red:** Shows a value below zero (`0.000`), meaning a negative value or downward direction.
-- **Thick Black Horizontal Line:** Marks the zero (`0.000`) baseline between positive and negative values.
-- **Light Gray Horizontal Lines:** Help compare each bar height against the numbers on the left axis.
-- **Light Gray Chart Area:** The inner plotting area where all bars and lines are drawn.
-- **White Outer Background:** Keeps the chart clean and easy to read.
-
-## How Calculations Were Performed
-
-1. **Data Cleaning and Preparation:** Company codes, names, market segments, market capitalization, share price, trading volume, profitability percentage, valuation ratio, daily return, price volatility, and derived indicators across **167 semiconductor companies** were checked and cleaned so missing or invalid numbers did not break calculations.
-2. **Relationship and Rank Checks:** Pairwise relationships were measured using straight-line correlation and rank-order correlation (`1st` to `167th` rank) so extreme company values do not distort the overall pattern.
-3. **Group and Share Comparisons:** Companies were ranked by market size, concentration and leading-firm shares were calculated, and weighted vs. unweighted group averages were compared.
-4. **Conclusion and Confidence Rating:** Clear findings, one-sentence summaries, and confidence levels based on data availability were recorded for every question.
+**Confidence Level:** Low-Medium (direct analyst consensus estimates and revision tables were not present in local files).

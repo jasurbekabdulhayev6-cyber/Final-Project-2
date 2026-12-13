@@ -2,36 +2,27 @@
 
 **Question:** Were companies with higher debt ratios more volatile within the sector?
 
-## Calculation Method and Formula
-- Association of `proxy_debt_valuation_load` with `return_volatility` and `roe_pct` via `Pearson r` and `Spearman rho`.
+## Files in This Question Folder
+- Python code: [`q8_analysis.py`](q8_analysis.py)
+- Metrics JSON: [`q8_metrics.json`](q8_metrics.json)
+- Metrics CSV: [`q8_table.csv`](q8_table.csv)
+- Chart 1: [`q8_chart_1_debt_correlations.svg`](q8_chart_1_debt_correlations.svg)
+- Chart 2: [`q8_chart_2_volatility_profile.svg`](q8_chart_2_volatility_profile.svg)
 
-## Chart and Results
-- Chart file: [`../question_8/q8_debt_load_and_volatility.svg`](../question_8/q8_debt_load_and_volatility.svg)
+## Calculated Metrics
+| Metric | Value |
+|---|---:|
+| `pearson_debt_volat` | -0.021210 |
+| `spearman_debt_volat` | -0.021375 |
+| `pearson_debt_roe` | -0.756348 |
 
-- `Debt` vs `Volatility`: Pearson `r = -0.0212`, Spearman `rho = -0.0214`.
-- `Debt` vs `ROE`: Pearson `r = -0.7563`.
+## Chart Colors and Lines Meaning
+- **Blue:** Value >= 0 (positive value or upward direction).
+- **Red:** Value < 0 (negative value or downward direction).
+- **Thick Black Horizontal Line:** Zero (`0.000`) baseline.
+- **Light Gray Lines & Area:** Gridlines and inner plotting area on a clean white background.
 
 ## One-Sentence Summary
-Debt/capital load shows low direct correlation with return volatility (r = -0.0212) but a strong negative correlation with return on equity (r = -0.7563).
+Debt/capital load has weak direct correlation with volatility (r = -0.0212) and strong negative correlation with ROE (r = -0.7563).
 
-**Confidence Level:** Medium (uses `proxy_debt_valuation_load` as a derived proxy in place of a direct balance-sheet debt ratio column).
-
-
-## Question Conclusion
-Conclusion for Question 8: Heavier capital and debt load aligns with lower return on equity, showing a trade-off between financial load and profit return.
-
-## Chart Colors and Lines Meaning (Plain Language, No Abbreviations)
-
-- **Blue:** Shows a value above zero (`0.000`), meaning a positive value or upward direction.
-- **Red:** Shows a value below zero (`0.000`), meaning a negative value or downward direction.
-- **Thick Black Horizontal Line:** Marks the zero (`0.000`) baseline between positive and negative values.
-- **Light Gray Horizontal Lines:** Help compare each bar height against the numbers on the left axis.
-- **Light Gray Chart Area:** The inner plotting area where all bars and lines are drawn.
-- **White Outer Background:** Keeps the chart clean and easy to read.
-
-## How Calculations Were Performed
-
-1. **Data Cleaning and Preparation:** Company codes, names, market segments, market capitalization, share price, trading volume, profitability percentage, valuation ratio, daily return, price volatility, and derived indicators across **167 semiconductor companies** were checked and cleaned so missing or invalid numbers did not break calculations.
-2. **Relationship and Rank Checks:** Pairwise relationships were measured using straight-line correlation and rank-order correlation (`1st` to `167th` rank) so extreme company values do not distort the overall pattern.
-3. **Group and Share Comparisons:** Companies were ranked by market size, concentration and leading-firm shares were calculated, and weighted vs. unweighted group averages were compared.
-4. **Conclusion and Confidence Rating:** Clear findings, one-sentence summaries, and confidence levels based on data availability were recorded for every question.
+**Confidence Level:** Medium (uses `proxy_debt_valuation_load` in place of a direct balance-sheet debt ratio column).

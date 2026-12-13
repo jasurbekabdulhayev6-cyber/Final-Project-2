@@ -1,0 +1,19 @@
+{
+  "question_number": 5,
+  "title": "Operating Profitability and Stock Returns",
+  "question": "Did companies with higher or rising margins within the sector deliver higher returns?",
+  "charts": [
+    "q5_chart_1_roe_links.svg",
+    "q5_chart_2_roe_quantiles.svg",
+    "q5_chart_3_roe_curve.svg"
+  ],
+  "python_script": "q5_analysis.py",
+  "metrics": {
+    "pearson_roe_pe": 0.9975415600102048,
+    "spearman_roe_pe": 1.0,
+    "pearson_roe_mcap": -0.7864914726168556,
+    "roe_median_pct": 16.54975
+  },
+  "one_sentence_summary": "Return on equity correlates positively with valuation multiple (Pearson r = 0.9975, Spearman rho = 1.0000) and negatively with market cap (r = -0.7865).",
+  "confidence_level": "Medium (uses panel `ROE` and `PE`; dedicated operating margin time series and `E` flags were not separately stored)."
+}

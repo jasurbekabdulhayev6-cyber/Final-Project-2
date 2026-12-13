@@ -1,0 +1,17 @@
+{
+  "question_number": 8,
+  "title": "Debt Load and Price Volatility",
+  "question": "Were companies with higher debt ratios more volatile within the sector?",
+  "charts": [
+    "q8_chart_1_debt_correlations.svg",
+    "q8_chart_2_volatility_profile.svg"
+  ],
+  "python_script": "q8_analysis.py",
+  "metrics": {
+    "pearson_debt_volat": -0.021209822190124104,
+    "spearman_debt_volat": -0.0213754934193575,
+    "pearson_debt_roe": -0.756348022611724
+  },
+  "one_sentence_summary": "Debt/capital load has weak direct correlation with volatility (r = -0.0212) and strong negative correlation with ROE (r = -0.7563).",
+  "confidence_level": "Medium (uses `proxy_debt_valuation_load` in place of a direct balance-sheet debt ratio column)."
+}

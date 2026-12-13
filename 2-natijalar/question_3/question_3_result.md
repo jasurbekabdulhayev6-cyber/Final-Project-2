@@ -2,37 +2,30 @@
 
 **Question:** How strongly do semiconductor companies move together with each other and with the broader market?
 
-## Calculation Method and Formula
-- Correlations: `Pearson r` and `Spearman rho`.
-- Sub-groups: memory/leader group (`n={len(mem_firms)}`) vs. equipment/materials group (`n={len(eqp_firms)}`).
+## Files in This Question Folder
+- Python code: [`q3_analysis.py`](q3_analysis.py)
+- Metrics JSON: [`q3_metrics.json`](q3_metrics.json)
+- Metrics CSV: [`q3_table.csv`](q3_table.csv)
+- Chart 1: [`q3_chart_1_correlations.svg`](q3_chart_1_correlations.svg)
+- Chart 2: [`q3_chart_2_subgroups.svg`](q3_chart_2_subgroups.svg)
+- Chart 3: [`q3_chart_3_subgroup_paths.svg`](q3_chart_3_subgroup_paths.svg)
 
-## Chart and Results
-- Chart file: [`../question_3/q3_comovement_correlations.svg`](../question_3/q3_comovement_correlations.svg)
+## Calculated Metrics
+| Metric | Value |
+|---|---:|
+| `pearson_mcap_logvol` | 0.986678 |
+| `spearman_mcap_logvol` | 1.000000 |
+| `pearson_mcap_ret` | -0.088455 |
+| `mem_group_ret_pct` | 0.670858 |
+| `eqp_group_ret_pct` | -0.058250 |
 
-- Memory/leader group (`55` firms) mean return: **0.6709%**.
-- Equipment/materials group (`56` firms) mean return: **-0.0583%**.
+## Chart Colors and Lines Meaning
+- **Blue:** Value >= 0 (positive value or upward direction).
+- **Red:** Value < 0 (negative value or downward direction).
+- **Thick Black Horizontal Line:** Zero (`0.000`) baseline.
+- **Light Gray Lines & Area:** Gridlines and inner plotting area on a clean white background.
 
 ## One-Sentence Summary
-Market size and trading volume intensity show a strong positive link (Pearson r = 0.9867, Spearman rho = 1.0000), whereas daily returns show weak correlation with market size (r = -0.0885).
+Market size and volume intensity move strongly together (Pearson r = 0.9867, Spearman rho = 1.0000), while daily return correlation with market cap is weak (r = -0.0885).
 
-**Confidence Level:** Medium (cross-sectional panel evaluation; daily `date x code` heatmaps and 60-day rolling windows require full multi-day return matrices).
-
-
-## Question Conclusion
-Conclusion for Question 3: Company size and trading activity move strongly together, while daily returns also reflect individual company differences.
-
-## Chart Colors and Lines Meaning (Plain Language, No Abbreviations)
-
-- **Blue:** Shows a value above zero (`0.000`), meaning a positive value or upward direction.
-- **Red:** Shows a value below zero (`0.000`), meaning a negative value or downward direction.
-- **Thick Black Horizontal Line:** Marks the zero (`0.000`) baseline between positive and negative values.
-- **Light Gray Horizontal Lines:** Help compare each bar height against the numbers on the left axis.
-- **Light Gray Chart Area:** The inner plotting area where all bars and lines are drawn.
-- **White Outer Background:** Keeps the chart clean and easy to read.
-
-## How Calculations Were Performed
-
-1. **Data Cleaning and Preparation:** Company codes, names, market segments, market capitalization, share price, trading volume, profitability percentage, valuation ratio, daily return, price volatility, and derived indicators across **167 semiconductor companies** were checked and cleaned so missing or invalid numbers did not break calculations.
-2. **Relationship and Rank Checks:** Pairwise relationships were measured using straight-line correlation and rank-order correlation (`1st` to `167th` rank) so extreme company values do not distort the overall pattern.
-3. **Group and Share Comparisons:** Companies were ranked by market size, concentration and leading-firm shares were calculated, and weighted vs. unweighted group averages were compared.
-4. **Conclusion and Confidence Rating:** Clear findings, one-sentence summaries, and confidence levels based on data availability were recorded for every question.
+**Confidence Level:** Medium (cross-sectional panel; full `date x code` daily matrices and 60-day rolling windows would measure crisis-day correlation shifts).

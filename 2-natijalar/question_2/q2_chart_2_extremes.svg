@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1350" height="530" viewBox="0 0 1350 530">
+<rect x="0" y="0" width="1350" height="530" fill="#ffffff"/>
+<text x="95" y="32" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#111827">Q2 Chart 2: Top-3 vs Bottom-3 Return Extremes (%)</text>
+<text x="95" y="54" font-family="Arial, sans-serif" font-size="12" fill="#4b5563">Spread across firms | Axis: Return (%)</text>
+<rect x="95" y="82" width="1205" height="323" fill="#fafafa" stroke="#d1d5db" stroke-width="1"/>
+<line x1="95" y1="82.0" x2="1300" y2="82.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="83" y="86.0" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#374151">13.862</text>
+<line x1="95" y1="162.8" x2="1300" y2="162.8" stroke="#e5e7eb" stroke-width="1"/>
+<text x="83" y="166.8" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#374151">6.889</text>
+<line x1="95" y1="243.5" x2="1300" y2="243.5" stroke="#e5e7eb" stroke-width="1"/>
+<text x="83" y="247.5" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#374151">-0.084</text>
+<line x1="95" y1="324.2" x2="1300" y2="324.2" stroke="#e5e7eb" stroke-width="1"/>
+<text x="83" y="328.2" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#374151">-7.056</text>
+<line x1="95" y1="405.0" x2="1300" y2="405.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="83" y="409.0" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#374151">-14.029</text>
+<line x1="95" y1="242.5" x2="1300" y2="242.5" stroke="#111827" stroke-width="1.8"/>
+<rect x="158.4" y="242.5" width="74.0" height="141.3" rx="4" fill="#dc2626"/>
+<text x="195.4" y="398.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#111827">-12.1993</text>
+<text x="195.4" y="431" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#1f2937"></text>
+<rect x="359.2" y="242.5" width="74.0" height="138.2" rx="4" fill="#dc2626"/>
+<text x="396.2" y="395.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#111827">-11.9369</text>
+<text x="396.2" y="431" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#1f2937"></text>
+<rect x="560.1" y="242.5" width="74.0" height="135.2" rx="4" fill="#dc2626"/>
+<text x="597.1" y="392.7" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#111827">-11.6746</text>
+<text x="597.1" y="431" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#1f2937"></text>
+<rect x="760.9" y="109.0" width="74.0" height="133.6" rx="4" fill="#1d4ed8"/>
+<text x="797.9" y="102.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#111827">11.5323</text>
+<text x="797.9" y="431" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#1f2937"></text>
+<rect x="961.8" y="106.0" width="74.0" height="136.6" rx="4" fill="#1d4ed8"/>
+<text x="998.8" y="99.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#111827">11.7931</text>
+<text x="998.8" y="431" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#1f2937"></text>
+<rect x="1162.6" y="102.9" width="74.0" height="139.6" rx="4" fill="#1d4ed8"/>
+<text x="1199.6" y="96.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#111827">12.0540</text>
+<text x="1199.6" y="431" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#1f2937"></text>
+<rect x="95" y="492" width="14" height="14" rx="2" fill="#1d4ed8"/>
+<text x="115" y="503" font-family="Arial, sans-serif" font-size="11" fill="#111827">Blue: Value &gt;= 0 (Positive / Upward)</text>
+<rect x="345" y="492" width="14" height="14" rx="2" fill="#dc2626"/>
+<text x="365" y="503" font-family="Arial, sans-serif" font-size="11" fill="#111827">Red: Value &lt; 0 (Negative / Downward)</text>
+</svg>

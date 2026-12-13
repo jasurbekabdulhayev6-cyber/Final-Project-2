@@ -1,0 +1,19 @@
+{
+  "question_number": 4,
+  "title": "Volume Spikes and Subsequent Price Action",
+  "question": "What happens to semiconductor stock prices after a sharp volume spike, and does it differ from the market?",
+  "charts": [
+    "q4_chart_1_spike_vs_base.svg",
+    "q4_chart_2_spike_counts.svg",
+    "q4_chart_3_volume_profile.svg"
+  ],
+  "python_script": "q4_analysis.py",
+  "metrics": {
+    "spike_count": 27.0,
+    "spike_avg_ret_pct": -1.0725814814814816,
+    "base_avg_ret_pct": -0.04295628742514974,
+    "pearson_vol_volat": -0.018059991323048426
+  },
+  "one_sentence_summary": "High-volume firms (>=1.5 SD, n=27) show an average return of -1.0726% versus -0.0430% overall, with low volume-to-volatility correlation (r = -0.0181).",
+  "confidence_level": "Medium (panel cross-section used; exact `shift(1)` spike detection and `+5/+10/+20` day forward windows require full daily series)."
+}

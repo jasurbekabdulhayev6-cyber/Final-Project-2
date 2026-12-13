@@ -2,37 +2,29 @@
 
 **Question:** What happens to semiconductor stock prices after a sharp volume spike, and does it differ from the market?
 
-## Calculation Method and Formula
-- Spike rule: volume intensity `>= 1.5` standard deviations above mean (`n={len(spikes)}` firms).
-- Comparison: high-volume spike firms vs. full panel baseline.
+## Files in This Question Folder
+- Python code: [`q4_analysis.py`](q4_analysis.py)
+- Metrics JSON: [`q4_metrics.json`](q4_metrics.json)
+- Metrics CSV: [`q4_table.csv`](q4_table.csv)
+- Chart 1: [`q4_chart_1_spike_vs_base.svg`](q4_chart_1_spike_vs_base.svg)
+- Chart 2: [`q4_chart_2_spike_counts.svg`](q4_chart_2_spike_counts.svg)
+- Chart 3: [`q4_chart_3_volume_profile.svg`](q4_chart_3_volume_profile.svg)
 
-## Chart and Results
-- Chart file: [`../question_4/q4_volume_spike_vs_base.svg`](../question_4/q4_volume_spike_vs_base.svg)
+## Calculated Metrics
+| Metric | Value |
+|---|---:|
+| `spike_count` | 27.000000 |
+| `spike_avg_ret_pct` | -1.072581 |
+| `base_avg_ret_pct` | -0.042956 |
+| `pearson_vol_volat` | -0.018060 |
 
-- High-volume spike firms: **27**.
-- Spike average return: **-1.0726%**; Baseline average return: **-0.0430%**.
+## Chart Colors and Lines Meaning
+- **Blue:** Value >= 0 (positive value or upward direction).
+- **Red:** Value < 0 (negative value or downward direction).
+- **Thick Black Horizontal Line:** Zero (`0.000`) baseline.
+- **Light Gray Lines & Area:** Gridlines and inner plotting area on a clean white background.
 
 ## One-Sentence Summary
-High-volume firms (>=1.5 SD) show a different average return (-1.0726%) from the panel baseline (-0.0430%), while volume-to-volatility correlation is low (r = -0.0181).
+High-volume firms (>=1.5 SD, n=27) show an average return of -1.0726% versus -0.0430% overall, with low volume-to-volatility correlation (r = -0.0181).
 
-**Confidence Level:** Medium (panel cross-section used; exact event-day `shift(1)` and `+5/+10/+20` day forward windows require full daily time series).
-
-
-## Question Conclusion
-Conclusion for Question 4: High-volume firms differ from the overall average, although higher volume does not automatically create higher price swings on its own.
-
-## Chart Colors and Lines Meaning (Plain Language, No Abbreviations)
-
-- **Blue:** Shows a value above zero (`0.000`), meaning a positive value or upward direction.
-- **Red:** Shows a value below zero (`0.000`), meaning a negative value or downward direction.
-- **Thick Black Horizontal Line:** Marks the zero (`0.000`) baseline between positive and negative values.
-- **Light Gray Horizontal Lines:** Help compare each bar height against the numbers on the left axis.
-- **Light Gray Chart Area:** The inner plotting area where all bars and lines are drawn.
-- **White Outer Background:** Keeps the chart clean and easy to read.
-
-## How Calculations Were Performed
-
-1. **Data Cleaning and Preparation:** Company codes, names, market segments, market capitalization, share price, trading volume, profitability percentage, valuation ratio, daily return, price volatility, and derived indicators across **167 semiconductor companies** were checked and cleaned so missing or invalid numbers did not break calculations.
-2. **Relationship and Rank Checks:** Pairwise relationships were measured using straight-line correlation and rank-order correlation (`1st` to `167th` rank) so extreme company values do not distort the overall pattern.
-3. **Group and Share Comparisons:** Companies were ranked by market size, concentration and leading-firm shares were calculated, and weighted vs. unweighted group averages were compared.
-4. **Conclusion and Confidence Rating:** Clear findings, one-sentence summaries, and confidence levels based on data availability were recorded for every question.
+**Confidence Level:** Medium (panel cross-section used; exact `shift(1)` spike detection and `+5/+10/+20` day forward windows require full daily series).
