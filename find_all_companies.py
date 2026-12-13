@@ -2,7 +2,6 @@
 import json
 import os
 
-# 1. Q2 fayllaridan Top-30 eslatmasini olib tashlash
 q2_json = "q2_sector_return_gap/outputs/q2_complete_summary.json"
 q2_md = "q2_sector_return_gap/outputs/Q2_DEFINITION_AND_REPORT.md"
 
@@ -20,7 +19,6 @@ if os.path.exists(q2_md):
     txt = txt.replace("; Q1 Top-30 union n=4, mean abs move 11.5", "")
     open(q2_md, "w", encoding="utf-8").write(txt)
 
-# 2. Butun kompaniyalar bazasi qaysi fayllarda borligini aniqlash
 roots = [
     r"C:\Users\ABDURASUL_PC\Final-Project-GitHub",
     r"C:\Users\ABDURASUL_PC\stat-consulting-final",
