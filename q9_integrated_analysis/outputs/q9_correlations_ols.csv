@@ -1,0 +1,7 @@
+﻿pair,n,pearson_r,r2,slope,intercept
+close vs market_cap_b,7,0.984189,0.968628,0.559386,25.856225
+market_cap_b vs pe_ratio,7,0.992935,0.98592,0.172413,1.827432
+roe_pct vs pe_ratio,7,0.984154,0.968559,1.096126,6.135633
+daily_return vs market_cap_b,7,0.880022,0.77444,1095.536736,110.60495
+daily_return vs pe_ratio,7,0.850305,0.723018,183.804412,20.912437
+close vs roe_pct,100,0.167601,0.02809,0.010675,13.032257

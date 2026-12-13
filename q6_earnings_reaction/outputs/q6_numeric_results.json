@@ -1,0 +1,59 @@
+{
+  "question_id": "Q6",
+  "title": "Q6: Sector Dispersion (Mean vs Std) & Return Volatility Dynamics",
+  "status": "q6_individual_numeric_analysis_completed",
+  "scope": {
+    "focus_sector": "Semiconductors and semiconductor equipment",
+    "semiconductor_firms": 167,
+    "total_catalog_companies": 4836,
+    "share_pct": 3.4533
+  },
+  "metrics_summary": {
+    "daily_return": {
+      "count": 2880.0,
+      "mean": -0.00029942430555555553,
+      "std": 0.023842786798251518,
+      "min": -0.121993,
+      "25%": -0.01310875,
+      "50%": -0.0001585,
+      "75%": 0.01228275,
+      "max": 0.12054
+    },
+    "close": {
+      "count": 2880.0,
+      "mean": 138.1111209375,
+      "std": 95.79244312801413,
+      "min": 19.273,
+      "25%": 56.44565,
+      "50%": 114.17405,
+      "75%": 191.0691,
+      "max": 486.9908
+    }
+  },
+  "empirical_relationships": [
+    {
+      "pair": "mean vs std",
+      "n": 6,
+      "pearson_r": 0.288821,
+      "r2": 0.083418,
+      "slope": 0.025448,
+      "intercept": 0.023804
+    },
+    {
+      "pair": "daily_return vs close",
+      "n": 7,
+      "pearson_r": 0.858473,
+      "r2": 0.736976,
+      "slope": 1880.297255,
+      "intercept": 151.738696
+    },
+    {
+      "pair": "daily_return vs roe_pct",
+      "n": 7,
+      "pearson_r": 0.921084,
+      "r2": 0.848395,
+      "slope": 178.765366,
+      "intercept": 13.447534
+    }
+  ]
+}

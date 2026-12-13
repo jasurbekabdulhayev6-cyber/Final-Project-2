@@ -1,0 +1,87 @@
+{
+  "question_id": "Q7",
+  "title": "Q7: Daily Return vs PE Ratio, ROE & Market Cap Correlation Matrix",
+  "status": "q7_individual_numeric_analysis_completed",
+  "scope": {
+    "focus_sector": "Semiconductors and semiconductor equipment",
+    "semiconductor_firms": 167,
+    "total_catalog_companies": 4836,
+    "share_pct": 3.4533
+  },
+  "metrics_summary": {
+    "daily_return": {
+      "count": 2880.0,
+      "mean": -0.00029942430555555553,
+      "std": 0.023842786798251518,
+      "min": -0.121993,
+      "25%": -0.01310875,
+      "50%": -0.0001585,
+      "75%": 0.01228275,
+      "max": 0.12054
+    },
+    "pe_ratio": {
+      "count": 2880.0,
+      "mean": 21.64717673611111,
+      "std": 8.95798376450068,
+      "min": 4.0,
+      "25%": 15.463750000000001,
+      "50%": 21.532,
+      "75%": 27.564500000000002,
+      "max": 51.101
+    },
+    "roe_pct": {
+      "count": 2880.0,
+      "mean": 14.58968125,
+      "std": 6.043305871974336,
+      "min": -5.952,
+      "25%": 10.718250000000001,
+      "50%": 14.545,
+      "75%": 18.554499999999997,
+      "max": 39.407
+    },
+    "market_cap_b": {
+      "count": 2880.0,
+      "mean": 109.11716329861112,
+      "std": 61.58031285662925,
+      "min": 14.6646,
+      "25%": 71.717275,
+      "50%": 102.4816,
+      "75%": 147.14175,
+      "max": 290.6542
+    }
+  },
+  "empirical_relationships": [
+    {
+      "pair": "daily_return vs pe_ratio",
+      "n": 4,
+      "pearson_r": -0.37936,
+      "r2": 0.143914,
+      "slope": -0.380524,
+      "intercept": 0.342353
+    },
+    {
+      "pair": "daily_return vs roe_pct",
+      "n": 4,
+      "pearson_r": -0.348956,
+      "r2": 0.12177,
+      "slope": -0.348595,
+      "intercept": 0.337289
+    },
+    {
+      "pair": "daily_return vs market_cap_b",
+      "n": 4,
+      "pearson_r": -0.283734,
+      "r2": 0.080505,
+      "slope": -0.279726,
+      "intercept": 0.329971
+    },
+    {
+      "pair": "roe_pct vs pe_ratio",
+      "n": 4,
+      "pearson_r": -0.328509,
+      "r2": 0.107918,
+      "slope": -0.329857,
+      "intercept": 0.32979
+    }
+  ]
+}

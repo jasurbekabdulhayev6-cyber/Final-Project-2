@@ -1,0 +1,4 @@
+﻿pair,n,pearson_r,r2,slope,intercept
+mean vs std,6,0.288821,0.083418,0.025448,0.023804
+daily_return vs close,7,0.858473,0.736976,1880.297255,151.738696
+daily_return vs roe_pct,7,0.921084,0.848395,178.765366,13.447534

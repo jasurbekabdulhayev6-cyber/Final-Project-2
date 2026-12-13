@@ -1,0 +1,87 @@
+{
+  "question_id": "Q5",
+  "title": "Q5: Profitability (ROE) vs Valuation (PE Ratio), Price (Close) & Market Cap",
+  "status": "q5_individual_numeric_analysis_completed",
+  "scope": {
+    "focus_sector": "Semiconductors and semiconductor equipment",
+    "semiconductor_firms": 167,
+    "total_catalog_companies": 4836,
+    "share_pct": 3.4533
+  },
+  "metrics_summary": {
+    "roe_pct": {
+      "count": 2880.0,
+      "mean": 14.58968125,
+      "std": 6.043305871974336,
+      "min": -5.952,
+      "25%": 10.718250000000001,
+      "50%": 14.545,
+      "75%": 18.554499999999997,
+      "max": 39.407
+    },
+    "pe_ratio": {
+      "count": 2880.0,
+      "mean": 21.64717673611111,
+      "std": 8.95798376450068,
+      "min": 4.0,
+      "25%": 15.463750000000001,
+      "50%": 21.532,
+      "75%": 27.564500000000002,
+      "max": 51.101
+    },
+    "close": {
+      "count": 2880.0,
+      "mean": 138.1111209375,
+      "std": 95.79244312801413,
+      "min": 19.273,
+      "25%": 56.44565,
+      "50%": 114.17405,
+      "75%": 191.0691,
+      "max": 486.9908
+    },
+    "market_cap_b": {
+      "count": 2880.0,
+      "mean": 109.11716329861112,
+      "std": 61.58031285662925,
+      "min": 14.6646,
+      "25%": 71.717275,
+      "50%": 102.4816,
+      "75%": 147.14175,
+      "max": 290.6542
+    }
+  },
+  "empirical_relationships": [
+    {
+      "pair": "roe_pct vs pe_ratio",
+      "n": 7,
+      "pearson_r": 0.984154,
+      "r2": 0.968559,
+      "slope": 1.096126,
+      "intercept": 6.135633
+    },
+    {
+      "pair": "roe_pct vs close",
+      "n": 7,
+      "pearson_r": 0.938932,
+      "r2": 0.881593,
+      "slope": 10.596191,
+      "intercept": 9.204042
+    },
+    {
+      "pair": "market_cap_b vs roe_pct",
+      "n": 7,
+      "pearson_r": 0.981048,
+      "r2": 0.962455,
+      "slope": 0.152947,
+      "intercept": -3.435381
+    },
+    {
+      "pair": "close vs roe_pct",
+      "n": 100,
+      "pearson_r": 0.167601,
+      "r2": 0.02809,
+      "slope": 0.010675,
+      "intercept": 13.032257
+    }
+  ]
+}
