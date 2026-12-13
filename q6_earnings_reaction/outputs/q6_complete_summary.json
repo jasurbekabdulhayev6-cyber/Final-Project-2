@@ -1,24 +1,18 @@
 {
-  "question_en": "For the 167 companies in the Semiconductors and semiconductor equipment sector, how many trading days after an earnings announcement (when the earnings table updates) does price reaction stabilize across the [-10, +10] day window, and how do beat vs. miss reactions differ?",
+  "question_en": "For the 167 companies in the Semiconductors and semiconductor equipment sector, how many trading days after an earnings announcement (earnings table update) does price reaction stabilize across the [-10, +10] day window, and how do beat vs. miss paths behave?",
   "period": "2024-03-27 to 2026-09-02",
   "focus_sector": "Semiconductors and semiconductor equipment",
-  "sector_en_exact_count": 167,
-  "name_en_only_count": 73,
-  "total_keyword_matches_240": 240,
+  "companies_count": 167,
   "total_catalog_companies": 4836,
-  "focus_sector_share_pct": 3.4533,
-  "market_breakdown_167": {
+  "sector_share_pct": 3.4533,
+  "market_breakdown": {
     "KOSPI": 167
   },
-  "earnings_reaction_methodology": {
-    "event_definition": "Date when daily company earnings table changes (including E estimates)",
-    "window": "[-10d, +10d] cumulative return path around Day 0",
-    "comparisons": [
-      "beat vs. miss against estimates",
-      "pre-event vs. post-event drift"
-    ],
-    "data_caveat": "Underlying financial columns have missing/incomplete entries in raw logs; verify parsed table coverage before drawing firm return magnitudes."
-  },
+  "event_window_days": [
+    -10,
+    10
+  ],
+  "event_definition": "Trading day when company earnings table updates (including E estimates)",
   "all_167_semiconductor_companies": [
     {
       "code_str": "000660",

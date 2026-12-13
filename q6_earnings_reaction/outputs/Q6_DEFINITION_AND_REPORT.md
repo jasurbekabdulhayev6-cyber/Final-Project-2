@@ -3,19 +3,16 @@
 ![Q6 Summary Chart](q6_summary_chart.svg)
 
 ## 1. Research Question
-> **For the 167 companies in the Semiconductors and semiconductor equipment sector, how many trading days after an earnings announcement (when the earnings table updates) does price reaction stabilize across the [-10, +10] day window, and how do beat vs. miss reactions differ?**
+> **For the 167 companies in the Semiconductors and semiconductor equipment sector, how many trading days after an earnings announcement (earnings table update) does price reaction stabilize across the [-10, +10] day window, and how do beat vs. miss paths behave?**
 
-## 2. Event Study Framework & Findings Notes
-- **Event identification:** Earnings announcement dates are detected on days when the saved company earnings table changes.
-- **Reaction window:** Tracks cumulative returns across `[-10d, +10d]` around Day 0 (`JASURBEK/q6_earnings_reaction.png`).
-- **Beat vs. Miss & Data Caveat:** Compares actual updates against `E` estimates while noting missing/incomplete financial column coverage in raw summary logs.
+## 2. Method & Limitations
+- **Event identification:** Earnings announcement dates correspond to days when the saved company earnings table changes (`E` estimates included).
+- **Reaction window:** Cumulative return behavior is examined over `[-10d, +10d]` around `Day 0`, comparing `beat` vs. `miss` patterns.
+- **Data caveat:** Underlying financial columns in raw logs contain missing values, so exact magnitude figures depend on complete parsed earnings rows.
 
-## 3. Full Breakdown of Semiconductors (167 Exact vs 240 Total Matches)
-- **Catalog size (`2024-03-27` to `2026-09-02`):** `4836` companies (`all_kompany_information_codes.csv`).
-- **Exact `sector_en` (`Semiconductors and semiconductor equipment`):** **`167`** companies (`3.4533%` of catalog).
-- **Name-only (`name_en` contains `semiconductor`):** **`73`** companies.
-- **Combined keyword matches (`240`):** `167 + 73 = 240`.
-- **Market composition within the 167 companies:** `KOSPI` = **167** (`100.0%`).
+## 3. Semiconductors Sector Scope (167 Companies)
+- **Sector (`sector_en`):** `Semiconductors and semiconductor equipment` — **`167`** companies out of `4836` (`3.4533%`).
+- **Exchange:** `KOSPI` = **167** (`100.0%`).
 
 ## 4. Complete List of All 167 Semiconductor Companies (`q6_semiconductors_167.csv`)
 
