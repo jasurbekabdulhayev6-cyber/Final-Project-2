@@ -1,0 +1,1532 @@
+{
+  "question_en": "Across the 167 companies in the Semiconductors and semiconductor equipment sector, how large and dispersed are earnings estimate errors (E vs. actual), how were quarterly estimates revised in the months prior to announcement, and do errors lean systematically in one direction (BEAT, MISS, or IN_LINE)?",
+  "period": "2024-03-27 to 2026-09-02",
+  "focus_sector": "Semiconductors and semiconductor equipment",
+  "companies_count": 167,
+  "total_catalog_companies": 4836,
+  "sector_share_pct": 3.4533,
+  "market_breakdown": {
+    "KOSPI": 167
+  },
+  "estimate_error_framework": {
+    "lookback_days": 90,
+    "functions": [
+      "compute_estimate_errors",
+      "sector_estimate_error_summary",
+      "analyze_estimate_revisions"
+    ],
+    "metrics": [
+      "error",
+      "error_pct",
+      "beat_rate",
+      "miss_rate",
+      "inline_rate"
+    ],
+    "empirical_output_status": "Analysis functions defined in src/compute/earnings_analysis.py; no precomputed empirical error/revision CSV table found in repository files."
+  },
+  "all_167_semiconductor_companies": [
+    {
+      "code_str": "000660",
+      "name": "SK하이닉스",
+      "name_en": "SK Hynix",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "000990",
+      "name": "DB하이텍",
+      "name_en": "DB HiTek",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "003160",
+      "name": "디아이",
+      "name_en": "DI",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "005930",
+      "name": "삼성전자",
+      "name_en": "Samsung Electronics",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "005935",
+      "name": "삼성전자우",
+      "name_en": "Samsung Electronics",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "006200",
+      "name": "한국전자홀딩스",
+      "name_en": "Korea Electronic Holdings",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "011930",
+      "name": "신성이엔지",
+      "name_en": "Shinsung ENG",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "025560",
+      "name": "미래산업",
+      "name_en": "future industry",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "029460",
+      "name": "케이씨",
+      "name_en": "KC",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "042700",
+      "name": "한미반도체",
+      "name_en": "Hanmi Semiconductor",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "077500",
+      "name": "유니퀘스트",
+      "name_en": "Uniquest",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "092220",
+      "name": "KEC",
+      "name_en": "KEC",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "195870",
+      "name": "해성디에스",
+      "name_en": "Haeseong DS",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "281820",
+      "name": "케이씨텍",
+      "name_en": "KC Tech",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "402340",
+      "name": "SK스퀘어",
+      "name_en": "SK Square",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "005290",
+      "name": "동진쎄미켐",
+      "name_en": "Dongjin Semichem",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "024850",
+      "name": "HLB이노베이션",
+      "name_en": "HLB Innovation",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "030530",
+      "name": "원익홀딩스",
+      "name_en": "Wonik Holdings",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "031980",
+      "name": "피에스케이홀딩스",
+      "name_en": "PSK Holdings",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "032580",
+      "name": "피델릭스",
+      "name_en": "Fidelix",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "033160",
+      "name": "엠케이전자",
+      "name_en": "MK Electronics",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "033170",
+      "name": "시그네틱스",
+      "name_en": "Signetics",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "033640",
+      "name": "네패스",
+      "name_en": "nepes",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "036200",
+      "name": "유니셈",
+      "name_en": "Unisem",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "036540",
+      "name": "SFA반도체",
+      "name_en": "SFA Semiconductor",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "036810",
+      "name": "에프에스티",
+      "name_en": "FST",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "036930",
+      "name": "주성엔지니어링",
+      "name_en": "Jusung Engineering",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "039030",
+      "name": "이오테크닉스",
+      "name_en": "EO Technics",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "039440",
+      "name": "에스티아이",
+      "name_en": "STI",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "045300",
+      "name": "성우테크론",
+      "name_en": "Seongwoo Techron",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "050090",
+      "name": "비케이홀딩스",
+      "name_en": "BK Holdings",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "052860",
+      "name": "아이앤씨",
+      "name_en": "I&C",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "052900",
+      "name": "KX하이텍",
+      "name_en": "KX Hitech",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "053610",
+      "name": "프로텍",
+      "name_en": "Protech",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "054450",
+      "name": "텔레칩스",
+      "name_en": "telechips",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "054940",
+      "name": "엑사이엔씨",
+      "name_en": "Excinc",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "058470",
+      "name": "리노공업",
+      "name_en": "Reno Industry",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "059090",
+      "name": "미코",
+      "name_en": "Miko",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "059120",
+      "name": "아진엑스텍",
+      "name_en": "AJINXTECH",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "061970",
+      "name": "LB세미콘",
+      "name_en": "LB Semicon",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "064290",
+      "name": "인텍플러스",
+      "name_en": "Intech Plus",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "064520",
+      "name": "테크엘",
+      "name_en": "techel",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "064760",
+      "name": "티씨케이",
+      "name_en": "TCK",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "066310",
+      "name": "큐에스아이",
+      "name_en": "QSI",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "067310",
+      "name": "하나마이크론",
+      "name_en": "Hana Micron",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "071280",
+      "name": "로체시스템즈",
+      "name_en": "Roche Systems",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "074600",
+      "name": "원익QnC",
+      "name_en": "Wonik QnC",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "077360",
+      "name": "덕산하이메탈",
+      "name_en": "Deoksan High Metal",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "078350",
+      "name": "한양디지텍",
+      "name_en": "Hanyang Digitech",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "079370",
+      "name": "제우스",
+      "name_en": "Zeus",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "080220",
+      "name": "제주반도체",
+      "name_en": "Jeju Semiconductor",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "080520",
+      "name": "오디텍",
+      "name_en": "ODTECH",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "080580",
+      "name": "오킨스전자",
+      "name_en": "Aukins Electronics",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "082270",
+      "name": "젬백스",
+      "name_en": "Gemvax",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "083310",
+      "name": "엘오티베큠",
+      "name_en": "LOT Vacuum",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "083450",
+      "name": "GST",
+      "name_en": "GST",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "084370",
+      "name": "유진테크",
+      "name_en": "Eugene Tech",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "086390",
+      "name": "유니테스트",
+      "name_en": "Unitest",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "087600",
+      "name": "픽셀플러스",
+      "name_en": "Pixel Plus",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "089030",
+      "name": "테크윙",
+      "name_en": "tech wing",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "089530",
+      "name": "에이티세미콘",
+      "name_en": "AT Semicon",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "089790",
+      "name": "제이티",
+      "name_en": "JT",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "089890",
+      "name": "코세스",
+      "name_en": "coseth",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "089970",
+      "name": "에이피티씨",
+      "name_en": "APTC",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "092070",
+      "name": "디엔에프",
+      "name_en": "DNF",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "092870",
+      "name": "엑시콘",
+      "name_en": "Exicon",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "093520",
+      "name": "매커스",
+      "name_en": "Macus",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "093640",
+      "name": "케이알엠",
+      "name_en": "KRM",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "094170",
+      "name": "동운아나텍",
+      "name_en": "Dongwoon Anatech",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "094360",
+      "name": "칩스앤미디어",
+      "name_en": "Chips and Media",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "095340",
+      "name": "ISC",
+      "name_en": "ISC",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "095610",
+      "name": "테스",
+      "name_en": "tess",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "096610",
+      "name": "알에프세미",
+      "name_en": "RF Semi",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "097800",
+      "name": "윈팩",
+      "name_en": "winpack",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "098120",
+      "name": "마이크로컨텍솔",
+      "name_en": "micro contact sole",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "101160",
+      "name": "월덱스",
+      "name_en": "Waldex",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "101400",
+      "name": "엔시트론",
+      "name_en": "Encitron",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "101490",
+      "name": "에스앤에스텍",
+      "name_en": "S&S Tech",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "102120",
+      "name": "어보브반도체",
+      "name_en": "Above Semiconductor",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "102710",
+      "name": "이엔에프테크놀로지",
+      "name_en": "ENF Technology",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "105330",
+      "name": "케이엔더블유",
+      "name_en": "K&W",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "112290",
+      "name": "와이씨켐",
+      "name_en": "YC Chem",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "114810",
+      "name": "한솔아이원스",
+      "name_en": "Hansol IONES",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "117670",
+      "name": "알파홀딩스",
+      "name_en": "Alpha Holdings",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "119830",
+      "name": "아이텍",
+      "name_en": "ITEC",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "122640",
+      "name": "예스티",
+      "name_en": "Yesty",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "123010",
+      "name": "아이윈플러스",
+      "name_en": "iWin Plus",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "131290",
+      "name": "티에스이",
+      "name_en": "TSE",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "131970",
+      "name": "두산테스나",
+      "name_en": "Doosan Tesna",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "136510",
+      "name": "스마트솔루션즈",
+      "name_en": "Smart Solutions",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "140070",
+      "name": "서플러스글로벌",
+      "name_en": "Surplus Global",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "142210",
+      "name": "유니트론텍",
+      "name_en": "Unitrontech",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "144960",
+      "name": "뉴파워프라즈마",
+      "name_en": "New Power Plasma",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "146320",
+      "name": "비씨엔씨",
+      "name_en": "BC&C",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "147760",
+      "name": "피엠티",
+      "name_en": "PMT",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "160980",
+      "name": "싸이맥스",
+      "name_en": "Cymax",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "166090",
+      "name": "하나머티리얼즈",
+      "name_en": "Hana Materials",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "170920",
+      "name": "엘티씨",
+      "name_en": "LTC",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "171010",
+      "name": "램테크놀러지",
+      "name_en": "RAM Technology",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "172670",
+      "name": "에이엘티",
+      "name_en": "ALT",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "183300",
+      "name": "코미코",
+      "name_en": "Comico",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "200470",
+      "name": "에이팩트",
+      "name_en": "Afact",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "200710",
+      "name": "에이디테크놀로지",
+      "name_en": "AD Technology",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "217190",
+      "name": "제너셈",
+      "name_en": "Genesem",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "217500",
+      "name": "러셀",
+      "name_en": "Russell",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "219130",
+      "name": "타이거일렉",
+      "name_en": "Tiger Electric",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "222160",
+      "name": "NPX",
+      "name_en": "NPX",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "224060",
+      "name": "더코디",
+      "name_en": "The Cody",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "227950",
+      "name": "엔투텍",
+      "name_en": "N2Tech",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "232140",
+      "name": "와이아이케이",
+      "name_en": "YIK",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "232680",
+      "name": "라온테크",
+      "name_en": "Raon Tech",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "240810",
+      "name": "원익IPS",
+      "name_en": "Wonik IPS",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "241770",
+      "name": "메카로",
+      "name_en": "To Mecca",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "241790",
+      "name": "오션브릿지",
+      "name_en": "Ocean Bridge",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "252990",
+      "name": "샘씨엔에스",
+      "name_en": "Sam C&S",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "253590",
+      "name": "네오셈",
+      "name_en": "neosem",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "254490",
+      "name": "미래반도체",
+      "name_en": "future semiconductor",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "264660",
+      "name": "씨앤지하이테크",
+      "name_en": "C&G Hi-Tech",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "303030",
+      "name": "지니틱스",
+      "name_en": "Genitics",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "306620",
+      "name": "네온테크",
+      "name_en": "neon tech",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "311320",
+      "name": "지오엘리먼트",
+      "name_en": "geoelement",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "319660",
+      "name": "피에스케이",
+      "name_en": "PSK",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "322310",
+      "name": "오로스테크놀로지",
+      "name_en": "Oros Technology",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "330860",
+      "name": "네패스아크",
+      "name_en": "Nepes Ark",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "348210",
+      "name": "넥스틴",
+      "name_en": "Nextin",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "355150",
+      "name": "코스텍시스",
+      "name_en": "costexis",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "356860",
+      "name": "티엘비",
+      "name_en": "TLB",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "357780",
+      "name": "솔브레인",
+      "name_en": "Soulbrain",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "365590",
+      "name": "하이딥",
+      "name_en": "high dip",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "376190",
+      "name": "LB루셈",
+      "name_en": "LB Lusem",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "382800",
+      "name": "지앤비에스 에코",
+      "name_en": "G&BS Eco",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "389020",
+      "name": "자람테크놀로지",
+      "name_en": "Jaram Technology",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "394280",
+      "name": "오픈엣지테크놀로지",
+      "name_en": "Open Edge Technology",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "396270",
+      "name": "넥스트칩",
+      "name_en": "Next Chip",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "396470",
+      "name": "워트",
+      "name_en": "wort",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "399720",
+      "name": "가온칩스",
+      "name_en": "Gaon Chips",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "402490",
+      "name": "그린리소스",
+      "name_en": "Green Resources",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "403870",
+      "name": "HPSP",
+      "name_en": "HPSP",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "405100",
+      "name": "큐알티",
+      "name_en": "QRT",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "412350",
+      "name": "레이저쎌",
+      "name_en": "Laser Cell",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "417500",
+      "name": "제이아이테크",
+      "name_en": "JI Tech",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "417840",
+      "name": "저스템",
+      "name_en": "Justem",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "418420",
+      "name": "라온텍",
+      "name_en": "Laontech",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "420770",
+      "name": "기가비스",
+      "name_en": "gigabis",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "424980",
+      "name": "마이크로투나노",
+      "name_en": "micro to nano",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "425040",
+      "name": "티이엠씨",
+      "name_en": "TEMC",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "425420",
+      "name": "티에프이",
+      "name_en": "TF",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "429270",
+      "name": "시지트로닉스",
+      "name_en": "Sigitronics",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "432720",
+      "name": "퀄리타스반도체",
+      "name_en": "Qualitas Semiconductor",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "440110",
+      "name": "파두",
+      "name_en": "fado",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "445090",
+      "name": "에이직랜드",
+      "name_en": "ASIC LAND",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "445180",
+      "name": "퓨릿",
+      "name_en": "Purit",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "451220",
+      "name": "아이엠티",
+      "name_en": "IMT",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "452160",
+      "name": "제이엔비",
+      "name_en": "J&B",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "452430",
+      "name": "사피엔반도체",
+      "name_en": "Sapien Semiconductor",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "323350",
+      "name": "다원넥스뷰",
+      "name_en": "Dawon Nex View",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "464500",
+      "name": "아이언디바이스",
+      "name_en": "iron device",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "482630",
+      "name": "삼양엔씨켐",
+      "name_en": "Samyang NCChem",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "212710",
+      "name": "아이에스티이",
+      "name_en": "IST",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "489500",
+      "name": "엘케이켐",
+      "name_en": "LK Chem",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "226590",
+      "name": "엠디바이스",
+      "name_en": "MD Device",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "234030",
+      "name": "싸이닉솔루션",
+      "name_en": "Cynic Solution",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "388210",
+      "name": "씨엠티엑스",
+      "name_en": "CMTX",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "950250",
+      "name": "테라뷰",
+      "name_en": "Terra view",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "490470",
+      "name": "세미파이브",
+      "name_en": "semi five",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "0017J0",
+      "name": "세미티에스",
+      "name_en": "Semits",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    },
+    {
+      "code_str": "0155E0",
+      "name": "해치텍",
+      "name_en": "Hatchtech",
+      "sector": "반도체와반도체장비",
+      "sector_en": "Semiconductors and semiconductor equipment",
+      "market": "KOSPI",
+      "market_en": "KOSPI"
+    }
+  ]
+}
