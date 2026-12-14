@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1220" height="980" viewBox="0 0 1220 980">
 <rect width="1220" height="980" fill="#ffffff"/>
 <text x="55" y="34" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#111827">Question 1 - Chart 1: Top-30 Companies Rank Change (Start vs. End)</text>
-<text x="55" y="56" font-family="Arial, sans-serif" font-size="12" fill="#4b5563">Shows rank movement from period start to period end among Top-30 semiconductor firms</text>
+<text x="55" y="56" font-family="Arial, sans-serif" font-size="12" fill="#4b5563">Shows how each of the Top-30 companies moved in rank from period start to period end</text>
 <line x1="310" y1="90" x2="310" y2="915" stroke="#111827" stroke-width="2.2"/>
 <line x1="880" y1="90" x2="880" y2="915" stroke="#111827" stroke-width="2.2"/>
 <text x="310" y="76" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#111827">Start of Period Rank</text>
@@ -156,7 +156,7 @@
 <circle cx="880" cy="915.0" r="4.2" fill="#16a34a"/>
 <text x="298" y="892.4" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#111827">Start #31: </text>
 <text x="892" y="919.0" text-anchor="start" font-family="Arial, sans-serif" font-size="11" fill="#111827">End #30:  (Up +1, 205.4B)</text>
-<text x="55" y="960" font-family="Arial, sans-serif" font-size="12" fill="#16a34a" font-weight="bold">Green = Moved Up</text>
-<text x="240" y="960" font-family="Arial, sans-serif" font-size="12" fill="#dc2626" font-weight="bold">Red = Moved Down</text>
-<text x="430" y="960" font-family="Arial, sans-serif" font-size="12" fill="#2563eb" font-weight="bold">Blue = Same Rank</text>
+<text x="55" y="960" font-family="Arial, sans-serif" font-size="12" fill="#16a34a" font-weight="bold">Green Line = Moved Up in Rank</text>
+<text x="275" y="960" font-family="Arial, sans-serif" font-size="12" fill="#dc2626" font-weight="bold">Red Line = Moved Down in Rank</text>
+<text x="505" y="960" font-family="Arial, sans-serif" font-size="12" fill="#2563eb" font-weight="bold">Blue Line = Kept Same Rank</text>
 </svg>
