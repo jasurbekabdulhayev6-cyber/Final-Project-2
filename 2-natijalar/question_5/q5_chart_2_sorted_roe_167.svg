@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="540" viewBox="0 0 1180 540">
+<rect width="1180" height="540" fill="#ffffff"/>
+<text x="98" y="32" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#111827">Question 5 - Chart 2: Profitability Curve Across All 167 Semiconductor Companies</text>
+<text x="98" y="54" font-family="Arial, sans-serif" font-size="12" fill="#4b5563">Median Return on Equity = 16.55% | Interquartile Spread = 10.18%</text>
+<rect x="98" y="84" width="1034" height="338" fill="#f9fafb" stroke="#d1d5db" stroke-width="1"/>
+<line x1="98" y1="84.0" x2="1132" y2="84.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="86" y="88.0" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#374151">42.850</text>
+<line x1="98" y1="151.6" x2="1132" y2="151.6" stroke="#e5e7eb" stroke-width="1"/>
+<text x="86" y="155.6" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#374151">35.735</text>
+<line x1="98" y1="219.2" x2="1132" y2="219.2" stroke="#e5e7eb" stroke-width="1"/>
+<text x="86" y="223.2" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#374151">28.620</text>
+<line x1="98" y1="286.8" x2="1132" y2="286.8" stroke="#e5e7eb" stroke-width="1"/>
+<text x="86" y="290.8" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#374151">21.505</text>
+<line x1="98" y1="354.4" x2="1132" y2="354.4" stroke="#e5e7eb" stroke-width="1"/>
+<text x="86" y="358.4" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#374151">14.390</text>
+<line x1="98" y1="422.0" x2="1132" y2="422.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="86" y="426.0" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#374151">7.276</text>
+<line x1="98.0" y1="84" x2="98.0" y2="422" stroke="#f3f4f6" stroke-width="1"/>
+<text x="98.0" y="444" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#374151">Company 1 (Lowest)</text>
+<line x1="304.8" y1="84" x2="304.8" y2="422" stroke="#f3f4f6" stroke-width="1"/>
+<text x="304.8" y="444" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#374151">Company 34</text>
+<line x1="511.6" y1="84" x2="511.6" y2="422" stroke="#f3f4f6" stroke-width="1"/>
+<text x="511.6" y="444" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#374151">Company 67</text>
+<line x1="718.4" y1="84" x2="718.4" y2="422" stroke="#f3f4f6" stroke-width="1"/>
+<text x="718.4" y="444" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#374151">Company 100</text>
+<line x1="925.2" y1="84" x2="925.2" y2="422" stroke="#f3f4f6" stroke-width="1"/>
+<text x="925.2" y="444" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#374151">Company 134</text>
+<line x1="1132.0" y1="84" x2="1132.0" y2="422" stroke="#f3f4f6" stroke-width="1"/>
+<text x="1132.0" y="444" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#374151">Company 167 (Highest)</text>
+<text x="615.0" y="470" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1f2937">All 167 Companies Ordered from Lowest Profitability (Company 1) to Highest (Company 167)</text>
+<text x="24" y="253.0" text-anchor="middle" transform="rotate(-90 24 253.0)" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1f2937">Return on Equity Percentage (%)</text>
+<line x1="98" y1="516" x2="122" y2="516" stroke="#0d9488" stroke-width="3"/>
+<text x="128" y="520" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#111827">Return on Equity (%)</text>
+<polyline fill="none" stroke="#0d9488" stroke-width="2.4" points="98.0,389.3 104.2,388.6 110.5,388.0 116.7,387.3 122.9,386.7 129.1,386.0 135.4,385.3 141.6,384.7 147.8,384.0 154.1,383.4 160.3,382.7 166.5,382.1 172.7,381.4 179.0,380.7 185.2,380.1 191.4,379.4 197.7,378.8 203.9,378.1 210.1,377.5 216.3,376.8 222.6,376.1 228.8,375.5 235.0,374.8 241.3,374.2 247.5,373.5 253.7,372.9 260.0,372.2 266.2,371.5 272.4,370.9 278.6,370.2 284.9,369.6 291.1,368.9 297.3,368.3 303.6,367.6 309.8,366.9 316.0,366.3 322.2,365.6 328.5,365.0 334.7,364.3 340.9,363.7 347.2,363.0 353.4,362.3 359.6,361.7 365.8,361.0 372.1,360.4 378.3,359.7 384.5,359.1 390.8,358.4 397.0,357.7 403.2,357.1 409.4,356.4 415.7,355.8 421.9,355.1 428.1,354.5 434.4,353.8 440.6,353.2 446.8,352.5 453.0,351.8 459.3,351.1 465.5,350.4 471.7,349.7 478.0,349.0 484.2,348.3 490.4,347.7 496.7,347.0 502.9,346.3 509.1,345.6 515.3,344.9 521.6,344.2 527.8,343.5 534.0,342.8 540.3,342.1 546.5,341.5 552.7,340.8 558.9,340.1 565.2,339.4 571.4,338.7 577.6,338.0 583.9,337.3 590.1,336.6 596.3,335.9 602.5,335.3 608.8,334.6 615.0,333.9 621.2,333.2 627.5,332.5 633.7,331.8 639.9,331.1 646.1,330.4 652.4,329.8 658.6,329.1 664.8,328.4 671.1,327.7 677.3,327.0 683.5,326.3 689.7,325.6 696.0,324.9 702.2,324.2 708.4,323.6 714.7,322.9 720.9,322.2 727.1,321.5 733.3,320.8 739.6,320.1 745.8,319.4 752.0,318.7 758.3,318.0 764.5,317.4 770.7,316.7 777.0,316.0 783.2,315.3 789.4,313.6 795.6,310.1 801.9,306.5 808.1,302.9 814.3,299.3 820.6,295.7 826.8,292.2 833.0,288.6 839.2,285.0 845.5,281.4 851.7,277.8 857.9,274.3 864.2,270.7 870.4,267.1 876.6,263.5 882.8,259.9 889.1,256.4 895.3,252.8 901.5,249.2 907.8,245.6 914.0,242.0 920.2,238.4 926.4,234.9 932.7,231.3 938.9,227.7 945.1,224.1 951.4,220.5 957.6,217.0 963.8,213.4 970.0,209.8 976.3,206.2 982.5,202.6 988.7,199.1 995.0,195.5 1001.2,191.9 1007.4,188.3 1013.7,184.7 1019.9,181.2 1026.1,177.6 1032.3,174.0 1038.6,170.4 1044.8,166.8 1051.0,163.3 1057.3,159.7 1063.5,156.1 1069.7,152.5 1075.9,148.9 1082.2,145.4 1088.4,141.8 1094.6,138.2 1100.9,134.6 1107.1,131.0 1113.3,127.5 1119.5,123.9 1125.8,120.3 1132.0,116.7"/>
+</svg>
