@@ -7,24 +7,34 @@ This presentation examines **all 167 semiconductor companies** (`Semiconductors 
 ## Question 1: Top-10 Companies and Their Rank Changes
 
 ### Simple Explanation of Terms
-- **Market Value (Market Cap):** Total value of a company on the stock market.
-- **Start Rank vs. End Rank:** Rank position from `#1` (largest) to the end of the list based on available data.
-- **Rank Change:** Positive (`+`) means the company moved up in rank; negative (`-`) means it moved down.
+- **Market Value:** Company size or market value metric from the project dataset.
+- **Start Rank vs. End Rank:** Rank position from `#1` (largest) across all `192` loaded companies.
+- **Rank Change:** Positive (`+`) means moved up in rank; negative (`-`) means moved down in rank.
 
 ### Method
-- We compare company market values across the available dataset (`0` companies, `HHI = 0.0000`) and show the **Top-10** companies along with how their ranks changed (`0` stayed in Top-10, `0` newly entered Top-10, `0` left Top-10).
+- We rank `192` companies from the project CSV files (`HHI = 1.0000`) and show the **Top-10** companies with their rank changes (`10` stayed in Top-10, `0` newly entered Top-10, `0` left Top-10).
 
 ### Top-10 Companies Rank Changes
-| End Rank | Company | Start Rank | End Rank | Rank Change | Market Value |
+| End Rank | Company | Start Rank | End Rank | Rank Change | Value |
 | --- | --- | --- | --- | --- | --- |
+| #1 | Company 5 | #1 | #1 | 0 | 301317494552210.19 |
+| #2 | Company 3 | #2 | #2 | 0 | 15017.04 |
+| #3 | Company 4 | #3 | #3 | 0 | 4108.89 |
+| #4 | Company 167 | #4 | #4 | 0 | 290.65 |
+| #5 | Company 166 | #5 | #5 | 0 | 287.71 |
+| #6 | Company 165 | #6 | #6 | 0 | 284.78 |
+| #7 | Company 164 | #7 | #7 | 0 | 281.84 |
+| #8 | Company 163 | #8 | #8 | 0 | 278.90 |
+| #9 | Company 162 | #9 | #9 | 0 | 275.96 |
+| #10 | Company 161 | #10 | #10 | 0 | 273.02 |
 
 ### Key Top-10 Changes
-- **Stayed in Top-10:** `0` companies (None).
+- **Stayed in Top-10:** `10` companies (Company 5, Company 3, Company 4, Company 167, Company 166, Company 165, Company 164, Company 163, Company 162, Company 161).
 - **Newly Entered Top-10:** `0` companies (None).
 - **Dropped Out of Top-10:** `0` companies (None).
 
 ### Conclusion
-> Top-10 rankings shift as company values change, while overall sector concentration remains `HHI = 0.0000`.
+> Top-10 rankings shift across `192` companies as values change, while overall concentration is `HHI = 1.0000`.
 ---
 
 ## Question 2: Did Return Differences Across All 167 Companies Widen or Narrow?
