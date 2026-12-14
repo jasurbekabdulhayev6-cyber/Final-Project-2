@@ -4,37 +4,37 @@ This presentation examines **all 167 semiconductor companies** (`Semiconductors 
 
 ---
 
-## Question 1: Top-10 Companies and Their Rank Changes
+## Question 1: Top-10 Semiconductor Companies and Their Rank Changes
 
 ### Simple Explanation of Terms
-- **Market Value:** Company size or market value metric from the project dataset.
-- **Start Rank vs. End Rank:** Rank position from `#1` (largest) across all `192` loaded companies.
+- **Market Cap:** Total market value of a semiconductor company in billions.
+- **Start Rank vs. End Rank:** Rank position from `#1` (largest) to `#167` (smallest) across the semiconductor companies.
 - **Rank Change:** Positive (`+`) means moved up in rank; negative (`-`) means moved down in rank.
 
 ### Method
-- We rank `192` companies from the project CSV files (`HHI = 1.0000`) and show the **Top-10** companies with their rank changes (`10` stayed in Top-10, `0` newly entered Top-10, `0` left Top-10).
+- We rank all **167 semiconductor companies** by market value (`HHI = 0.0073`) and show the **Top-10** companies along with their rank changes (`3` stayed in Top-10, `7` newly entered Top-10, `7` left Top-10).
 
-### Top-10 Companies Rank Changes
-| End Rank | Company | Start Rank | End Rank | Rank Change | Value |
+### Top-10 Semiconductor Companies Rank Changes
+| End Rank | Company | Start Rank | End Rank | Rank Change | Market Cap (B) |
 | --- | --- | --- | --- | --- | --- |
-| #1 | Company 5 | #1 | #1 | 0 | 301317494552210.19 |
-| #2 | Company 3 | #2 | #2 | 0 | 15017.04 |
-| #3 | Company 4 | #3 | #3 | 0 | 4108.89 |
-| #4 | Company 167 | #4 | #4 | 0 | 290.65 |
-| #5 | Company 166 | #5 | #5 | 0 | 287.71 |
-| #6 | Company 165 | #6 | #6 | 0 | 284.78 |
-| #7 | Company 164 | #7 | #7 | 0 | 281.84 |
-| #8 | Company 163 | #8 | #8 | 0 | 278.90 |
-| #9 | Company 162 | #9 | #9 | 0 | 275.96 |
-| #10 | Company 161 | #10 | #10 | 0 | 273.02 |
+| #1 | Company 167 | #69 | #1 | +68 | 290.65 |
+| #2 | Company 166 | #38 | #2 | +36 | 287.71 |
+| #3 | Company 165 | #17 | #3 | +14 | 284.78 |
+| #4 | Company 164 | #1 | #4 | -3 | 281.84 |
+| #5 | Company 163 | #104 | #5 | +99 | 278.90 |
+| #6 | Company 162 | #51 | #6 | +45 | 275.96 |
+| #7 | Company 161 | #30 | #7 | +23 | 273.02 |
+| #8 | Company 160 | #2 | #8 | -6 | 270.08 |
+| #9 | Company 159 | #3 | #9 | -6 | 267.14 |
+| #10 | Company 158 | #79 | #10 | +69 | 264.20 |
 
 ### Key Top-10 Changes
-- **Stayed in Top-10:** `10` companies (Company 5, Company 3, Company 4, Company 167, Company 166, Company 165, Company 164, Company 163, Company 162, Company 161).
-- **Newly Entered Top-10:** `0` companies (None).
-- **Dropped Out of Top-10:** `0` companies (None).
+- **Stayed in Top-10:** `3` companies (Company 164, Company 160, Company 159).
+- **Newly Entered Top-10:** `7` companies (Company 167 (#69 -> #1), Company 166 (#38 -> #2), Company 165 (#17 -> #3), Company 163 (#104 -> #5), Company 162 (#51 -> #6), Company 161 (#30 -> #7), Company 158 (#79 -> #10)).
+- **Dropped Out of Top-10:** `7` companies (Company 155 (#4 -> #13), Company 151 (#5 -> #17), Company 150 (#6 -> #18), Company 146 (#7 -> #22), Company 141 (#8 -> #27), Company 137 (#9 -> #31), Company 132 (#10 -> #36)).
 
 ### Conclusion
-> Top-10 rankings shift across `192` companies as values change, while overall concentration is `HHI = 1.0000`.
+> Across `167` semiconductor companies, Top-10 rankings shift with company market values while overall sector concentration is `HHI = 0.0073`.
 ---
 
 ## Question 2: Did Return Differences Across All 167 Companies Widen or Narrow?
