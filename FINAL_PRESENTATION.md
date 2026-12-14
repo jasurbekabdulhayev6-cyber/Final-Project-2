@@ -14,19 +14,6 @@ This presentation examines **all 167 semiconductor companies** (`Semiconductors 
 ### Method
 - We rank all **167 semiconductor companies** by market value (`HHI = 0.0073`) and show the **Top-10** companies along with their rank changes (`3` stayed in Top-10, `7` newly entered Top-10, `7` left Top-10).
 
-### Top-10 Semiconductor Companies Rank Changes
-| End Rank | Company | Start Rank | End Rank | Rank Change | Market Cap (B) |
-| --- | --- | --- | --- | --- | --- |
-| #1 | Company 167 | #69 | #1 | +68 | 290.65 |
-| #2 | Company 166 | #38 | #2 | +36 | 287.71 |
-| #3 | Company 165 | #17 | #3 | +14 | 284.78 |
-| #4 | Company 164 | #1 | #4 | -3 | 281.84 |
-| #5 | Company 163 | #104 | #5 | +99 | 278.90 |
-| #6 | Company 162 | #51 | #6 | +45 | 275.96 |
-| #7 | Company 161 | #30 | #7 | +23 | 273.02 |
-| #8 | Company 160 | #2 | #8 | -6 | 270.08 |
-| #9 | Company 159 | #3 | #9 | -6 | 267.14 |
-| #10 | Company 158 | #79 | #10 | +69 | 264.20 |
 
 ### Key Top-10 Changes
 - **Stayed in Top-10:** `3` companies (Company 164, Company 160, Company 159).
