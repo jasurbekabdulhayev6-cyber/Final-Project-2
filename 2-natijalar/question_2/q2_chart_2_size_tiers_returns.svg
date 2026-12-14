@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="530" viewBox="0 0 1180 530">
+<rect width="1180" height="530" fill="#ffffff"/>
+<text x="98" y="32" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#111827">Question 2 - Chart 2: Return Spread Across Large, Medium, and Small Firms</text>
+<text x="98" y="54" font-family="Arial, sans-serif" font-size="12" fill="#4b5563">Standard Deviation = 5.339 percent | IQR = 2.655 percent</text>
+<rect x="98" y="84" width="1034" height="341" fill="#f9fafb" stroke="#d1d5db" stroke-width="1"/>
+<line x1="98" y1="84.0" x2="1132" y2="84.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="86" y="88.0" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#374151">14.964</text>
+<line x1="98" y1="152.2" x2="1132" y2="152.2" stroke="#e5e7eb" stroke-width="1"/>
+<text x="86" y="156.2" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#374151">8.950</text>
+<line x1="98" y1="220.4" x2="1132" y2="220.4" stroke="#e5e7eb" stroke-width="1"/>
+<text x="86" y="224.4" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#374151">2.935</text>
+<line x1="98" y1="288.6" x2="1132" y2="288.6" stroke="#e5e7eb" stroke-width="1"/>
+<text x="86" y="292.6" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#374151">-3.080</text>
+<line x1="98" y1="356.8" x2="1132" y2="356.8" stroke="#e5e7eb" stroke-width="1"/>
+<text x="86" y="360.8" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#374151">-9.095</text>
+<line x1="98" y1="425.0" x2="1132" y2="425.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="86" y="429.0" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#374151">-15.110</text>
+<line x1="270.3" y1="186.5" x2="270.3" y2="354.8" stroke="#2563eb" stroke-width="2"/>
+<line x1="242.7" y1="186.5" x2="297.9" y2="186.5" stroke="#2563eb" stroke-width="2"/>
+<line x1="242.7" y1="354.8" x2="297.9" y2="354.8" stroke="#2563eb" stroke-width="2"/>
+<rect x="224.3" y="242.6" width="92.0" height="31.2" fill="#2563eb" fill-opacity="0.25" stroke="#2563eb" stroke-width="2"/>
+<line x1="224.3" y1="255.4" x2="316.3" y2="255.4" stroke="#111827" stroke-width="2.8"/>
+<text x="270.3" y="248.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#111827">Middle: -0.156</text>
+<text x="270.3" y="449" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1f2937">Large Companies (56) (56 firms)</text>
+<line x1="615.0" y1="168.8" x2="615.0" y2="337.0" stroke="#0d9488" stroke-width="2"/>
+<line x1="587.4" y1="168.8" x2="642.6" y2="168.8" stroke="#0d9488" stroke-width="2"/>
+<line x1="587.4" y1="337.0" x2="642.6" y2="337.0" stroke="#0d9488" stroke-width="2"/>
+<rect x="569.0" y="240.9" width="92.0" height="26.5" fill="#0d9488" fill-opacity="0.25" stroke="#0d9488" stroke-width="2"/>
+<line x1="569.0" y1="254.0" x2="661.0" y2="254.0" stroke="#111827" stroke-width="2.8"/>
+<text x="615.0" y="247.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#111827">Middle: -0.032</text>
+<text x="615.0" y="449" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1f2937">Medium Companies (56) (56 firms)</text>
+<line x1="959.7" y1="147.2" x2="959.7" y2="340.2" stroke="#d97706" stroke-width="2"/>
+<line x1="932.1" y1="147.2" x2="987.3" y2="147.2" stroke="#d97706" stroke-width="2"/>
+<line x1="932.1" y1="340.2" x2="987.3" y2="340.2" stroke="#d97706" stroke-width="2"/>
+<rect x="913.7" y="230.9" width="92.0" height="34.5" fill="#d97706" fill-opacity="0.25" stroke="#d97706" stroke-width="2"/>
+<line x1="913.7" y1="251.8" x2="1005.7" y2="251.8" stroke="#111827" stroke-width="2.8"/>
+<text x="959.7" y="244.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#111827">Middle: 0.164</text>
+<text x="959.7" y="449" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1f2937">Small Companies (55) (55 firms)</text>
+<text x="24" y="254.5" text-anchor="middle" transform="rotate(-90 24 254.5)" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1f2937">Company Return (percent)</text>
+<text x="98" y="510" font-family="Arial, sans-serif" font-size="11" fill="#374151">Box = Middle 50 percent | Dark Line = Middle Value | Vertical Line = 10th to 90th Percentile</text>
+</svg>

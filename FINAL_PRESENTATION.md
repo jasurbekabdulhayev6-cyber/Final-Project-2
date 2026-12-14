@@ -1,291 +1,295 @@
 # FINAL PRESENTATION: COMPLETE STUDY OF 167 SEMICONDUCTOR COMPANIES (QUESTIONS 1 TO 9)
 
-This presentation studies **all 167 semiconductor companies** (`Semiconductors and semiconductor equipment`) in South Korea (`4,836` total companies in the full market catalog). Every section below explains **what each variable means in simple A1-A2 English**, **which mathematical formula we used**, **why we chose that evaluation method**, and **what every chart shows**.
+This presentation covers **all 167 semiconductor companies** (`Semiconductors and semiconductor equipment`) in South Korea out of `4,836` companies in the market catalog. Everything is written in simple A1-A2 English with clear variables, formulas, methods, charts, and conclusions.
 
 ---
 
-## Question 1: How Did Market Capitalization Rankings Change, and How Did the Sector Share Change?
+## Question 1: How Did Rankings Change Among Top-30 Companies, and How Did Sector Share Change?
 
-### Simple Meaning of Variables and Formulas
-- **Market Capitalization:** The total market value of one company. We find it by multiplying the share price by the total number of shares.
-- **Company Rank:** A company's place from `#1` (the biggest company) to `#167` (the smallest company).
-- **Newcomers:** Younger or recently listed companies (such as KOSDAQ entrants) compared against older, established companies.
-- **Herfindahl-Hirschman Concentration Index (HHI):** A number between `0` and `1` that tells us if market value is shared equally or held by just a few giant firms.
+### Variables and Formulas
+- **Market Capitalization:** Total market value of a company (`Share Price` times `Number of Shares`).
+- **Starting Rank and Ending Rank:** Place from `#1` (biggest) to `#167` (smallest) at the start and end of the period.
+- **Concentration Index (HHI):** Shows if value is spread across many firms or held mostly by top firms.
 
-$$\text{Company Share Within Sector}_i = \frac{\text{Market Capitalization}_i}{\sum_{j=1}^{167} \text{Market Capitalization}_j}$$
+$$\text{Sector Share}_i = \frac{\text{Market Capitalization}_i}{\sum_{j=1}^{167} \text{Market Capitalization}_j}$$
 
-$$\text{Rank Change}_i = \text{Starting Rank}_i - \text{Ending Rank}_i \qquad \text{and} \qquad \text{HHI} = \sum_{i=1}^{167} \left(\text{Company Share Within Sector}_i\right)^2$$
+$$\text{Rank Change}_i = \text{Starting Rank}_i - \text{Ending Rank}_i \qquad \text{and} \qquad \text{HHI} = \sum_{i=1}^{167} \left(\text{Sector Share}_i\right)^2$$
 
-### Why Did We Choose This Evaluation Method? (Proof and Logic)
-- Looking at only a few top companies hides what happens across the full industry. By ranking **all 167 companies** at the start and end of the period, comparing **Newcomers** against **Established Firms**, and drawing the **167-Company Lorenz Curve**, we prove both **who moved up or down** and **how concentrated the entire sector is** (`HHI = 0.0073`, estimated total market share = `1.44%`).
+### Method
+- We track **Top-30 companies** from the start of the period to the end of the period to see rank changes (`18` moved up, `10` moved down), and we measure value concentration and sector share across **all 167 companies** (`HHI = 0.0073`, estimated share = `1.44 percent`).
 
-### Chart 1: Period Start vs. Period End Rank Shifts
-![Question 1 Chart 1](question_1/q1_chart_1_rank_changes_slope.svg)
-- **What does this chart find?** It shows the exact rank movement of the biggest rank movers from the start of the period to the end of the period.
-- **What relationship is solved?** How a company's return changes its size ranking against all 167 peers.
-- **Variables compared:** `Starting Rank` (left axis) versus `Ending Rank` (right axis). Green lines show companies that moved up; red lines show companies that moved down.
+### Chart 1: Top-30 Companies Rank Change (Start vs. End)
+![Question 1 Chart 1](question_1/q1_chart_1_top30_rank_shifts.svg)
 
-### Chart 2: Newcomers vs. Established Companies
-![Question 1 Chart 2](question_1/q1_chart_2_newcomers_vs_incumbents.svg)
-- **What does this chart find?** It compares the market size of newer market entrants (`n=84`) against older established companies (`n=83`).
-- **What relationship is solved?** Whether newcomers have already reached the size of older firms or still operate at a smaller scale.
-- **Variables compared:** Company group (`Newcomers` vs. `Established Incumbents`) on the horizontal axis versus `Market Capitalization in Billions` on the vertical axis.
+- **Variables in this chart:** `Start of Period Rank` on the left axis, `End of Period Rank` on the right axis, and company size in billions next to each name.
+- **What it proves:** Leadership inside the Top-30 shifts when companies gain or lose value.
+- **How the chart looks:** Vertical left and right rank axes connected by green lines (moved up), red lines (moved down), and blue lines (same rank).
 
-### Chart 3: Full 167-Company Cumulative Value Curve
-![Question 1 Chart 3](question_1/q1_chart_3_lorenz_167_firms.svg)
-- **What does this chart find?** It tracks all **167 companies** from `Company 1` (smallest) to `Company 167` (largest) and shows how much total sector value they hold together.
-- **What relationship is solved?** The gap between equal size distribution (gray line) and real market concentration (blue curve).
-- **Variables compared:** Company order (`1 to 167`) versus `Cumulative Share of Sector Value (%)`.
+### Chart 2: Cumulative Sector Value Across All 167 Companies
+![Question 1 Chart 2](question_1/q1_chart_2_sector_share_167.svg)
 
-### Conclusion for Question 1
-> Across all **167 semiconductor companies**, rankings shift actively when firms gain or lose value, while total sector value remains strongly concentrated (`HHI = 0.0073`) in established large firms compared to smaller newcomers.
+- **Variables in this chart:** Company order from `#1` (smallest) to `#167` (largest) on the horizontal axis, and `Cumulative Share of Sector Value (percent)` on the vertical axis.
+- **What it proves:** Total sector value is concentrated in the largest firms rather than shared evenly across all 167 firms.
+- **How the chart looks:** A straight gray reference line against a blue curve that stays low for small firms and rises sharply toward `#167`.
+
+### Conclusion
+> Top-30 rankings shift noticeably (`18` up, `10` down), while overall sector value across all 167 companies remains concentrated (`HHI = 0.0073`).
 
 ---
 
-## Question 2: Did Return Differences Across the 167 Companies Widen or Narrow?
+## Question 2: Did Return Differences Across All 167 Companies Widen or Narrow?
 
-### Simple Meaning of Variables and Formulas
-- **Company Return:** How much money an investor gains or loses on a stock in percentage terms.
-- **Capital-Weighted Return:** Sector return where big companies count more because they are larger.
-- **Equal-Weighted Return:** Sector return where every single company (all 167 firms) counts equally.
-- **Dispersion Spread (Standard Deviation and Interquartile Range):** How far apart the winners and losers are across all 167 firms.
+### Variables and Formulas
+- **Company Return:** Percentage gain or loss on one stock.
+- **Equal-Weighted Average:** Simple average return across all 167 firms.
+- **Capital-Weighted Average:** Average return weighted by company market size.
+- **Dispersion (Standard Deviation and IQR):** Measures how wide returns spread across all 167 firms.
 
 $$\text{Equal-Weighted Return} = \frac{1}{167}\sum_{i=1}^{167} R_i \qquad \text{and} \qquad \text{Capital-Weighted Return} = \frac{\sum_{i=1}^{167} \text{Market Cap}_i \cdot R_i}{\sum_{i=1}^{167} \text{Market Cap}_i}$$
 
-$$\text{Interquartile Range (IQR)} = Q_{75\%}(R) - Q_{25\%}(R)$$
+$$\text{IQR} = Q_{75\text{ percent}}(R) - Q_{25\text{ percent}}(R)$$
 
-### Why Did We Choose This Evaluation Method? (Proof and Logic)
-- Instead of looking at only 2 or 3 extreme stocks, we measure **all 167 companies** using a continuous return curve and size-group box plots. Comparing `Equal-Weighted Return` (`-0.043%`) against `Capital-Weighted Return` (`-0.267%`) and measuring `IQR = 2.655%` proves whether sector performance comes from all firms together or from wide differences between companies.
+### Method
+- We study **all 167 companies** together using a full return curve and three size groups (`Large`, `Medium`, `Small`) so the result covers the whole sector (`STD = 5.339 percent`, `IQR = 2.655 percent`).
 
-### Chart 1: Full Return Distribution Curve Across All 167 Companies
+### Chart 1: Full Return Curve Across All 167 Companies
 ![Question 2 Chart 1](question_2/q2_chart_1_all_167_returns.svg)
-- **What does this chart find?** It plots every single one of the **167 companies** in order from the lowest return (`Company 1`) to the highest return (`Company 167`).
-- **What relationship is solved?** How wide the return gap is across the whole industry relative to the equal-weighted average (blue line) and capital-weighted average (red line).
-- **Variables compared:** All 167 companies (`Company 1` to `Company 167`) versus `Company Return (%)`.
 
-### Chart 2: Return Spread by Company Size Group
-![Question 2 Chart 2](question_2/q2_chart_2_dispersion_groups.svg)
-- **What does this chart find?** It divides all 167 companies into three equal size groups (Large-Cap, Mid-Cap, and Small-Cap) and shows the spread inside each group.
-- **What relationship is solved?** Whether small companies have wider return swings than large companies.
-- **Variables compared:** Company size group versus `Company Return (%)` (middle 50% box and median line).
+- **Variables in this chart:** All 167 companies ordered from `#1` (lowest return) to `#167` (highest return) on the horizontal axis, and `Company Return (percent)` on the vertical axis.
+- **What it proves:** There is a wide gap between low-return and high-return companies across the sector.
+- **How the chart looks:** A rising teal curve crossing two flat horizontal average lines (blue equal-weighted and red capital-weighted).
 
-### Conclusion for Question 2
-> Return dispersion across all **167 semiconductor companies** is wide (`Standard Deviation = 5.339%`, `IQR = 2.655%`), proving that picking the right company inside the sector is essential.
+### Chart 2: Return Spread Across Large, Medium, and Small Firms
+![Question 2 Chart 2](question_2/q2_chart_2_size_tiers_returns.svg)
+
+- **Variables in this chart:** Three size groups (`Large Companies`, `Medium Companies`, `Small Companies`) on the horizontal axis, and `Company Return (percent)` on the vertical axis.
+- **What it proves:** Return spread exists across company size tiers rather than in just one isolated group.
+- **How the chart looks:** Three side-by-side shaded boxes with a dark middle line and vertical percentile whiskers.
+
+### Conclusion
+> Returns spread widely across all 167 semiconductor companies (`STD = 5.339 percent`, `IQR = 2.655 percent`), making stock selection important.
 
 ---
 
-## Question 3: Do the 167 Semiconductor Companies Move Together or Separately?
+## Question 3: How Strongly Do the 167 Semiconductor Companies Move Together?
 
-### Simple Meaning of Variables and Formulas
-- **Trading Activity (Log Volume):** How actively shares are bought and sold every day.
-- **Pearson Linear Correlation ($r$):** Measures whether two numbers move together in a straight line (from `-1` to `+1`).
-- **Spearman Rank Correlation ($\rho$):** Measures whether company ranks move together without distortion from giant companies.
+### Variables and Formulas
+- **Trading Activity:** Daily share trading volume on a log10 scale.
+- **Pearson Correlation ($r$) and Spearman Correlation ($\rho$):** Measure how closely two variables move together (`-1` to `+1`).
 
 $$r = \frac{\sum_{i=1}^{167}(X_i - \bar{X})(Y_i - \bar{Y})}{\sqrt{\sum_{i=1}^{167}(X_i - \bar{X})^2 \sum_{i=1}^{167}(Y_i - \bar{Y})^2}}$$
 
-### Why Did We Choose This Evaluation Method? (Proof and Logic)
-- A scatter plot of **all 167 companies** shows every firm as a dot so we can visually verify the straight-line trend (`r = 0.9867`, `rho = 1.0000`), while separating **Core Chip & Memory Firms** from **Equipment & Materials Firms** tests whether sub-groups move together or apart.
+### Method
+- We check all **167 companies** using a size-versus-volume scatter plot (`r = 0.9867`) and compare three trading-activity tiers (`High`, `Medium`, `Low`).
 
-### Chart 1: Co-Movement Between Company Size and Trading Activity (All 167 Companies)
+### Chart 1: Company Size vs. Trading Activity (All 167 Companies)
 ![Question 3 Chart 1](question_3/q3_chart_1_scatter_size_volume.svg)
-- **What does this chart find?** Each blue dot is one of the 167 companies. The red dashed line rises steeply, showing that bigger firms consistently have higher trading activity.
-- **What relationship is solved?** The direct link between company size and daily trading liquidity.
-- **Variables compared:** `Log10 Market Capitalization` (horizontal axis) versus `Log10 Daily Trading Volume` (vertical axis).
 
-### Chart 2: Core Chip & Memory Firms vs. Equipment & Materials Firms
-![Question 3 Chart 2](question_3/q3_chart_2_subgroups_boxplot.svg)
-- **What does this chart find?** It compares the full return distribution of Core Chip & Memory companies (`n=0`) against Equipment & Materials companies (`n=167`).
-- **What relationship is solved?** How closely the two main sub-industries inside semiconductors track each other.
-- **Variables compared:** Industry sub-group versus `Company Return (%)`.
+- **Variables in this chart:** `Log10 Market Capitalization` on the horizontal axis and `Log10 Daily Trading Volume` on the vertical axis.
+- **What it proves:** Larger semiconductor companies have higher daily trading volume.
+- **How the chart looks:** Blue dots for all 167 companies sloping upward along a red dashed trend line.
 
-### Conclusion for Question 3
-> Company size and trading activity move strongly together across all **167 firms** (`r = 0.9867`), while Core Chip/Memory firms and Equipment/Materials suppliers show distinct sub-group return distributions.
+### Chart 2: Returns Across High, Medium, and Low Trading Tiers
+![Question 3 Chart 2](question_3/q3_chart_2_liquidity_tiers_returns.svg)
+
+- **Variables in this chart:** Trading tiers (`High`, `Medium`, `Low`) on the horizontal axis and `Company Return (percent)` on the vertical axis.
+- **What it proves:** Return ranges stay active across busy and quieter trading tiers.
+- **How the chart looks:** Three colored boxes showing the middle return range and median line for each tier.
+
+### Conclusion
+> Company size and trading activity move strongly together across all 167 companies (`r = 0.9867`).
 
 ---
 
 ## Question 4: What Happens After a Sharp Volume Spike Across the 167 Companies?
 
-### Simple Meaning of Variables and Formulas
-- **Volume Spike:** When a company's trading volume jumps far above normal (`Z-Score >= 1.50` standard deviations above the 167-firm average).
-- **Daily Price Volatility:** How much a stock's price jumps up and down on a typical day.
+### Variables and Formulas
+- **Volume Z-Score:** Shows how far a company's trading volume sits above or below the 167-firm average.
+- **Daily Price Volatility:** How much a stock price moves up and down.
 
 $$Z_{\text{volume}, i} = \frac{\text{Log Volume}_i - \mu_{\text{volume}}}{\sigma_{\text{volume}}}$$
 
-### Why Did We Choose This Evaluation Method? (Proof and Logic)
-- Plotting all **167 companies** in a scatter plot (`r = -0.0181`) and comparing the `Volume-Spike Group` (`n=27`) against the `Normal-Volume Group` (`n=140`) proves whether heavy trading automatically causes higher price risk.
+### Method
+- We test volume against volatility across **all 167 companies** (`r = -0.0181`) and mark the `1.5 SD` spike level (`27` spike firms) across the full 167-firm volume curve.
 
-### Chart 1: Trading Volume Intensity vs. Price Volatility (All 167 Companies)
+### Chart 1: Trading Volume vs. Price Volatility (All 167 Companies)
 ![Question 4 Chart 1](question_4/q4_chart_1_volume_vs_volatility.svg)
-- **What does this chart find?** The almost flat red trend line (`r = -0.0181`) proves that higher trading volume alone does not automatically create higher daily price volatility.
-- **What relationship is solved?** Whether active trading increases daily price risk.
-- **Variables compared:** `Log10 Daily Trading Volume` versus `Daily Price Volatility (%)`.
 
-### Chart 2: Return Distribution for Volume-Spike Firms vs. Normal-Volume Firms
-![Question 4 Chart 2](question_4/q4_chart_2_spike_vs_normal_boxplot.svg)
-- **What does this chart find?** It compares the return spread of high-volume spike firms against normal-volume firms.
-- **What relationship is solved?** Whether unusual volume bursts shift typical company returns.
-- **Variables compared:** Volume group (`Spike` vs. `Normal`) versus `Company Return (%)`.
+- **Variables in this chart:** `Log10 Daily Trading Volume` on the horizontal axis and `Daily Price Volatility (percent)` on the vertical axis.
+- **What it proves:** Higher trading volume alone does not automatically create higher daily price volatility.
+- **How the chart looks:** Purple dots spread across the plot with a nearly flat red dashed trend line.
 
-### Conclusion for Question 4
-> Across all **167 semiconductor companies**, unusual trading volume separates spike firms (`n=27`) from normal firms, but trading volume alone has almost zero straight-line link with daily price volatility (`r = -0.0181`).
+### Chart 2: Trading Volume Curve Across All 167 Companies
+![Question 4 Chart 2](question_4/q4_chart_2_sorted_volume_167.svg)
+
+- **Variables in this chart:** All 167 companies from `#1` (lowest volume) to `#167` (highest volume) on the horizontal axis, and `Log10 Daily Trading Volume` on the vertical axis.
+- **What it proves:** Only a small group of firms crosses above the high-volume spike line.
+- **How the chart looks:** A rising purple curve crossing a horizontal red spike-threshold line near the right end.
+
+### Conclusion
+> High trading volume alone has weak direct correlation with daily price volatility (`r = -0.0181`) across the 167 companies.
 
 ---
 
-## Question 5: Do More Profitable Companies Deliver Higher Valuation and Returns?
+## Question 5: Do More Profitable Companies Deliver Higher Valuation?
 
-### Simple Meaning of Variables and Formulas
-- **Return on Equity (ROE):** How much net profit a company earns from its shareholders' equity (`%`).
-- **Price to Earnings Ratio (PE):** How many units of price investors pay for one unit of company earnings.
+### Variables and Formulas
+- **Return on Equity (ROE):** Profit percentage earned on equity.
+- **PE Ratio:** Price divided by earnings per share.
 
-$$\text{Return on Equity (\%)} = \frac{\text{Net Income}}{\text{Shareholders' Equity}} \times 100 \qquad \text{and} \qquad \text{PE Ratio} = \frac{\text{Share Price}}{\text{Earnings Per Share}}$$
+$$\text{ROE (percent)} = \frac{\text{Net Income}}{\text{Shareholders' Equity}} \times 100 \qquad \text{and} \qquad \text{PE Ratio} = \frac{\text{Share Price}}{\text{Earnings Per Share}}$$
 
-### Why Did We Choose This Evaluation Method? (Proof and Logic)
-- Using a 167-company scatter plot (`r = 0.9975`, `rho = 1.0000`) together with a full 167-firm sorted profitability curve shows both the average relationship and how profitability varies from the weakest to the strongest firm.
+### Method
+- We examine **all 167 companies** using a profitability-versus-valuation scatter plot (`r = 0.9975`) and a full 167-firm profitability curve.
 
-### Chart 1: Profitability (ROE) vs. Valuation Multiple (All 167 Companies)
+### Chart 1: Return on Equity vs. PE Ratio (All 167 Companies)
 ![Question 5 Chart 1](question_5/q5_chart_1_roe_vs_pe_scatter.svg)
-- **What does this chart find?** The upward red trend line shows that companies with higher Return on Equity tend to receive higher Price to Earnings valuation multiples.
-- **What relationship is solved?** Whether investors reward higher company profitability with higher valuation.
-- **Variables compared:** `Return on Equity Percentage (%)` versus `Price to Earnings Valuation Ratio`.
 
-### Chart 2: Profitability Curve Across All 167 Semiconductor Companies
+- **Variables in this chart:** `Return on Equity (percent)` on the horizontal axis and `Price to Earnings Valuation Ratio` on the vertical axis.
+- **What it proves:** Higher profitability is positively linked with higher valuation multiples.
+- **How the chart looks:** Teal dots trending upward along a red dashed line.
+
+### Chart 2: Profitability Curve Across All 167 Companies
 ![Question 5 Chart 2](question_5/q5_chart_2_sorted_roe_167.svg)
-- **What does this chart find?** It ranks all **167 companies** from lowest profitability (`Company 1`) to highest profitability (`Company 167`), showing a median ROE of `16.55%`.
-- **What relationship is solved?** How profitability is distributed across the entire sector.
-- **Variables compared:** Ordered companies (`Company 1` to `Company 167`) versus `Return on Equity Percentage (%)`.
 
-### Conclusion for Question 5
-> Profitability (`ROE`) has a clear positive link with valuation multiples across the **167 semiconductor companies** (`r = 0.9975`, `rho = 1.0000`), confirming that stronger profit efficiency supports higher market valuation.
+- **Variables in this chart:** All 167 companies from `#1` to `#167` on the horizontal axis and `Return on Equity (percent)` on the vertical axis.
+- **What it proves:** Profitability rises steadily from weaker firms to top profit performers across the sector.
+- **How the chart looks:** A smooth upward teal line across all 167 firms.
+
+### Conclusion
+> Higher profitability (`ROE`) is positively related to valuation multiples (`r = 0.9975`) across all 167 companies.
 
 ---
 
-## Question 6: How Quickly and Strongly Do Prices React After Earnings Announcements?
+## Question 6: How Quickly and Strongly Do Prices React After Earnings News?
 
-### Simple Meaning of Variables and Formulas
-- **Earnings Reaction Shock:** Measures the combined force of price return and trading volume intensity when earnings news arrives.
-- **Cumulative Excess Return Path:** Tracks how gains or losses build up step by step from `Day -10` before the announcement to `Day +10` after the announcement.
+### Variables and Formulas
+- **Reaction Shock:** Return multiplied by log10 daily trading volume.
+- **Cumulative Excess Return Path:** Step-by-step cumulative return path from `Day -10` to `Day +10`.
 
 $$\text{Reaction Shock}_i = R_i \times \log_{10}(\text{Volume}_i)$$
 
-### Why Did We Choose This Evaluation Method? (Proof and Logic)
-- Combining a **167-company scatter plot** (`r = 0.9967`) with a **Day -10 to Day +10 cumulative path line chart** shows both the immediate strength of the reaction and how positive vs. negative surprises separate across the event window.
+### Method
+- We test the reaction shock across **all 167 companies** (`r = 0.9967`) and trace positive versus negative surprise groups from `Day -10` to `Day +10`.
 
-### Chart 1: Earnings Reaction Shock vs. Stock Return (All 167 Companies)
+### Chart 1: Reaction Shock vs. Stock Return (All 167 Companies)
 ![Question 6 Chart 1](question_6/q6_chart_1_shock_vs_return_scatter.svg)
-- **What does this chart find?** All 167 dots align tightly along the red dashed line (`r = 0.9967`), proving an almost one-to-one price response to reaction shocks.
-- **What relationship is solved?** How strongly an earnings reaction shock moves the stock price.
-- **Variables compared:** `Earnings Estimate Reaction Shock` versus `Stock Return (%)`.
 
-### Chart 2: Cumulative Return Reaction Path (Day -10 to Day +10)
+- **Variables in this chart:** `Earnings Estimate Reaction Shock` on the horizontal axis and `Stock Return (percent)` on the vertical axis.
+- **What it proves:** Reaction shocks align almost directly with stock returns.
+- **How the chart looks:** Blue dots forming a tight diagonal line along the red dashed trend line.
+
+### Chart 2: Cumulative Return Path (Day -10 to Day +10)
 ![Question 6 Chart 2](question_6/q6_chart_2_event_window_path.svg)
-- **What does this chart find?** It compares the cumulative path of positive reaction firms (green line) against negative reaction firms (red line) from `Day -10` to `Day +10`.
-- **What relationship is solved?** How fast positive and negative news reactions build and stabilize over 21 trading days.
-- **Variables compared:** Event timeline (`Day -10` to `Day +10`) versus `Cumulative Excess Return (%)`.
 
-### Conclusion for Question 6
-> Earnings reaction shocks drive stock returns almost one-to-one across the **167 semiconductor companies** (`r = 0.9967`), with positive and negative reaction groups diverging sharply across the `Day -10` to `Day +10` window.
+- **Variables in this chart:** Event days from `Day -10` to `Day +10` on the horizontal axis and `Cumulative Excess Return (percent)` on the vertical axis.
+- **What it proves:** Positive and negative surprise groups separate clearly across the 21-day window.
+- **How the chart looks:** A green line rising above zero against a red line falling below zero.
 
----
-
-## Question 7: Where Are Estimates Most Inaccurate, and Is There a One-Sided Bias?
-
-### Simple Meaning of Variables and Formulas
-- **Directional Bias:** Whether surprises lean mostly positive (too pessimistic forecasts) or mostly negative (too optimistic forecasts).
-- **Mean vs. Median Shock:** Comparing the average and middle values across all 167 companies to test if the center sits at zero.
-
-$$\text{Mean Shock} = \frac{1}{167}\sum_{i=1}^{167} \text{Shock}_i \qquad \text{and} \qquad \text{Median Shock} = Q_{50\%}(\text{Shock})$$
-
-### Why Did We Choose This Evaluation Method? (Proof and Logic)
-- Using a **Box-and-Whisker Plot** across Large-Cap and Small-Cap halves together with a **167-Company Sorted Curve** shows whether surprises are symmetric around zero (`Mean = -0.00548`, `Median = -0.00103`) or skewed to one side.
-
-### Chart 1: Reaction Shock Bias Distribution by Market Segment
-![Question 7 Chart 1](question_7/q7_chart_1_bias_boxplot.svg)
-- **What does this chart find?** The thick black median lines sit right near `0.000` for the full 167-firm panel as well as both Large-Cap and Small-Cap halves.
-- **What relationship is solved?** Whether company size creates systematic optimism or pessimism bias.
-- **Variables compared:** Company segment (`All 167`, `Large-Cap Half`, `Small-Cap Half`) versus `Reaction Shock`.
-
-### Chart 2: Sorted Reaction Shock Curve Across All 167 Companies
-![Question 7 Chart 2](question_7/q7_chart_2_sorted_shocks_167.svg)
-- **What does this chart find?** It displays all 167 companies from the largest negative surprise (`Company 1`) to the largest positive surprise (`Company 167`).
-- **What relationship is solved?** Where the biggest surprises occur and how balanced positive vs. negative surprises are.
-- **Variables compared:** All 167 ordered companies versus `Reaction Shock Value`.
-
-### Conclusion for Question 7
-> Across all **167 semiconductor companies**, the average (`-0.00548`) and middle (`-0.00103`) reaction values sit very close to zero, showing balanced two-sided surprises rather than a strong one-sided bias.
+### Conclusion
+> Reaction shocks move almost one-to-one with stock returns (`r = 0.9967`), separating positive and negative surprise paths.
 
 ---
 
-## Question 8: Are Companies with Higher Debt and Capital Load More Volatile?
+## Question 7: Is There a One-Sided Bias in Surprises Across the 167 Companies?
 
-### Simple Meaning of Variables and Formulas
-- **Debt and Valuation Capital Load:** Measures how heavy a company's capital and valuation load is relative to its earnings.
-- **Trade-Off with Profitability:** Tests whether carrying a heavier load lowers Return on Equity (`ROE`) or increases daily price volatility.
+### Variables and Formulas
+- **Mean Shock and Median Shock:** Average and middle reaction shock values across all 167 companies.
+
+$$\text{Mean Shock} = \frac{1}{167}\sum_{i=1}^{167} \text{Shock}_i \qquad \text{and} \qquad \text{Median Shock} = Q_{50\text{ percent}}(\text{Shock})$$
+
+### Method
+- We inspect the sorted shock curve across **all 167 companies** (`Mean = -0.00548`, `Median = -0.00103`) and compare three size groups.
+
+### Chart 1: Reaction Shock Curve Across All 167 Companies
+![Question 7 Chart 1](question_7/q7_chart_1_sorted_shocks_167.svg)
+
+- **Variables in this chart:** All 167 companies from `#1` to `#167` on the horizontal axis and `Reaction Shock Value` on the vertical axis.
+- **What it proves:** Surprises are balanced around zero rather than leaning to one side.
+- **How the chart looks:** An orange curve rising across the dashed gray zero line.
+
+### Chart 2: Surprise Bias Across Large, Medium, and Small Firms
+![Question 7 Chart 2](question_7/q7_chart_2_bias_by_size.svg)
+
+- **Variables in this chart:** Company size groups (`Large`, `Medium`, `Small`) on the horizontal axis and `Reaction Shock Value` on the vertical axis.
+- **What it proves:** Surprise centers stay near zero across large, medium, and small firms.
+- **How the chart looks:** Three boxes with middle lines close to zero.
+
+### Conclusion
+> Across all 167 companies, average (`-0.00548`) and middle (`-0.00103`) shock values sit near zero, showing no strong one-sided bias.
+
+---
+
+## Question 8: Are Firms with Higher Debt and Capital Load More Volatile?
+
+### Variables and Formulas
+- **Debt and Valuation Capital Load:** Market capitalization divided by valuation multiple.
+- **Profitability and Volatility:** Return on equity (`percent`) and daily price volatility (`percent`).
 
 $$\text{Debt and Valuation Capital Load}_i = \frac{\text{Market Capitalization}_i}{\text{Price to Earnings Ratio}_i}$$
 
-### Why Did We Choose This Evaluation Method? (Proof and Logic)
-- Separating the two questions with a **167-Company Scatter Plot** (`Debt Load vs. ROE`, `r = -0.7563`) and a **Group Box Plot** (`High-Debt-Load` vs. `Low-Debt-Load` Volatility, `r = -0.0212`) proves that heavy capital load hurts net equity return without automatically inflating daily price swings.
+### Method
+- We plot **all 167 companies** comparing capital load against return on equity (`r = -0.7563`) and against daily price volatility (`r = -0.0212`).
 
-### Chart 1: Debt & Capital Load vs. Return on Equity (All 167 Companies)
+### Chart 1: Debt & Capital Load vs. Return on Equity (All 167 Firms)
 ![Question 8 Chart 1](question_8/q8_chart_1_debt_vs_roe_scatter.svg)
-- **What does this chart find?** The downward red trend line (`r = -0.7563`) proves that as debt and capital load grows heavier, Return on Equity declines.
-- **What relationship is solved?** How capital load affects company profit efficiency.
-- **Variables compared:** `Log10 Debt and Valuation Capital Load` versus `Return on Equity Percentage (%)`.
 
-### Chart 2: Price Volatility Comparison Between Higher-Debt-Load and Lower-Debt-Load Firms
-![Question 8 Chart 2](question_8/q8_chart_2_volatility_by_debt_group.svg)
-- **What does this chart find?** Both groups have very similar median daily volatility (`r = -0.0212`).
-- **What relationship is solved?** Whether higher debt load makes daily stock prices jump more.
-- **Variables compared:** Capital load group (`Higher Load` vs. `Lower Load`) versus `Daily Price Volatility (%)`.
+- **Variables in this chart:** `Log10 Debt and Valuation Capital Load` on the horizontal axis and `Return on Equity (percent)` on the vertical axis.
+- **What it proves:** Heavier capital load is linked with lower return on equity.
+- **How the chart looks:** Red dots sloping downward along a red dashed line.
 
-### Conclusion for Question 8
-> Higher debt and capital load strongly lowers Return on Equity (`r = -0.7563`) across the **167 semiconductor companies**, while having weak direct impact on daily price volatility (`r = -0.0212`).
+### Chart 2: Debt & Capital Load vs. Daily Price Volatility (All 167 Firms)
+![Question 8 Chart 2](question_8/q8_chart_2_debt_vs_volatility_scatter.svg)
+
+- **Variables in this chart:** `Log10 Debt and Valuation Capital Load` on the horizontal axis and `Daily Price Volatility (percent)` on the vertical axis.
+- **What it proves:** Higher capital load has little direct link with daily price volatility.
+- **How the chart looks:** Purple dots with a nearly flat red dashed trend line.
+
+### Conclusion
+> Heavier capital load lowers return on equity (`r = -0.7563`) while having weak direct link with daily volatility (`r = -0.0212`).
 
 ---
 
-## Question 9: What Happened to Companies with Price-to-Book Below 1, and How Do All Indicators Connect?
+## Question 9: How Do Price-to-Book Multiples Connect to Capital Load and Returns?
 
-### Simple Meaning of Variables and Formulas
-- **Price to Book Value Multiple (PBR):** Compares a company's market value against its equity return base. Firms with `PBR < 1` trade below `1.0`.
-- **Integrated Sector View:** Connects valuation (`PBR`, `PE`), financial load (`Debt Load`), and profitability (`ROE`) across all 167 firms.
+### Variables and Formulas
+- **Price to Book Value Multiple:** Market value relative to equity return base.
 
 $$\text{Price to Book Value Multiple}_i = \frac{\text{Market Capitalization}_i}{|\text{Return on Equity}_i|}$$
 
-### Why Did We Choose This Evaluation Method? (Proof and Logic)
-- Combining a **167-Company Integrated Scatter Plot** (`PBR` vs. `Debt Load`, `r = 0.9998`) with a **Group Box Plot** comparing `PBR < 1` firms (`n=0`) against `PBR >= 1` firms (`n=167`) shows both the sector-wide structure and how low-multiple firms perform.
+### Method
+- We analyze **all 167 companies** using a scatter plot (`r = 0.9998`) and compare three equal valuation-multiple tiers (`Lowest`, `Middle`, `Highest`).
 
-### Chart 1: Price-to-Book Multiple vs. Debt & Capital Load (All 167 Companies)
+### Chart 1: Price-to-Book Multiple vs. Debt & Capital Load (All 167 Firms)
 ![Question 9 Chart 1](question_9/q9_chart_1_pbr_vs_debt_scatter.svg)
-- **What does this chart find?** All 167 dots follow a strong upward line (`r = 0.9998`), showing that book-value multiples scale directly with capital load.
-- **What relationship is solved?** How valuation multiples connect to capital structure across the full sector.
-- **Variables compared:** `Log10 Debt and Valuation Capital Load` versus `Log10 Price to Book Value Multiple`.
 
-### Chart 2: Return Comparison for PBR < 1 Firms vs. PBR >= 1 Firms
-![Question 9 Chart 2](question_9/q9_chart_2_low_vs_high_pbr_returns.svg)
-- **What does this chart find?** It compares the return spread of companies with `PBR < 1` (`n=0`) against companies with `PBR >= 1` (`n=167`).
-- **What relationship is solved?** Whether low-multiple stocks recover or lag behind higher-multiple peers.
-- **Variables compared:** Multiple group (`PBR < 1` vs. `PBR >= 1`) versus `Company Return (%)`.
+- **Variables in this chart:** `Log10 Debt and Valuation Capital Load` on the horizontal axis and `Log10 Price to Book Value Multiple` on the vertical axis.
+- **What it proves:** Book-value multiples rise closely with capital load across the sector.
+- **How the chart looks:** Purple dots aligned closely along a rising red dashed line.
 
-### Conclusion for Question 9
-> Across all **167 semiconductor companies**, `Price to Book Value Multiple` moves closely with capital load (`r = 0.9998`) and inversely with profitability (`r = -0.7678`), clearly separating low-multiple firms (`n=0`) from higher-valued sector peers (`n=167`).
+### Chart 2: Returns Across Lowest, Middle, and Highest PBR Tiers
+![Question 9 Chart 2](question_9/q9_chart_2_pbr_tiers_returns.svg)
+
+- **Variables in this chart:** Three valuation tiers (`Lowest PBR Tier`, `Middle PBR Tier`, `Highest PBR Tier`) on the horizontal axis and `Company Return (percent)` on the vertical axis.
+- **What it proves:** Return spreads appear across low, middle, and high valuation tiers.
+- **How the chart looks:** Three side-by-side boxes with middle lines and percentile whiskers.
+
+### Conclusion
+> Book-value multiples move closely with capital load (`r = 0.9998`) and inversely with profitability (`r = -0.7678`) across all 167 companies.
 
 ---
 
-## Overall Conclusion Across All 167 Semiconductor Companies (Questions 1 to 9)
+## Overall Conclusion (Questions 1 to 9)
 
-1. **Market Structure and Newcomers (Question 1):** Sector market value is strongly concentrated (`HHI = 0.0073`) in established leaders, while younger newcomers remain smaller in scale and show active rank movement.
-2. **Wide Return Differences (Question 2):** Returns vary widely across the 167 firms (`STD = 5.339%`, `IQR = 2.655%`), making careful company selection essential.
-3. **Liquidity and Sub-Groups (Questions 3 & 4):** Bigger companies attract much higher trading volume (`r = 0.9867`), whereas higher trading volume alone does not create higher daily price volatility (`r = -0.0181`).
-4. **Profitability and News Speed (Questions 5, 6 & 7):** Higher profitability supports higher valuation (`r = 0.9975`), and earnings reaction shocks move stock prices almost one-to-one (`r = 0.9967`) with balanced two-sided surprises around zero.
-5. **Capital Load and Valuation Balance (Questions 8 & 9):** Heavier capital and debt load reduces return on equity (`r = -0.7563`), so combining solid profitability with controlled financial load produces the healthiest company profile.
+- Across all **167 semiconductor companies**, top firms hold most of the sector value while Top-30 rankings shift as prices change.
+- Wide return spreads across firms mean company choice matters, and bigger firms trade more actively without automatically having higher daily price volatility.
+- Higher profitability supports higher valuation, reaction shocks align closely with stock returns with balanced two-sided surprises, and heavier capital load lowers return on equity.
 
 ---
 
 ## Client Summary Without Statistical Terms
 
-Here is what our study of all **167 semiconductor companies** means in simple, everyday business language:
-
-- **Big established companies hold most of the industry's value:** A small group of large, established chip makers makes up most of the sector's money and daily trading, while newer companies are much smaller and still growing.
-- **Choosing the right company matters a lot:** Companies in this industry do not grow at the same speed. Some companies gain strongly while others fall behind, so picking carefully makes a big difference.
-- **Busy trading and company news move prices fast:** When company news arrives and many shares are bought and sold at once, stock prices react right away. However, a stock being traded heavily does not by itself mean its price jumps wildly every day.
-- **Profitable companies with manageable debt are healthier:** Companies that earn strong profit on their own money receive better market valuations, while companies carrying heavy debt and capital weight tend to earn less profit.
+- **Big companies lead the market:** Large chip firms hold most of the money and daily trading, while ranks among the top 30 companies change over time.
+- **Picking the right company matters:** Some chip companies gain much more than others, so choosing carefully is important.
+- **News and busy trading move prices:** Active trading and company news go with fast price moves, while heavy trading alone does not make daily prices jump wildly.
+- **Profit and debt balance matters:** Companies with strong profit get higher value, while heavy debt and capital load reduce return on equity.

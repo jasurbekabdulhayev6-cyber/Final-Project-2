@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="980" viewBox="0 0 1220 980">
+<rect width="1220" height="980" fill="#ffffff"/>
+<text x="55" y="34" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#111827">Question 1 - Chart 1: Top-30 Companies Rank Change (Start vs. End)</text>
+<text x="55" y="56" font-family="Arial, sans-serif" font-size="12" fill="#4b5563">Shows rank movement from period start to period end among Top-30 semiconductor firms</text>
+<line x1="310" y1="90" x2="310" y2="915" stroke="#111827" stroke-width="2.2"/>
+<line x1="880" y1="90" x2="880" y2="915" stroke="#111827" stroke-width="2.2"/>
+<text x="310" y="76" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#111827">Start of Period Rank</text>
+<text x="880" y="76" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#111827">End of Period Rank</text>
+<line x1="310" y1="196.5" x2="880" y2="90.0" stroke="#16a34a" stroke-width="2.2" stroke-opacity="0.85"/>
+<circle cx="310" cy="196.5" r="4.2" fill="#16a34a"/>
+<circle cx="880" cy="90.0" r="4.2" fill="#16a34a"/>
+<text x="298" y="200.5" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#111827">Start #5: </text>
+<text x="892" y="94.0" text-anchor="start" font-family="Arial, sans-serif" font-size="11" fill="#111827">End #1:  (Up +4, 290.7B)</text>
+<line x1="310" y1="169.8" x2="880" y2="118.4" stroke="#16a34a" stroke-width="2.2" stroke-opacity="0.85"/>
+<circle cx="310" cy="169.8" r="4.2" fill="#16a34a"/>
+<circle cx="880" cy="118.4" r="4.2" fill="#16a34a"/>
+<text x="298" y="173.8" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#111827">Start #4: </text>
+<text x="892" y="122.4" text-anchor="start" font-family="Arial, sans-serif" font-size="11" fill="#111827">End #2:  (Up +2, 287.7B)</text>
+<line x1="310" y1="143.2" x2="880" y2="146.9" stroke="#2563eb" stroke-width="2.2" stroke-opacity="0.85"/>
+<circle cx="310" cy="143.2" r="4.2" fill="#2563eb"/>
+<circle cx="880" cy="146.9" r="4.2" fill="#2563eb"/>
+<text x="298" y="147.2" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#111827">Start #3: </text>
+<text x="892" y="150.9" text-anchor="start" font-family="Arial, sans-serif" font-size="11" fill="#111827">End #3:  (Same 0, 284.8B)</text>
+<line x1="310" y1="90.0" x2="880" y2="175.3" stroke="#dc2626" stroke-width="2.2" stroke-opacity="0.85"/>
+<circle cx="310" cy="90.0" r="4.2" fill="#dc2626"/>
+<circle cx="880" cy="175.3" r="4.2" fill="#dc2626"/>
+<text x="298" y="94.0" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#111827">Start #1: </text>
+<text x="892" y="179.3" text-anchor="start" font-family="Arial, sans-serif" font-size="11" fill="#111827">End #4:  (Down -3, 281.8B)</text>
+<line x1="310" y1="409.4" x2="880" y2="203.8" stroke="#16a34a" stroke-width="2.2" stroke-opacity="0.85"/>
+<circle cx="310" cy="409.4" r="4.2" fill="#16a34a"/>
+<circle cx="880" cy="203.8" r="4.2" fill="#16a34a"/>
+<text x="298" y="413.4" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#111827">Start #13: </text>
+<text x="892" y="207.8" text-anchor="start" font-family="Arial, sans-serif" font-size="11" fill="#111827">End #5:  (Up +8, 278.9B)</text>
+<line x1="310" y1="302.9" x2="880" y2="232.2" stroke="#16a34a" stroke-width="2.2" stroke-opacity="0.85"/>
+<circle cx="310" cy="302.9" r="4.2" fill="#16a34a"/>
+<circle cx="880" cy="232.2" r="4.2" fill="#16a34a"/>
+<text x="298" y="306.9" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#111827">Start #9: </text>
+<text x="892" y="236.2" text-anchor="start" font-family="Arial, sans-serif" font-size="11" fill="#111827">End #6:  (Up +3, 276.0B)</text>
+<line x1="310" y1="276.3" x2="880" y2="260.7" stroke="#16a34a" stroke-width="2.2" stroke-opacity="0.85"/>
+<circle cx="310" cy="276.3" r="4.2" fill="#16a34a"/>
+<circle cx="880" cy="260.7" r="4.2" fill="#16a34a"/>
+<text x="298" y="280.3" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#111827">Start #8: </text>
+<text x="892" y="264.7" text-anchor="start" font-family="Arial, sans-serif" font-size="11" fill="#111827">End #7:  (Up +1, 273.0B)</text>
+<line x1="310" y1="223.1" x2="880" y2="289.1" stroke="#dc2626" stroke-width="2.2" stroke-opacity="0.85"/>
+<circle cx="310" cy="223.1" r="4.2" fill="#dc2626"/>
+<circle cx="880" cy="289.1" r="4.2" fill="#dc2626"/>
+<text x="298" y="227.1" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#111827">Start #6: </text>
+<text x="892" y="293.1" text-anchor="start" font-family="Arial, sans-serif" font-size="11" fill="#111827">End #8:  (Down -2, 270.1B)</text>
+<line x1="310" y1="116.6" x2="880" y2="317.6" stroke="#dc2626" stroke-width="2.2" stroke-opacity="0.85"/>
+<circle cx="310" cy="116.6" r="4.2" fill="#dc2626"/>
+<circle cx="880" cy="317.6" r="4.2" fill="#dc2626"/>
+<text x="298" y="120.6" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#111827">Start #2: </text>
+<text x="892" y="321.6" text-anchor="start" font-family="Arial, sans-serif" font-size="11" fill="#111827">End #9:  (Down -7, 267.1B)</text>
+<line x1="310" y1="436.0" x2="880" y2="346.0" stroke="#16a34a" stroke-width="2.2" stroke-opacity="0.85"/>
+<circle cx="310" cy="436.0" r="4.2" fill="#16a34a"/>
+<circle cx="880" cy="346.0" r="4.2" fill="#16a34a"/>
+<text x="298" y="440.0" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#111827">Start #14: </text>
+<text x="892" y="350.0" text-anchor="start" font-family="Arial, sans-serif" font-size="11" fill="#111827">End #10:  (Up +4, 264.2B)</text>
+<line x1="310" y1="382.7" x2="880" y2="374.5" stroke="#16a34a" stroke-width="2.2" stroke-opacity="0.85"/>
+<circle cx="310" cy="382.7" r="4.2" fill="#16a34a"/>
+<circle cx="880" cy="374.5" r="4.2" fill="#16a34a"/>
+<text x="298" y="386.7" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#111827">Start #12: </text>
+<text x="892" y="378.5" text-anchor="start" font-family="Arial, sans-serif" font-size="11" fill="#111827">End #11:  (Up +1, 261.3B)</text>
+<line x1="310" y1="356.1" x2="880" y2="402.9" stroke="#dc2626" stroke-width="2.2" stroke-opacity="0.85"/>
+<circle cx="310" cy="356.1" r="4.2" fill="#dc2626"/>
+<circle cx="880" cy="402.9" r="4.2" fill="#dc2626"/>
+<text x="298" y="360.1" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#111827">Start #11: </text>
+<text x="892" y="406.9" text-anchor="start" font-family="Arial, sans-serif" font-size="11" fill="#111827">End #12:  (Down -1, 258.3B)</text>
+<line x1="310" y1="249.7" x2="880" y2="431.4" stroke="#dc2626" stroke-width="2.2" stroke-opacity="0.85"/>
+<circle cx="310" cy="249.7" r="4.2" fill="#dc2626"/>
+<circle cx="880" cy="431.4" r="4.2" fill="#dc2626"/>
+<text x="298" y="253.7" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#111827">Start #7: </text>
+<text x="892" y="435.4" text-anchor="start" font-family="Arial, sans-serif" font-size="11" fill="#111827">End #13:  (Down -6, 255.4B)</text>
+<line x1="310" y1="595.6" x2="880" y2="459.8" stroke="#16a34a" stroke-width="2.2" stroke-opacity="0.85"/>
+<circle cx="310" cy="595.6" r="4.2" fill="#16a34a"/>
+<circle cx="880" cy="459.8" r="4.2" fill="#16a34a"/>
+<text x="298" y="599.6" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#111827">Start #20: </text>
+<text x="892" y="463.8" text-anchor="start" font-family="Arial, sans-serif" font-size="11" fill="#111827">End #14:  (Up +6, 252.4B)</text>
+<line x1="310" y1="489.2" x2="880" y2="488.3" stroke="#16a34a" stroke-width="2.2" stroke-opacity="0.85"/>
+<circle cx="310" cy="489.2" r="4.2" fill="#16a34a"/>
+<circle cx="880" cy="488.3" r="4.2" fill="#16a34a"/>
+<text x="298" y="493.2" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#111827">Start #16: </text>
+<text x="892" y="492.3" text-anchor="start" font-family="Arial, sans-serif" font-size="11" fill="#111827">End #15:  (Up +1, 249.5B)</text>
+<line x1="310" y1="515.8" x2="880" y2="516.7" stroke="#16a34a" stroke-width="2.2" stroke-opacity="0.85"/>
+<circle cx="310" cy="515.8" r="4.2" fill="#16a34a"/>
+<circle cx="880" cy="516.7" r="4.2" fill="#16a34a"/>
+<text x="298" y="519.8" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#111827">Start #17: </text>
+<text x="892" y="520.7" text-anchor="start" font-family="Arial, sans-serif" font-size="11" fill="#111827">End #16:  (Up +1, 246.6B)</text>
+<line x1="310" y1="462.6" x2="880" y2="545.2" stroke="#dc2626" stroke-width="2.2" stroke-opacity="0.85"/>
+<circle cx="310" cy="462.6" r="4.2" fill="#dc2626"/>
+<circle cx="880" cy="545.2" r="4.2" fill="#dc2626"/>
+<text x="298" y="466.6" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#111827">Start #15: </text>
+<text x="892" y="549.2" text-anchor="start" font-family="Arial, sans-serif" font-size="11" fill="#111827">End #17:  (Down -2, 243.6B)</text>
+<line x1="310" y1="329.5" x2="880" y2="573.6" stroke="#dc2626" stroke-width="2.2" stroke-opacity="0.85"/>
+<circle cx="310" cy="329.5" r="4.2" fill="#dc2626"/>
+<circle cx="880" cy="573.6" r="4.2" fill="#dc2626"/>
+<text x="298" y="333.5" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#111827">Start #10: </text>
+<text x="892" y="577.6" text-anchor="start" font-family="Arial, sans-serif" font-size="11" fill="#111827">End #18:  (Down -8, 240.7B)</text>
+<line x1="310" y1="675.5" x2="880" y2="602.1" stroke="#16a34a" stroke-width="2.2" stroke-opacity="0.85"/>
+<circle cx="310" cy="675.5" r="4.2" fill="#16a34a"/>
+<circle cx="880" cy="602.1" r="4.2" fill="#16a34a"/>
+<text x="298" y="679.5" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#111827">Start #23: </text>
+<text x="892" y="606.1" text-anchor="start" font-family="Arial, sans-serif" font-size="11" fill="#111827">End #19:  (Up +4, 237.7B)</text>
+<line x1="310" y1="622.3" x2="880" y2="630.5" stroke="#16a34a" stroke-width="2.2" stroke-opacity="0.85"/>
+<circle cx="310" cy="622.3" r="4.2" fill="#16a34a"/>
+<circle cx="880" cy="630.5" r="4.2" fill="#16a34a"/>
+<text x="298" y="626.3" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#111827">Start #21: </text>
+<text x="892" y="634.5" text-anchor="start" font-family="Arial, sans-serif" font-size="11" fill="#111827">End #20:  (Up +1, 234.8B)</text>
+<line x1="310" y1="648.9" x2="880" y2="659.0" stroke="#16a34a" stroke-width="2.2" stroke-opacity="0.85"/>
+<circle cx="310" cy="648.9" r="4.2" fill="#16a34a"/>
+<circle cx="880" cy="659.0" r="4.2" fill="#16a34a"/>
+<text x="298" y="652.9" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#111827">Start #22: </text>
+<text x="892" y="663.0" text-anchor="start" font-family="Arial, sans-serif" font-size="11" fill="#111827">End #21:  (Up +1, 231.9B)</text>
+<line x1="310" y1="542.4" x2="880" y2="687.4" stroke="#dc2626" stroke-width="2.2" stroke-opacity="0.85"/>
+<circle cx="310" cy="542.4" r="4.2" fill="#dc2626"/>
+<circle cx="880" cy="687.4" r="4.2" fill="#dc2626"/>
+<text x="298" y="546.4" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#111827">Start #18: </text>
+<text x="892" y="691.4" text-anchor="start" font-family="Arial, sans-serif" font-size="11" fill="#111827">End #22:  (Down -4, 228.9B)</text>
+<line x1="310" y1="835.2" x2="880" y2="715.9" stroke="#16a34a" stroke-width="2.2" stroke-opacity="0.85"/>
+<circle cx="310" cy="835.2" r="4.2" fill="#16a34a"/>
+<circle cx="880" cy="715.9" r="4.2" fill="#16a34a"/>
+<text x="298" y="839.2" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#111827">Start #29: </text>
+<text x="892" y="719.9" text-anchor="start" font-family="Arial, sans-serif" font-size="11" fill="#111827">End #23:  (Up +6, 226.0B)</text>
+<line x1="310" y1="702.1" x2="880" y2="744.3" stroke="#2563eb" stroke-width="2.2" stroke-opacity="0.85"/>
+<circle cx="310" cy="702.1" r="4.2" fill="#2563eb"/>
+<circle cx="880" cy="744.3" r="4.2" fill="#2563eb"/>
+<text x="298" y="706.1" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#111827">Start #24: </text>
+<text x="892" y="748.3" text-anchor="start" font-family="Arial, sans-serif" font-size="11" fill="#111827">End #24:  (Same 0, 223.0B)</text>
+<line x1="310" y1="755.3" x2="880" y2="772.8" stroke="#16a34a" stroke-width="2.2" stroke-opacity="0.85"/>
+<circle cx="310" cy="755.3" r="4.2" fill="#16a34a"/>
+<circle cx="880" cy="772.8" r="4.2" fill="#16a34a"/>
+<text x="298" y="759.3" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#111827">Start #26: </text>
+<text x="892" y="776.8" text-anchor="start" font-family="Arial, sans-serif" font-size="11" fill="#111827">End #25:  (Up +1, 220.1B)</text>
+<line x1="310" y1="728.7" x2="880" y2="801.2" stroke="#dc2626" stroke-width="2.2" stroke-opacity="0.85"/>
+<circle cx="310" cy="728.7" r="4.2" fill="#dc2626"/>
+<circle cx="880" cy="801.2" r="4.2" fill="#dc2626"/>
+<text x="298" y="732.7" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#111827">Start #25: </text>
+<text x="892" y="805.2" text-anchor="start" font-family="Arial, sans-serif" font-size="11" fill="#111827">End #26:  (Down -1, 217.2B)</text>
+<line x1="310" y1="569.0" x2="880" y2="829.7" stroke="#dc2626" stroke-width="2.2" stroke-opacity="0.85"/>
+<circle cx="310" cy="569.0" r="4.2" fill="#dc2626"/>
+<circle cx="880" cy="829.7" r="4.2" fill="#dc2626"/>
+<text x="298" y="573.0" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#111827">Start #19: </text>
+<text x="892" y="833.7" text-anchor="start" font-family="Arial, sans-serif" font-size="11" fill="#111827">End #27:  (Down -8, 214.2B)</text>
+<line x1="310" y1="915.0" x2="880" y2="858.1" stroke="#16a34a" stroke-width="2.2" stroke-opacity="0.85"/>
+<circle cx="310" cy="915.0" r="4.2" fill="#16a34a"/>
+<circle cx="880" cy="858.1" r="4.2" fill="#16a34a"/>
+<text x="298" y="919.0" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#111827">Start #32: </text>
+<text x="892" y="862.1" text-anchor="start" font-family="Arial, sans-serif" font-size="11" fill="#111827">End #28:  (Up +4, 211.3B)</text>
+<line x1="310" y1="861.8" x2="880" y2="886.6" stroke="#16a34a" stroke-width="2.2" stroke-opacity="0.85"/>
+<circle cx="310" cy="861.8" r="4.2" fill="#16a34a"/>
+<circle cx="880" cy="886.6" r="4.2" fill="#16a34a"/>
+<text x="298" y="865.8" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#111827">Start #30: </text>
+<text x="892" y="890.6" text-anchor="start" font-family="Arial, sans-serif" font-size="11" fill="#111827">End #29:  (Up +1, 208.4B)</text>
+<line x1="310" y1="888.4" x2="880" y2="915.0" stroke="#16a34a" stroke-width="2.2" stroke-opacity="0.85"/>
+<circle cx="310" cy="888.4" r="4.2" fill="#16a34a"/>
+<circle cx="880" cy="915.0" r="4.2" fill="#16a34a"/>
+<text x="298" y="892.4" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#111827">Start #31: </text>
+<text x="892" y="919.0" text-anchor="start" font-family="Arial, sans-serif" font-size="11" fill="#111827">End #30:  (Up +1, 205.4B)</text>
+<text x="55" y="960" font-family="Arial, sans-serif" font-size="12" fill="#16a34a" font-weight="bold">Green = Moved Up</text>
+<text x="240" y="960" font-family="Arial, sans-serif" font-size="12" fill="#dc2626" font-weight="bold">Red = Moved Down</text>
+<text x="430" y="960" font-family="Arial, sans-serif" font-size="12" fill="#2563eb" font-weight="bold">Blue = Same Rank</text>
+</svg>
