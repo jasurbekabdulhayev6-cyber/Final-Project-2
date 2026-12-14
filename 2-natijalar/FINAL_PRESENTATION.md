@@ -10,7 +10,8 @@ Simple overview of the semiconductor analysis across 167 companies, with formula
 - Direction: Track Top-10 companies, see how many stayed, newly entered, or dropped out, and how their ranks shifted.
 $$\text{Rank Change}_i = \text{StartRank}_i - \text{EndRank}_i, \qquad \text{Share}_i = \frac{\text{MarketCap}_i}{\sum_{j=1}^{167} \text{MarketCap}_j}$$
 
-> **Variables:** Rank Change_i | StartRank_i | EndRank_i | Share_i | MarketCap_i
+> **Variables:** Rank Change_i = rank shift (+ up / - down) | StartRank_i = starting rank | EndRank_i = ending rank | Share_i = company market cap share | MarketCap_i = market capitalization
+
 
 ### Chart 1: Top-10 Companies (Stayed vs. New vs. Dropped)
 ![Question 1 Chart 1](question_1/q1_bar_1_top10_turnover.svg)
@@ -32,7 +33,8 @@ $$\text{Rank Change}_i = \text{StartRank}_i - \text{EndRank}_i, \qquad \text{Sha
 - Direction: Compare equal-weighted and size-weighted returns and see return spread across size tiers.
 $$\bar{R}_{\text{EW}} = \frac{1}{N}\sum_{i=1}^{N} R_i, \qquad \bar{R}_{\text{VW}} = \sum_{i=1}^{N} w_i R_i$$
 
-> **Variables:** \bar{R}_{EW} | \bar{R}_{VW} | R_i | w_i | N
+> **Variables:** R_EW_bar = equal-weighted average return | R_VW_bar = size-weighted average return | R_i = company return | w_i = size weight | N = number of companies (167)
+
 
 ### Chart 1: Return Line Across All 167 Companies
 ![Question 2 Chart 1](question_2/q2_chart_1_all_167_returns.svg)
@@ -54,7 +56,8 @@ $$\bar{R}_{\text{EW}} = \frac{1}{N}\sum_{i=1}^{N} R_i, \qquad \bar{R}_{\text{VW}
 - Direction: Check how company size relates to trading volume and compare returns across trading groups.
 $$\log_{10}(\text{Volume}_i) = \beta_0 + \beta_1 \log_{10}(\text{MarketCap}_i) + \varepsilon_i$$
 
-> **Variables:** \log_{10}(Volume_i) | \log_{10}(MarketCap_i) | \beta_0 | \beta_1 | \varepsilon_i
+> **Variables:** log10(Volume_i) = log10 daily trading volume | log10(MarketCap_i) = log10 company size | beta_0 = intercept | beta_1 = slope | epsilon_i = error term
+
 
 ### Chart 1: Company Size vs. Daily Trading Activity
 ![Question 3 Chart 1](question_3/q3_chart_1_scatter_size_volume.svg)
@@ -76,7 +79,8 @@ $$\log_{10}(\text{Volume}_i) = \beta_0 + \beta_1 \log_{10}(\text{MarketCap}_i) +
 - Direction: Look at trading volume jumps and check how trading activity relates to price swings.
 $$\text{Spike Threshold} = \mu_V + 1.5\sigma_V$$
 
-> **Variables:** Spike Threshold | \mu_V | \sigma_V
+> **Variables:** Spike Threshold = sharp volume jump cutoff | mu_V = average trading volume | sigma_V = trading volume spread
+
 
 ### Chart 1: Daily Trading Activity vs. Daily Price Swing
 ![Question 4 Chart 1](question_4/q4_chart_1_volume_vs_volatility.svg)
@@ -98,7 +102,8 @@ $$\text{Spike Threshold} = \mu_V + 1.5\sigma_V$$
 - Direction: See how profitability (`ROE`) relates to market valuation (`PE`).
 $$\text{PE}_i = \beta_0 + \beta_1 \text{ROE}_i + \varepsilon_i$$
 
-> **Variables:** PE_i | ROE_i | \beta_0 | \beta_1 | \varepsilon_i
+> **Variables:** PE_i = price-to-earnings multiple | ROE_i = return on equity (profit rate) | beta_0 = intercept | beta_1 = profitability slope | epsilon_i = error term
+
 
 ### Chart 1: Company Profit Rate vs. Market Price Multiple
 ![Question 5 Chart 1](question_5/q5_chart_1_roe_vs_pe_scatter.svg)
@@ -120,7 +125,8 @@ $$\text{PE}_i = \beta_0 + \beta_1 \text{ROE}_i + \varepsilon_i$$
 - Direction: Trace how surprise reaction relates to stock return and how returns move across 21 days (`-10` to `+10`).
 $$S_i = R_i \times \log_{10}(\text{Volume}_i), \qquad \text{CAR}_i(-10, +10) = \sum_{t=-10}^{+10} R_{i,t}$$
 
-> **Variables:** \log_{10}(Volume_i) | \log_{10}(MarketCap_i) | \beta_0 | \beta_1 | \varepsilon_i
+> **Variables:** S_i = reaction shock force | R_i = stock return | log10(Volume_i) = log10 trading volume | CAR_i(-10, +10) = 21-day cumulative return
+
 
 ### Chart 1: News Surprise Force vs. Stock Return
 ![Question 6 Chart 1](question_6/q6_chart_1_shock_vs_return_scatter.svg)
@@ -142,7 +148,8 @@ $$S_i = R_i \times \log_{10}(\text{Volume}_i), \qquad \text{CAR}_i(-10, +10) = \
 - Direction: Check whether surprises lean one way or stay balanced around zero.
 $$\bar{S} = \frac{1}{N}\sum_{i=1}^{N} S_i$$
 
-> **Variables:** \bar{S} | S_i | N
+> **Variables:** S_bar = average shock score | S_i = company shock score | N = number of companies (167)
+
 
 ### Chart 1: News Surprise Force Across All 167 Companies
 ![Question 7 Chart 1](question_7/q7_chart_1_sorted_shocks_167.svg)
@@ -158,7 +165,8 @@ $$\bar{S} = \frac{1}{N}\sum_{i=1}^{N} S_i$$
 - Direction: Check how capital weight relates to profit rate (`ROE`) and daily price swings.
 $$\text{ROE}_i = \alpha_0 + \alpha_1 \log_{10}(L_i) + u_i, \qquad \text{Volatility}_i = \gamma_0 + \gamma_1 \log_{10}(L_i) + v_i$$
 
-> **Variables:** ROE_i | Volatility_i | \log_{10}(L_i) | \alpha_1, \gamma_1
+> **Variables:** ROE_i = profit rate on equity | Volatility_i = daily price swing size | log10(L_i) = log10 capital / debt weight | alpha_1, gamma_1 = slope coefficients
+
 
 ### Chart 1: Debt & Capital Weight vs. Profit Rate
 ![Question 8 Chart 1](question_8/q8_chart_1_debt_vs_roe_scatter.svg)
@@ -180,7 +188,8 @@ $$\text{ROE}_i = \alpha_0 + \alpha_1 \log_{10}(L_i) + u_i, \qquad \text{Volatili
 - Direction: Look at how returns compare across low, medium, and high Price-to-Book groups.
 $$\text{PBR}_i = \frac{\text{Market Value}_i}{\text{Book Value}_i}$$
 
-> **Variables:** PBR_i | Market Value_i | Book Value_i
+> **Variables:** PBR_i = price-to-book ratio | Market Value_i = stock market value | Book Value_i = accounting book value
+
 
 ### Chart 2: Returns Across Low, Medium, and High Price-to-Book Groups
 ![Question 9 Chart 2](question_9/q9_chart_2_pbr_tiers_returns.svg)
