@@ -4,37 +4,27 @@ This presentation examines **all 167 semiconductor companies** (`Semiconductors 
 
 ---
 
-## Question 1: How Did Rankings Change Among Top-30 Companies, and How Many Stayed vs. Newly Entered?
+## Question 1: Top-10 Companies and Their Rank Changes
 
-### Simple Explanation of Terms and Formulas (Before the Charts)
-- **Market Capitalization:** Meaning: The total value of a company on the stock market (`Share Price` times `Number of Shares`). Role: Tells us which company is bigger or smaller.
-- **Starting Rank and Ending Rank:** Meaning: A company's size place from `#1` (biggest) to `#167` (smallest) at the start and end of the period. Role: Shows who moved up and who moved down.
-- **Stayed vs. Newly Entered Top-30:** Meaning: Compares how many companies stayed inside the Top-30 (`0` firms, `0.0 percent`) against how many new companies entered (`0` firms, `0.0 percent`) and dropped out (`0` firms). Role: Measures leadership turnover.
-- **Concentration Index (HHI):** Meaning: A score from `0` to `1` showing if value is spread across many firms or held mostly by top leaders. Role: Proves how concentrated the sector is.
-
-$$\text{Sector Share}_i = \frac{\text{Market Capitalization}_i}{\sum_{j=1}^{167} \text{Market Capitalization}_j} \qquad \text{and} \qquad \text{Rank Change}_i = \text{Starting Rank}_i - \text{Ending Rank}_i$$
+### Simple Explanation of Terms
+- **Market Value (Market Cap):** Total value of a company on the stock market.
+- **Start Rank vs. End Rank:** Rank position from `#1` (largest) to the end of the list based on available data.
+- **Rank Change:** Positive (`+`) means the company moved up in rank; negative (`-`) means it moved down.
 
 ### Method
-- Using the available `q1_market_cap` and project data across the **semiconductor companies**, `0` companies stayed inside the Top-30, `0` new companies entered (`None`), and `0` companies dropped out (`None`), while overall sector concentration is measured with `HHI = 0.1428` and estimated share `12.50 percent`.
+- We compare company market values across the available dataset (`0` companies, `HHI = 0.0000`) and show the **Top-10** companies along with how their ranks changed (`0` stayed in Top-10, `0` newly entered Top-10, `0` left Top-10).
 
-### Chart 2: Total Sector Value Across All 167 Companies
-![Question 1 Chart 2](question_1/q1_chart_2_sector_share_167.svg)
+### Top-10 Companies Rank Changes
+| End Rank | Company | Start Rank | End Rank | Rank Change | Market Value |
+| --- | --- | --- | --- | --- | --- |
 
-- **What we are studying in this chart:** We are studying how total industry value is shared across all 167 semiconductor companies from smallest to largest.
-- **Variables in this chart:** All 167 companies ordered from `#1` (smallest) to `#167` (largest) on the horizontal axis, and `Cumulative Share of Sector Value (percent)` on the vertical axis.
-- **What this chart proves:** Most of the industry's value is held by the largest companies on the right side (`HHI = 0.1428`).
-- **How the chart looks:** A straight gray equal-share line against a blue curve that rises steeply toward `#167`.
-
-### Chart 3: How Many Companies Stayed vs. Newly Entered the Top-30?
-![Question 1 Chart 3](question_1/q1_chart_3_top30_retention.svg)
-
-- **What we are studying in this chart:** We are studying how many companies stayed inside the Top-30 versus how many new companies entered the Top-30.
-- **Variables in this chart:** Two categories (`Stayed in Top-30` and `Newly Entered Top-30`) on the horizontal axis, and `Number of Companies (Out of 30)` on the vertical axis.
-- **What this chart proves:** `0` companies (`0.0 percent`) stayed in the Top-30 and `0` new companies (`0.0 percent`) entered the Top-30, while `0` companies dropped out.
-- **How the chart looks:** Two clear bars (blue for stayed, green for newly entered) next to a summary box showing exact turnover details.
+### Key Top-10 Changes
+- **Stayed in Top-10:** `0` companies (None).
+- **Newly Entered Top-10:** `0` companies (None).
+- **Dropped Out of Top-10:** `0` companies (None).
 
 ### Conclusion
-> Across the recalculated Question 1 results, `0` companies stayed in the Top-30, `0` new companies entered, and `0` dropped out, while overall sector value across all 167 firms remains concentrated (`HHI = 0.1428`).
+> Top-10 rankings shift as company values change, while overall sector concentration remains `HHI = 0.0000`.
 ---
 
 ## Question 2: Did Return Differences Across All 167 Companies Widen or Narrow?
