@@ -4,6 +4,14 @@ Clear, plain-language guide to our 167 semiconductor companies across Questions 
 
 ---
 
+### Red Dashed Line = Average Direction Line (OLS Linear Regression Line)
+- **Meaning:** It is the OLS best-fit regression line ($\hat{Y} = \beta_0 + \beta_1 X$) drawn across the scatter plots that minimizes the squared vertical distances ($\min \sum_{i=1}^{n} (Y_i - \hat{Y}_i)^2$) from all data points to show the overall average trend.
+
+$$\hat{Y} = \beta_0 + \beta_1 X, \qquad \beta_1 = \frac{\sum_{i=1}^{n} (X_i - \bar{X})(Y_i - \bar{Y})}{\sum_{i=1}^{n} (X_i - \bar{X})^2}, \qquad \beta_0 = \bar{Y} - \beta_1 \bar{X}$$
+
+> **Variables:** Y_hat = predicted average value on the vertical axis | X = indicator on the horizontal axis | beta_1 = slope (upward or downward trend direction) | beta_0 = intercept | X_bar, Y_bar = sample means of X and Y | n = number of companies (167)
+
+---
 ## Question 1: Top-10 Semiconductor Companies and Their Rank Changes
 
 ### Simple Explanation & Direction
