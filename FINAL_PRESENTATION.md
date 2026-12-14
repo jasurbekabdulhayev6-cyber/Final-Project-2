@@ -6,22 +6,13 @@ This presentation examines **all 167 semiconductor companies** (`Semiconductors 
 
 ## Question 1: Top-10 Semiconductor Companies and Their Rank Changes
 
-### Simple Explanation of Terms
-- **Market Cap:** Total market value of a semiconductor company in billions.
-- **Start Rank vs. End Rank:** Rank position from `#1` (largest) to `#167` (smallest) across the semiconductor companies.
-- **Rank Change:** Positive (`+`) means moved up in rank; negative (`-`) means moved down in rank.
+![Question 1 Chart 1](2-natijalar/question_1/q1_bar_1_top10_turnover.svg)
 
-### Method
-- We rank all **167 semiconductor companies** by market value (`HHI = 0.0073`) and show the **Top-10** companies along with their rank changes (`3` stayed in Top-10, `7` newly entered Top-10, `7` left Top-10).
+![Question 1 Chart 2](2-natijalar/question_1/q1_bar_2_top10_rank_changes.svg)
 
-
-### Key Top-10 Changes
-- **Stayed in Top-10:** `3` companies (Company 164, Company 160, Company 159).
-- **Newly Entered Top-10:** `7` companies (Company 167 (#69 -> #1), Company 166 (#38 -> #2), Company 165 (#17 -> #3), Company 163 (#104 -> #5), Company 162 (#51 -> #6), Company 161 (#30 -> #7), Company 158 (#79 -> #10)).
-- **Dropped Out of Top-10:** `7` companies (Company 155 (#4 -> #13), Company 151 (#5 -> #17), Company 150 (#6 -> #18), Company 146 (#7 -> #22), Company 141 (#8 -> #27), Company 137 (#9 -> #31), Company 132 (#10 -> #36)).
-
-### Conclusion
-> Across `167` semiconductor companies, Top-10 rankings shift with company market values while overall sector concentration is `HHI = 0.0073`.
+- **Stayed in Top-10 (3):** semi five, Sapien Semiconductor, J&B
+- **Newly Entered Top-10 (7):** Hatchtech (#69 -> #1), Semits (#38 -> #2), Terra view (#17 -> #3), LK Chem (#104 -> #5), Samyang NCChem (#51 -> #6), iron device (#30 -> #7), IMT (#79 -> #10)
+- **Dropped Out of Top-10 (7):** fado (#4 -> #13), TEMC (#5 -> #17), micro to nano (#6 -> #18), JI Tech (#7 -> #22), SK Square (#8 -> #27), Open Edge Technology (#9 -> #31), high dip (#10 -> #36)
 ---
 
 ## Question 2: Did Return Differences Across All 167 Companies Widen or Narrow?
