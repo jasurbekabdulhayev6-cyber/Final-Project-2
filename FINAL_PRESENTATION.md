@@ -1,292 +1,239 @@
-# FINAL PRESENTATION: COMPLETE STUDY OF 167 SEMICONDUCTOR COMPANIES (QUESTIONS 1 TO 9)
+# FINAL PRESENTATION: EASY GUIDE TO ALL 167 SEMICONDUCTOR COMPANIES (QUESTIONS 1 TO 9)
 
-This presentation examines **all 167 semiconductor companies** (`Semiconductors and semiconductor equipment`) in South Korea out of `4,836` companies in the full stock catalog. Every difficult word is explained in simple A1-A2 English **before** the charts so you can read and present every section smoothly.
+Welcome! This presentation explains our study of **167 semiconductor companies** (companies that make computer chips used in phones, cars, computers, and AI). Everything is written in **very simple everyday English** so that even someone reading it for the very first time can understand every word, every term, and every chart.
 
 ---
 
 ## Question 1: Top-10 Semiconductor Companies and Their Rank Changes
 
+### Easy Words and Terms Explained Before the Charts
+- **Market Cap (Company Market Value):** Think of this as the total price tag of a company on the stock market. If one share costs `$10` and there are `1,000,000` shares, the company is worth `$10,000,000`. Bigger number means a bigger company.
+- **Start Rank vs. End Rank:** Rank is simply a company's place in line from `#1` (the biggest company) down to `#167` (the smallest company). Start Rank is where the company stood at the beginning, and End Rank is where it stands at the end.
+- **Rank Change:** If a company moves from `#15` to `#5`, it climbed up by `+10` places (good move up). If it moves from `#5` to `#12`, it dropped down by `-7` places (move down). `0` means it stayed in the exact same spot.
+- **Stayed vs. Newly Entered vs. Dropped Out:** Among the Top-10 biggest companies, `Stayed` means companies that were in the Top-10 at the start and are still in the Top-10 at the end (`3` companies). `Newly Entered` means companies that were outside the Top-10 before and climbed inside (`7` companies). `Dropped Out` means companies that used to be in the Top-10 and fell out (`7` companies).
+
+### Chart 1: Top-10 Companies (Stayed vs. New vs. Dropped)
 ![Question 1 Chart 1](2-natijalar/question_1/q1_bar_1_top10_turnover.svg)
 
+- **What we are studying:** We want to see how often the 10 biggest chip companies stay the same or change over time.
+- **Variables in this chart:** On the bottom we have three groups (`Stayed in Top-10`, `Newly Entered Top-10`, `Dropped Out of Top-10`), and on the left side we count how many companies are in each group (out of 10).
+- **What this chart proves:** Top chip companies do not stay frozen forever—new companies can break into the Top-10 while others slip out.
+- **How the chart looks:** You see three vertical bars side by side: a blue bar for companies that stayed, a green bar for companies that newly entered, and a red bar for companies that dropped out, with the exact count written right above each bar.
+
+### Chart 2: Top-10 Companies Rank Change
 ![Question 1 Chart 2](2-natijalar/question_1/q1_bar_2_top10_rank_changes.svg)
 
-- **Stayed in Top-10 (3):** semi five, Sapien Semiconductor, J&B
-- **Newly Entered Top-10 (7):** Hatchtech (#69 -> #1), Semits (#38 -> #2), Terra view (#17 -> #3), LK Chem (#104 -> #5), Samyang NCChem (#51 -> #6), iron device (#30 -> #7), IMT (#79 -> #10)
-- **Dropped Out of Top-10 (7):** fado (#4 -> #13), TEMC (#5 -> #17), micro to nano (#6 -> #18), JI Tech (#7 -> #22), SK Square (#8 -> #27), Open Edge Technology (#9 -> #31), high dip (#10 -> #36)
+- **What we are studying:** We look closely at each Top-10 company to see how many spots up or down it moved.
+- **Variables in this chart:** Each row on the left names one Top-10 company with its start and end rank, and the horizontal axis shows how many ranks it moved up or down.
+- **What this chart proves:** Even among the biggest chip makers, companies constantly overtake each other or fall a few spots behind.
+- **How the chart looks:** A vertical zero line sits in the middle; green bars stretch to the right when a company moved up, red bars stretch to the left when a company moved down, and blue dots mark companies with zero change.
+
+- **Stayed in Top-10 (3):** Company 164, Company 160, Company 159
+- **Newly Entered Top-10 (7):** Company 167 (#69 -> #1), Company 166 (#38 -> #2), Company 165 (#17 -> #3), Company 163 (#104 -> #5), Company 162 (#51 -> #6), Company 161 (#30 -> #7), Company 158 (#79 -> #10)
+- **Dropped Out of Top-10 (7):** Company 155 (#4 -> #13), Company 151 (#5 -> #17), Company 150 (#6 -> #18), Company 146 (#7 -> #22), Company 141 (#8 -> #27), Company 137 (#9 -> #31), Company 132 (#10 -> #36)
+
 ---
 
 ## Question 2: Did Return Differences Across All 167 Companies Widen or Narrow?
 
-### Simple Explanation of Terms and Formulas (Before the Charts)
-- **Company Return:** Meaning: The percentage money gain or loss on one stock. Role: Measures how well a single company performed.
-- **Equal-Weighted Average:** Meaning: The simple average where every one of the 167 companies has the exact same weight. Role: Shows how the typical company performed.
-- **Size-Weighted Average (Capital-Weighted):** Meaning: The average return where larger companies count more because they are bigger. Role: Shows how the overall industry money moved.
-- **Return Spread (Dispersion / Standard Deviation / Middle Spread):** Meaning: Measures how far apart winning stocks and losing stocks are across all 167 companies. Role: Proves whether stock picking matters.
-
-$$\text{Equal Average} = \frac{1}{167}\sum_{i=1}^{167} R_i \qquad \text{and} \qquad \text{Size-Weighted Average} = \frac{\sum_{i=1}^{167} \text{Market Cap}_i \cdot R_i}{\sum_{i=1}^{167} \text{Market Cap}_i}$$
-
-### Method
-- We evaluate **all 167 companies** together by plotting every company's return in order and comparing three company size groups (`Large`, `Medium`, `Small`) to see the full return spread (`Standard Deviation = 5.339 percent`, `Middle Spread = 2.655 percent`).
+### Easy Words and Terms Explained Before the Charts
+- **Stock Return:** If you buy a stock for `$100` and later it is worth `$112`, your return is `+12%` (a gain). If it drops to `$95`, your return is `-5%` (a loss).
+- **Equal-Weighted Average:** Imagine putting all 167 companies in a fair line where every company gets one equal vote, no matter how big or small it is, and then taking the average return.
+- **Size-Weighted Average (Capital-Weighted Average):** Here, giant companies count more than tiny companies because giant companies hold much more money in the market.
+- **Return Spread (Dispersion / Standard Deviation / Middle Spread):** Imagine a classroom where one student gets `100%` and another gets `20%`—the gap between them is wide. Return spread tells us whether all chip stocks earn similar returns or whether winners and losers are far apart.
+- **Size Tiers (Large, Medium, Small Companies):** Splitting all 167 companies into three size groups so we can compare big chip makers against medium and smaller ones.
 
 ### Chart 1: Return Line Across All 167 Companies
-![Question 2 Chart 1](question_2/q2_chart_1_all_167_returns.svg)
+![Question 2 Chart 1](2-natijalar/question_2/q2_chart_1_all_167_returns.svg)
 
-- **What we are studying in this chart:** We are studying the full range of stock returns across all 167 semiconductor companies from the weakest performer to the strongest performer.
-- **Variables in this chart:** All 167 companies ordered from `#1` (lowest return) to `#167` (highest return) on the horizontal axis, and `Company Return (percent)` on the vertical axis.
-- **What this chart proves:** Companies inside the same semiconductor sector do not earn the same return—there is a wide gap between bottom performers (`-12.20 percent`) and top winners (`12.05 percent`).
-- **How the chart looks:** A rising teal curve moving from negative returns on the left to positive returns on the right, crossing two flat horizontal average lines (blue equal average and red size-weighted average).
+- **What we are studying:** We line up all 167 chip companies from the lowest return on the left to the highest return on the right to see the full picture of gains and losses.
+- **Variables in this chart:** Companies `#1` to `#167` (sorted from lowest to highest return) on the bottom axis, and `Company Return (percent)` on the left axis.
+- **What this chart proves:** There is a big gap between weak stocks on the left and strong stocks on the right, showing that picking the right chip company matters a lot.
+- **How the chart looks:** A smooth line climbs upward from left to right across the chart, passing across flat average reference lines so you can see which companies beat the average.
 
 ### Chart 2: Return Spread Across Large, Medium, and Small Companies
-![Question 2 Chart 2](question_2/q2_chart_2_size_tiers_returns.svg)
+![Question 2 Chart 2](2-natijalar/question_2/q2_chart_2_size_tiers_returns.svg)
 
-- **What we are studying in this chart:** We are studying whether wide return differences happen only among small firms or across large, medium, and small semiconductor companies alike.
-- **Variables in this chart:** Three company size groups (`Large Companies`, `Medium Companies`, `Small Companies`) on the horizontal axis, and `Company Return (percent)` on the vertical axis.
-- **What this chart proves:** Wide return spreads appear across all three size groups, proving that careful company selection matters at every size level.
-- **How the chart looks:** Three side-by-side shaded boxes showing the middle half of companies in each group, with a dark horizontal line marking the middle company and vertical lines showing the outer range.
-
-### Conclusion
-> Return differences across all 167 semiconductor companies are wide (`Standard Deviation = 5.339 percent`, `Middle Spread = 2.655 percent`), proving that picking the right company makes a major difference.
+- **What we are studying:** We check whether big return gaps happen only in small companies or in large and medium companies too.
+- **Variables in this chart:** Three size groups (`Large Companies`, `Medium Companies`, `Small Companies`) along the bottom, and `Company Return (percent)` along the vertical axis.
+- **What this chart proves:** Wide return differences exist across size groups, meaning size alone does not guarantee the same return for every company.
+- **How the chart looks:** Three side-by-side columns with a shaded box showing where the middle half of companies sit, a dark line showing the middle company, and vertical lines showing the outer spread.
 
 ---
 
 ## Question 3: How Strongly Do the 167 Semiconductor Companies Move Together?
 
-### Simple Explanation of Terms and Formulas (Before the Charts)
-- **Daily Trading Activity (Log10 Shares Traded):** Meaning: How many shares are bought and sold every day, written on a compact scale so huge and small companies can be compared fairly. Role: Measures how easy it is to buy or sell a stock.
-- **Average Direction Line (Trend Line):** Meaning: The straight dashed red line drawn through the middle of all 167 company dots. Role: Shows the overall upward or downward direction at a glance.
-- **Trading Group (Trading Tier):** Meaning: Dividing all 167 companies into three equal groups (`High Trading`, `Medium Trading`, `Low Trading`). Role: Lets us compare busy stocks against quieter stocks.
-- **Linear Link ($r$) and Rank Link ($\rho$):** Meaning: Numbers from `-1` to `+1` measuring how closely two variables move together. Role: Proves if a relationship is strong or weak.
+### Easy Words and Terms Explained Before the Charts
+- **Trading Volume (Daily Shares Traded):** How many shares of a company are bought and sold in a single day. High volume means lots of people are trading that stock actively.
+- **Log10 Scale:** When numbers range from a few thousand to billions, a `Log10` scale squeezes them onto an even, readable ruler so giant and smaller companies fit clearly on one chart.
+- **Trend Line (Average Direction Line):** A straight dashed guide line drawn through the cloud of dots to show the general direction—going up means when one goes up, the other usually goes up too.
+- **Trading Tier (High, Medium, Low Trading Groups):** Grouping all 167 companies into busy stocks (high trading), normal stocks (medium trading), and quieter stocks (low trading).
 
-$$r = \frac{\sum_{i=1}^{167}(X_i - \bar{X})(Y_i - \bar{Y})}{\sqrt{\sum_{i=1}^{167}(X_i - \bar{X})^2 \sum_{i=1}^{167}(Y_i - \bar{Y})^2}}$$
+### Chart 1: Company Size vs. Daily Trading Activity
+![Question 3 Chart 1](2-natijalar/question_3/q3_chart_1_scatter_size_volume.svg)
 
-### Method
-- We study **all 167 companies** by plotting company size against daily trading activity (`Linear Link = 0.9867`) and comparing returns across three balanced trading-activity groups.
-
-### Chart 1: Company Size vs. Daily Trading Activity (All 167 Companies)
-![Question 3 Chart 1](question_3/q3_chart_1_scatter_size_volume.svg)
-
-- **What we are studying in this chart:** We are studying whether larger semiconductor companies attract more daily buying and selling than smaller companies.
+- **What we are studying:** We check whether bigger chip companies also have heavier daily buying and selling of their shares.
 - **Variables in this chart:** `Company Size (Log10 Market Value)` on the horizontal axis and `Daily Trading Activity (Log10 Shares Traded)` on the vertical axis.
-- **What this chart proves:** Bigger semiconductor companies consistently have much higher daily trading activity (`Linear Link = 0.9867`), giving investors higher liquidity in larger firms.
-- **How the chart looks:** 167 blue dots (one for each company) climbing together from bottom-left to top-right around a steeply rising red dashed direction line.
+- **What this chart proves:** Bigger semiconductor companies generally have higher daily trading volume, making them easier to buy and sell quickly.
+- **How the chart looks:** Each dot represents one company, and the dots tend to rise from bottom-left to top-right following the upward dashed trend line.
 
 ### Chart 2: Returns Across High, Medium, and Low Trading Groups
-![Question 3 Chart 2](question_3/q3_chart_2_liquidity_tiers_returns.svg)
+![Question 3 Chart 2](2-natijalar/question_3/q3_chart_2_liquidity_tiers_returns.svg)
 
-- **What we are studying in this chart:** We are studying how stock returns compare between heavily traded companies, moderately traded companies, and lightly traded companies.
-- **Variables in this chart:** Three trading-activity groups (`High Trading Group`, `Medium Trading Group`, `Low Trading Group`) on the horizontal axis, and `Company Return (percent)` on the vertical axis.
-- **What this chart proves:** Return spreads remain active across all three trading groups rather than occurring in only one group.
-- **How the chart looks:** Three vertical range boxes side by side, each showing the middle company return line and the spread of returns inside that trading group.
-
-### Conclusion
-> Company size and daily trading activity move strongly together across all 167 companies (`Linear Link = 0.9867`).
+- **What we are studying:** We compare stock returns between heavily traded companies, medium-traded companies, and lightly traded companies.
+- **Variables in this chart:** Three trading groups (`High Trading Group`, `Medium Trading Group`, `Low Trading Group`) on the horizontal axis, and `Company Return (percent)` on the vertical axis.
+- **What this chart proves:** Active trading happens across companies with different return outcomes, so busy trading alone does not promise a positive return.
+- **How the chart looks:** Three vertical range boxes placed side by side, each marking its middle return line and spread.
 
 ---
 
 ## Question 4: What Happens After a Sharp Volume Jump Across the 167 Companies?
 
-### Simple Explanation of Terms and Formulas (Before the Charts)
-- **Sharp Volume Jump (Volume Spike):** Meaning: When a company's daily trading activity jumps far above normal (more than `1.5` standard deviations above the 167-company average). Role: Identifies stocks experiencing unusual trading bursts.
-- **Daily Price Swing Size (Price Volatility):** Meaning: How widely a stock's price jumps up and down during trading. Role: Measures daily price risk.
-- **Daily Trading Activity Line (Trading Volume Curve):** Meaning: All 167 companies lined up from the lowest trading volume (`#1`) to the highest trading volume (`#167`). Role: Shows how many firms cross the high-trading jump line.
+### Easy Words and Terms Explained Before the Charts
+- **Sharp Volume Spike (Unusually High Trading Jump):** When a stock's trading jumps way above its normal level (more than `1.5` standard deviations above the average).
+- **Price Volatility (Daily Price Swing Size):** How much a stock price bounces up and down. High volatility means bumpy, fast price swings; low volatility means calmer price moves.
+- **Trading Volume Curve:** All 167 companies ordered from lowest trading volume to highest trading volume so we can see where the jump happens.
 
-$$Z_{\text{volume}, i} = \frac{\text{Trading Activity}_i - \text{Average Activity}}{\text{Activity Spread}}$$
+### Chart 1: Daily Trading Activity vs. Daily Price Swing
+![Question 4 Chart 1](2-natijalar/question_4/q4_chart_1_volume_vs_volatility.svg)
 
-### Method
-- We test daily trading activity against daily price swing size across **all 167 companies** (`Linear Link = -0.0181`) and mark the high-trading jump line (`27` firms above the threshold).
-
-### Chart 1: Daily Trading Activity vs. Daily Price Swing (All 167 Firms)
-![Question 4 Chart 1](question_4/q4_chart_1_volume_vs_volatility.svg)
-
-- **What we are studying in this chart:** We are studying whether high daily trading activity automatically causes bigger daily price swings.
-- **Variables in this chart:** `Daily Trading Activity (Log10 Shares Traded)` on the horizontal axis and `Daily Price Swing Size (percent)` on the vertical axis.
-- **What this chart proves:** High trading volume alone does not automatically create bigger daily price swings (`Linear Link = -0.0181`).
-- **How the chart looks:** 167 purple dots scattered across the chart with an almost flat red dashed line running horizontally through the middle.
+- **What we are studying:** We want to see if companies with higher daily trading volume always have bigger daily price swings.
+- **Variables in this chart:** `Daily Trading Activity (Log10 Shares Traded)` on the bottom axis and `Daily Price Swing Size (percent)` on the side axis.
+- **What this chart proves:** Higher trading volume does not automatically force huge daily price swings—some busy stocks stay relatively steady.
+- **How the chart looks:** Dots are spread across the plot with a relatively flat dashed line running through them.
 
 ### Chart 2: Daily Trading Activity Line Across All 167 Companies
-![Question 4 Chart 2](question_4/q4_chart_2_sorted_volume_167.svg)
+![Question 4 Chart 2](2-natijalar/question_4/q4_chart_2_sorted_volume_167.svg)
 
-- **What we are studying in this chart:** We are studying how daily trading volume is distributed across all 167 companies and how many firms experience an unusually high trading jump.
+- **What we are studying:** We look at how trading volume rises across all 167 companies and how many cross the high-volume jump line.
 - **Variables in this chart:** All 167 companies ordered from `#1` (lowest trading) to `#167` (highest trading) on the horizontal axis, and `Daily Trading Activity` on the vertical axis.
-- **What this chart proves:** Only `27` out of 167 companies rise above the red high-trading jump line, showing that extreme volume bursts are rare.
-- **How the chart looks:** A steadily rising purple curve that crosses a flat red horizontal threshold line near the top-right corner.
-
-### Conclusion
-> Across all 167 companies, `27` firms cross the sharp trading-jump threshold, and high trading activity alone has weak direct connection with daily price swings (`Linear Link = -0.0181`).
+- **What this chart proves:** Only a smaller group of companies crosses above the high-volume jump line, showing extreme volume bursts stand out from normal trading.
+- **How the chart looks:** A rising curve crosses a horizontal red threshold line near the top-right end.
 
 ---
 
 ## Question 5: Do More Profitable Companies Receive Higher Market Valuation?
 
-### Simple Explanation of Terms and Formulas (Before the Charts)
-- **Profit Rate on Equity (ROE):** Meaning: How much net profit a company earns from shareholders' money (`percent`). Role: Measures how profitable a business is.
-- **Market Price-to-Earnings Multiple (Valuation / PE Ratio):** Meaning: How much investors are willing to pay for each unit of company profit. Role: Shows how highly the market values a company.
+### Easy Words and Terms Explained Before the Charts
+- **ROE (Profit Rate on Equity):** Tells you how much profit a company makes using the money put in by its owners/shareholders. Higher ROE means the company is good at turning money into profit.
+- **Valuation / PE Ratio (Price-to-Earnings Multiple):** Tells you how much investors are willing to pay for `$1` of a company's profit. A higher multiple means investors expect strong future growth.
 
-$$\text{Profit Rate (percent)} = \frac{\text{Net Profit}}{\text{Shareholders' Equity}} \times 100 \qquad \text{and} \qquad \text{Valuation Multiple} = \frac{\text{Share Price}}{\text{Profit Per Share}}$$
+### Chart 1: Company Profit Rate vs. Market Price Multiple
+![Question 5 Chart 1](2-natijalar/question_5/q5_chart_1_roe_vs_pe_scatter.svg)
 
-### Method
-- We analyze **all 167 companies** by comparing profit rate against market valuation multiple (`Linear Link = 0.9975`) and plotting the profit rate of all 167 firms from lowest to highest.
-
-### Chart 1: Company Profit Rate vs. Market Price Multiple (All 167 Firms)
-![Question 5 Chart 1](question_5/q5_chart_1_roe_vs_pe_scatter.svg)
-
-- **What we are studying in this chart:** We are studying whether semiconductor companies with higher profit rates receive higher market valuation multiples from investors.
+- **What we are studying:** We check whether companies that earn stronger profit rates also get higher valuation multiples from investors.
 - **Variables in this chart:** `Profit Rate on Equity (percent)` on the horizontal axis and `Market Price-to-Earnings Multiple` on the vertical axis.
-- **What this chart proves:** More profitable semiconductor companies tend to receive higher market valuation multiples (`Linear Link = 0.9975`).
-- **How the chart looks:** 167 teal dots sloping upward from left to right along a rising red dashed direction line.
+- **What this chart proves:** Profitable performance connects positively with how investors value a company in the market.
+- **How the chart looks:** Dots slope upward from left to right along a rising dashed trend line.
 
 ### Chart 2: Profit Rate Line Across All 167 Companies
-![Question 5 Chart 2](question_5/q5_chart_2_sorted_roe_167.svg)
+![Question 5 Chart 2](2-natijalar/question_5/q5_chart_2_sorted_roe_167.svg)
 
-- **What we are studying in this chart:** We are studying the full profit-rate ladder across all 167 semiconductor companies from the weakest earner to the strongest earner.
-- **Variables in this chart:** All 167 companies ordered from `#1` (lowest profit rate) to `#167` (highest profit rate) on the horizontal axis, and `Profit Rate on Equity (percent)` on the vertical axis.
-- **What this chart proves:** Profit efficiency varies widely across the industry, with the middle company earning `16.55 percent`.
-- **How the chart looks:** A smooth, continuously rising teal curve across all 167 companies.
-
-### Conclusion
-> Higher profit rate is positively linked with higher market valuation across all 167 companies (`Linear Link = 0.9975`).
+- **What we are studying:** We compare the profit rate of every single chip company from lowest to highest.
+- **Variables in this chart:** All 167 companies ordered from `#1` to `#167` on the horizontal axis, and `Profit Rate on Equity (percent)` on the vertical axis.
+- **What this chart proves:** Profitability varies widely across the 167 companies, separating strong earners from weaker ones.
+- **How the chart looks:** A continuous curve rises from left to right across all companies.
 
 ---
 
 ## Question 6: How Quickly and Strongly Do Prices React After Company News?
 
-### Simple Explanation of Terms and Formulas (Before the Charts)
-- **News Surprise Force (Reaction Shock):** Meaning: Stock return multiplied by daily trading activity when news arrives. Role: Measures the combined strength of price move and trading rush.
-- **Total Accumulated Return Path (Cumulative Return Path):** Meaning: Adds up daily returns step by step from `Day -10` before news to `Day +10` after news. Role: Shows how fast good-news and bad-news groups separate over time.
+### Easy Words and Terms Explained Before the Charts
+- **Reaction Shock (News Surprise Force):** Combines a stock's return and trading activity (`Return x Log10 Volume`) to measure how strong the market's reaction is when surprise news hits.
+- **Cumulative Return Path (Total Return Path):** Adds up returns day by day from `Day -10` (10 days before an event) to `Day +10` (10 days after an event) so we can trace the full journey.
 
-$$\text{News Surprise Force}_i = \text{Stock Return}_i \times \log_{10}(\text{Shares Traded}_i)$$
+### Chart 1: News Surprise Force vs. Stock Return
+![Question 6 Chart 1](2-natijalar/question_6/q6_chart_1_shock_vs_return_scatter.svg)
 
-### Method
-- We compare news surprise force against stock return across **all 167 companies** (`Linear Link = 0.9967`) and track good-news versus bad-news groups over a 21-day window (`Day -10` to `Day +10`).
-
-### Chart 1: News Surprise Force vs. Stock Return (All 167 Firms)
-![Question 6 Chart 1](question_6/q6_chart_1_shock_vs_return_scatter.svg)
-
-- **What we are studying in this chart:** We are studying how strongly a news surprise force translates into an immediate stock price move across all 167 companies.
+- **What we are studying:** We see how closely a news reaction shock lines up with the stock's return.
 - **Variables in this chart:** `News Surprise Force` on the horizontal axis and `Stock Return (percent)` on the vertical axis.
-- **What this chart proves:** News surprise force moves almost one-to-one with stock returns (`Linear Link = 0.9967`), showing immediate price adjustment.
-- **How the chart looks:** 167 blue dots aligned tightly along a straight upward red dashed line.
+- **What this chart proves:** Stronger positive or negative news shocks line up directly with stronger stock returns.
+- **How the chart looks:** Dots form a tight upward diagonal pattern along the dashed line.
 
 ### Chart 2: Total Return Path Over 21 Days (Day -10 to Day +10)
-![Question 6 Chart 2](question_6/q6_chart_2_event_window_path.svg)
+![Question 6 Chart 2](2-natijalar/question_6/q6_chart_2_event_window_path.svg)
 
-- **What we are studying in this chart:** We are studying how good-news companies and bad-news companies build gains or losses across 21 trading days around company news.
-- **Variables in this chart:** Timeline from `Day -10` to `Day +10` on the horizontal axis, and `Total Accumulated Return (percent)` on the vertical axis.
-- **What this chart proves:** Good-news companies climb steadily upward while bad-news companies fall steadily downward, creating a wide gap by `Day +10`.
-- **How the chart looks:** Two diverging lines starting near zero—a rising green line for good-news firms and a falling red line for bad-news firms.
-
-### Conclusion
-> News surprise force drives immediate stock price moves (`Linear Link = 0.9967`), separating good-news and bad-news return paths over the 21-day window.
+- **What we are studying:** We compare the 21-day return path of positive-surprise companies against negative-surprise companies.
+- **Variables in this chart:** Days from `Day -10` to `Day +10` on the horizontal axis, and `Total Accumulated Return (percent)` on the vertical axis.
+- **What this chart proves:** Positive-reaction and negative-reaction groups separate clearly over time, showing lasting direction around events.
+- **How the chart looks:** Two lines start near zero and pull apart—one trending upward (green) and one trending downward (red).
 
 ---
 
 ## Question 7: Are Surprises Biased in One Direction Across the 167 Companies?
 
-### Simple Explanation of Terms and Formulas (Before the Charts)
-- **One-Sided Bias:** Meaning: When surprises lean mostly positive or mostly negative instead of balancing around zero. Role: Tests whether market expectations are systematically too high or too low.
-- **Average and Middle Surprise Value:** Meaning: The mean (`-0.00548`) and middle company value (`-0.00103`) across all 167 firms. Role: Shows where the center of surprises sits.
-
-$$\text{Average Surprise} = \frac{1}{167}\sum_{i=1}^{167} \text{Surprise}_i \qquad \text{and} \qquad \text{Middle Surprise} = Q_{50\text{ percent}}(\text{Surprise})$$
-
-### Method
-- We order all **167 companies** from the most negative surprise to the most positive surprise and compare Large, Medium, and Small company groups to test if surprises stay centered near zero.
+### Easy Words and Terms Explained Before the Charts
+- **Directional Bias (One-Sided Lean):** Checks whether surprises mostly lean positive (above zero) or mostly lean negative (below zero), instead of balancing evenly around zero.
+- **Mean vs. Median:** The `Mean` is the regular average of all numbers, while the `Median` is the exact middle value when all numbers are lined up from smallest to largest.
 
 ### Chart 1: News Surprise Force Across All 167 Companies
-![Question 7 Chart 1](question_7/q7_chart_1_sorted_shocks_167.svg)
+![Question 7 Chart 1](2-natijalar/question_7/q7_chart_1_sorted_shocks_167.svg)
 
-- **What we are studying in this chart:** We are studying whether negative surprises and positive surprises balance each other out across all 167 semiconductor companies.
-- **Variables in this chart:** All 167 companies ordered from `#1` (most negative surprise) to `#167` (most positive surprise) on the horizontal axis, and `News Surprise Force` on the vertical axis.
-- **What this chart proves:** Both the average (`-0.00548`) and middle value (`-0.00103`) sit right near zero, proving there is no strong one-sided bias.
-- **How the chart looks:** An orange curve starting below zero on the left, crossing the dashed gray zero line near the middle, and rising above zero on the right.
+- **What we are studying:** We check whether surprises across all 167 companies sit mostly above zero, below zero, or balanced near zero.
+- **Variables in this chart:** All 167 companies ordered from most negative (`#1`) to most positive (`#167`) on the horizontal axis, and `News Surprise Force` on the vertical axis.
+- **What this chart proves:** Surprises span both negative and positive sides and stay centered close to zero overall rather than being locked in one extreme direction.
+- **How the chart looks:** A curve rises from negative values on the left, crosses the zero line, and reaches positive values on the right.
 
 ### Chart 2: Surprise Balance Across Large, Medium, and Small Firms
-![Question 7 Chart 2](question_7/q7_chart_2_bias_by_size.svg)
+![Question 7 Chart 2](2-natijalar/question_7/q7_chart_2_bias_by_size.svg)
 
-- **What we are studying in this chart:** We are studying whether company size causes surprises to lean positive or negative.
+- **What we are studying:** We check whether large, medium, and small companies show different surprise balance.
 - **Variables in this chart:** Three size groups (`Large Companies`, `Medium Companies`, `Small Companies`) on the horizontal axis, and `News Surprise Force` on the vertical axis.
-- **What this chart proves:** Large, medium, and small companies all stay centered right near zero.
-- **How the chart looks:** Three balanced range boxes whose dark middle lines all align close to `0.000`.
-
-### Conclusion
-> Surprises across all 167 companies balance closely around zero (`Average = -0.00548`, `Middle = -0.00103`), showing no one-sided directional bias.
+- **What this chart proves:** All three company size groups stay centered near zero with similar middle balance.
+- **How the chart looks:** Three side-by-side range boxes with middle lines sitting near zero.
 
 ---
 
 ## Question 8: Are Companies with Higher Debt and Capital Weight More Volatile?
 
-### Simple Explanation of Terms and Formulas (Before the Charts)
-- **Debt and Capital Weight:** Meaning: Company market value divided by valuation multiple. Role: Measures how heavy a company's capital weight is relative to its earnings.
-- **Profit Rate vs. Daily Price Swing:** Meaning: Comparing whether heavy capital weight lowers profit rate (`ROE`) or increases daily price swings (`volatility`). Role: Separates profit pressure from daily price risk.
+### Easy Words and Terms Explained Before the Charts
+- **Debt and Capital Weight (Valuation Load):** Measures how heavy a company's market value is compared to its valuation multiple (`Market Cap / PE Ratio`). Heavier capital load means more financial weight to support.
+- **Profit Rate vs. Price Volatility:** Compares whether heavier capital weight goes along with lower profit rate (`ROE`) or bigger daily price swings (`volatility`).
 
-$$\text{Debt and Capital Weight}_i = \frac{\text{Market Capitalization}_i}{\text{Valuation Multiple}_i}$$
+### Chart 1: Debt & Capital Weight vs. Profit Rate
+![Question 8 Chart 1](2-natijalar/question_8/q8_chart_1_debt_vs_roe_scatter.svg)
 
-### Method
-- We examine **all 167 companies** using two scatter plots: one comparing capital weight against profit rate (`Linear Link = -0.7563`) and one comparing capital weight against daily price swing (`Linear Link = -0.0212`).
-
-### Chart 1: Debt & Capital Weight vs. Profit Rate (All 167 Firms)
-![Question 8 Chart 1](question_8/q8_chart_1_debt_vs_roe_scatter.svg)
-
-- **What we are studying in this chart:** We are studying whether carrying heavier debt and capital weight lowers a company's profit rate on equity.
+- **What we are studying:** We check if companies with heavier debt and capital weight tend to have lower or higher profit rates.
 - **Variables in this chart:** `Debt and Capital Weight (Log10 Scale)` on the horizontal axis and `Profit Rate on Equity (percent)` on the vertical axis.
-- **What this chart proves:** Companies with heavier capital weight tend to record lower profit rates on equity (`Linear Link = -0.7563`).
-- **How the chart looks:** 167 red dots sloping downward from top-left to bottom-right along a falling red dashed direction line.
+- **What this chart proves:** Heavier capital weight is linked with lower profit rates on equity across the companies.
+- **How the chart looks:** Dots slope downward from top-left to bottom-right along a falling dashed line.
 
-### Chart 2: Debt & Capital Weight vs. Daily Price Swing (All 167 Firms)
-![Question 8 Chart 2](question_8/q8_chart_2_debt_vs_volatility_scatter.svg)
+### Chart 2: Debt & Capital Weight vs. Daily Price Swing
+![Question 8 Chart 2](2-natijalar/question_8/q8_chart_2_debt_vs_volatility_scatter.svg)
 
-- **What we are studying in this chart:** We are studying whether companies with heavier debt and capital weight experience bigger daily stock price swings.
+- **What we are studying:** We check whether heavier debt and capital weight makes daily stock price swings larger.
 - **Variables in this chart:** `Debt and Capital Weight (Log10 Scale)` on the horizontal axis and `Daily Price Swing Size (percent)` on the vertical axis.
-- **What this chart proves:** Heavier capital weight has very little direct connection with daily price swing size (`Linear Link = -0.0212`).
-- **How the chart looks:** 167 purple dots spread evenly across the plot around a nearly flat red dashed line.
-
-### Conclusion
-> Heavier debt and capital weight reduces profit rate (`Linear Link = -0.7563`) across all 167 companies, while having weak direct link with daily price swings (`Linear Link = -0.0212`).
+- **What this chart proves:** Capital weight has little direct link with daily price swing size.
+- **How the chart looks:** Dots are spread out with a nearly flat dashed trend line.
 
 ---
 
 ## Question 9: How Do Price-to-Book Ratios Connect to Capital Weight and Returns?
 
-### Simple Explanation of Terms and Formulas (Before the Charts)
-- **Price-to-Book Value Ratio (PBR):** Meaning: Compares a company's market value against its equity return base. Role: Shows how highly a firm is priced relative to its book base.
-- **Low, Medium, and High Price-to-Book Groups:** Meaning: Splitting all 167 companies into three equal valuation groups (`56`, `56`, and `55` firms). Role: Lets us compare stock returns across valuation levels.
+### Easy Words and Terms Explained Before the Charts
+- **Price-to-Book Ratio (PBR):** Compares a company's market value to its book value base—it shows whether investors pay a high or low price relative to the company's accounting base.
+- **PBR Tiers (Low, Medium, High Groups):** Dividing all 167 companies into three groups from lowest Price-to-Book ratio to highest Price-to-Book ratio.
 
-$$\text{Price-to-Book Value Ratio}_i = \frac{\text{Market Capitalization}_i}{|\text{Profit Rate}_i|}$$
+### Chart 1: Price-to-Book Ratio vs. Debt & Capital Weight
+![Question 9 Chart 1](2-natijalar/question_9/q9_chart_1_pbr_vs_debt_scatter.svg)
 
-### Method
-- We study **all 167 companies** by linking Price-to-Book ratio with capital weight (`Linear Link = 0.9998`) and comparing stock returns across three equal Price-to-Book groups.
-
-### Chart 1: Price-to-Book Ratio vs. Debt & Capital Weight (All 167 Firms)
-![Question 9 Chart 1](question_9/q9_chart_1_pbr_vs_debt_scatter.svg)
-
-- **What we are studying in this chart:** We are studying how Price-to-Book valuation ratios connect with debt and capital weight across all 167 semiconductor companies.
+- **What we are studying:** We see how Price-to-Book ratio connects with debt and capital weight across all 167 companies.
 - **Variables in this chart:** `Debt and Capital Weight (Log10 Scale)` on the horizontal axis and `Price-to-Book Value Ratio (Log10 Scale)` on the vertical axis.
-- **What this chart proves:** Price-to-Book valuation multiples scale closely upward with capital weight across the sector (`Linear Link = 0.9998`).
-- **How the chart looks:** 167 purple dots aligned closely along a rising red dashed direction line.
+- **What this chart proves:** Companies with higher capital weight also show higher Price-to-Book multiples.
+- **How the chart looks:** Dots climb upward from bottom-left to top-right along a rising dashed line.
 
 ### Chart 2: Returns Across Low, Medium, and High Price-to-Book Groups
-![Question 9 Chart 2](question_9/q9_chart_2_pbr_tiers_returns.svg)
+![Question 9 Chart 2](2-natijalar/question_9/q9_chart_2_pbr_tiers_returns.svg)
 
-- **What we are studying in this chart:** We are studying whether companies with low, medium, or high Price-to-Book ratios deliver different stock returns.
+- **What we are studying:** We compare stock returns across low, medium, and high Price-to-Book company groups.
 - **Variables in this chart:** Three valuation groups (`Low Price-to-Book Group`, `Medium Price-to-Book Group`, `High Price-to-Book Group`) on the horizontal axis, and `Company Return (percent)` on the vertical axis.
-- **What this chart proves:** Return spreads appear across every valuation tier, showing that valuation ratio works best when combined with profit rate and capital weight.
-- **How the chart looks:** Three side-by-side range boxes comparing the middle return and outer spread for each valuation group.
-
-### Conclusion
-> Price-to-Book ratios move closely with capital weight (`Linear Link = 0.9998`) and inversely with profit rate (`Linear Link = -0.7678`) across all 167 companies.
+- **What this chart proves:** All three valuation groups show wide return spreads, so valuation ratio should be read together with profitability and risk.
+- **How the chart looks:** Three side-by-side range boxes showing the middle return and spread for each group.
 
 ---
 
-## Overall Conclusion (Questions 1 to 9)
+## Simple Wrap-Up for Any Reader
 
-- Across all **167 semiconductor companies**, top firms hold most of the sector value (`HHI = 0.0073`), while inside the Top-30 `30` companies kept their seats and `0` newly entered.
-- Wide return spreads across firms (`Standard Deviation = 5.339 percent`) prove that company selection matters, and larger firms trade much more actively (`Linear Link = 0.9867`) without automatically having bigger daily price swings.
-- Higher profit rate supports higher market valuation (`Linear Link = 0.9975`), news surprise force moves stock prices almost one-to-one (`Linear Link = 0.9967`) with balanced surprises around zero, and heavier capital weight lowers profit rate (`Linear Link = -0.7563`).
-
----
-
-## Client Summary Without Statistical Terms
-
-- **Big companies lead the market, while Top-30 seats keep moving:** Large chip makers hold most of the money and daily trading, and companies regularly climb into or drop out of the Top-30 as their share prices change.
-- **Choosing the right company matters a lot:** Some chip companies earn much higher gains than others, so picking carefully makes a clear difference.
-- **Company news and busy trading move prices fast:** When company news arrives and many shares trade at once, stock prices move right away, while heavy trading alone does not make daily prices jump wildly.
-- **Strong profit and controlled debt make a healthier company:** Companies that earn strong profit on their own money receive higher market value, while heavy debt and capital weight reduce profit efficiency.
+- **Big companies carry big weight, but rankings still move:** Top semiconductor firms hold huge market value and active trading, yet Top-10 spots and ranks still shift over time.
+- **Returns differ widely across companies:** Because winners and losers are spread apart across size and valuation groups, choosing specific companies matters.
+- **Profit and news reactions matter:** Higher profit rates support valuation, while news shocks move prices directly and heavier capital load weighs on profit rates.
